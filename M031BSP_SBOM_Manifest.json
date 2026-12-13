@@ -2,7 +2,7 @@
   "manifestFormat": "MCU-BSP-SBOM-Manifest",
   "manifestVersion": "1.0",
   "serialNumber": "urn:uuid:76e1f39e-9a1d-4b3b-91d8-6e03f4c8e07b",
-  "createdAt": "2026-12-13T08:19:40.318Z",
+  "createdAt": "2026-09-02T03:58:32.140733Z",
   "bsp": {
     "name": "M031BSP",
     "version": "V3.07.000-71-g4dc3d5af",
@@ -39,18 +39,6 @@
     {
       "name": "sbom-checker",
       "version": "1.0.0"
-    },
-    {
-      "name": "CycloneDX JSF Signer (cdx-sign)",
-      "version": "1.0.0"
-    },
-    {
-      "name": "@cyclonedx/sign",
-      "version": "0.5.2"
-    },
-    {
-      "name": "Node.js",
-      "version": "22.24.0"
     }
   ],
   "sbomPackage": {
@@ -69,8 +57,8 @@
       "bomFormat": "CycloneDX",
       "specVersion": "1.6",
       "serialNumber": "urn:uuid:b01099db-9772-44a3-81e2-abf2c5ebc2f3",
-      "sbomVersion": 2,
-      "generatedTimestamp": "2026-12-13T06:37:37.388Z",
+      "sbomVersion": 1,
+      "generatedTimestamp": "2026-09-02T03:58:32.140733Z",
       "metadataComponent": {
         "bomRef": "6aec29427ee362d1",
         "type": "library",
@@ -144,7 +132,7 @@
       },
       "hash": {
         "algorithm": "SHA-256",
-        "value": "0bb3693114c21a0c01755e8e797520b14a3e5ff710a84e4941ed144a91c0240a"
+        "value": "c9fd09481193ca6a8741cf5b7a8cab30cb014f1beac25490e84f0012bc0729a2"
       }
     },
     {
@@ -153,8 +141,8 @@
       "bomFormat": "CycloneDX",
       "specVersion": "1.6",
       "serialNumber": "urn:uuid:3ca96783-218a-4abe-8191-d5f22700122b",
-      "sbomVersion": 2,
-      "generatedTimestamp": "2026-12-13T06:37:37.388Z",
+      "sbomVersion": 1,
+      "generatedTimestamp": "2026-09-02T03:58:32.140733Z",
       "metadataComponent": {
         "bomRef": "0c318f422c21e438",
         "type": "application",
@@ -206,29 +194,32 @@
       "scope": "Components used only for examples, demonstrations, validation, host-side utilities, or testing; not included in product runtime unless explicitly integrated by the user.",
       "isProductRuntimeScope": false,
       "componentSummary": {
-        "componentCount": 47,
+        "componentCount": 62,
         "componentCountByType": {
-          "application": 10,
+          "application": 13,
           "device-driver": 3,
-          "file": 25,
+          "file": 37,
           "library": 9
         },
         "applicationNames": [
+          "BLE_DTM_Lab_Test_Tool",
+          "FOTA Tool",
           "HIDCtrlTransferTest",
           "HIDTransferTest",
           "ISP Programming Tool",
           "M031 SampleCode",
           "NUVPOS58",
+          "NuBLE Android",
           "NuvPos58 Driver",
           "WDF Coinstaller",
           "Windows Driver Foundation - User-mode Platform Device Update Co-Installer"
         ],
-        "fileComponentCount": 25,
-        "fileComponentWithHashCount": 25
+        "fileComponentCount": 37,
+        "fileComponentWithHashCount": 37
       },
       "hash": {
         "algorithm": "SHA-256",
-        "value": "d06c21843982c4073e54d1c072ae8f74e5fb9d660aaf6854e06c4d3369ebfd46"
+        "value": "c9912ecc269ca57e323df6d7fa6e9c86b455d7eca8a1b8f8d56fb7cbc9ca5055"
       },
       "relationshipToProductSbom": {
         "usesProductComponents": true,
@@ -248,8 +239,7 @@
     "Components in the Test Sample SBOM are not considered product firmware/runtime dependencies unless explicitly integrated by the user."
   ],
   "notes": [
-    "This manifest is an index for the SBOM package; it is not a merged CycloneDX BOM.",
-    "Both BOMs carry an internal test-only ES256 signature (Key ID: M031BSP-internal-test); this is not an organization-approved release identity or customer trust anchor."
+    "This manifest is an index for the SBOM package; it is not a merged CycloneDX BOM."
   ],
   "releaseReadiness": {
     "status": "blocked",
