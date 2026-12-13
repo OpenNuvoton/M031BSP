@@ -3,9 +3,9 @@
   "bomFormat": "CycloneDX",
   "specVersion": "1.6",
   "serialNumber": "urn:uuid:3ca96783-218a-4abe-8191-d5f22700122b",
-  "version": 1,
+  "version": 2,
   "metadata": {
-    "timestamp": "2026-09-02T03:58:32.140733Z",
+    "timestamp": "2026-12-13T06:37:37.388Z",
     "tools": {
       "components": [
         {
@@ -135,6 +135,11 @@
     "authors": [
       {
         "name": "Nuvoton Technology Corp."
+      }
+    ],
+    "lifecycles": [
+      {
+        "phase": "pre-build"
       }
     ]
   },
@@ -414,7 +419,7 @@
         },
         {
           "name": "bsp:license-evidence-sha256",
-          "value": "10a4f5effcc8a0c2746970db4f2bcaaa2d675a4eed362ebf390939206b021c5e"
+          "value": "070df97cf65713df820733803e99be6650fb69196e857dc76501d4c6dd899dc7"
         }
       ],
       "hashes": [
@@ -571,7 +576,7 @@
         },
         {
           "name": "bsp:license-evidence-sha256",
-          "value": "10a4f5effcc8a0c2746970db4f2bcaaa2d675a4eed362ebf390939206b021c5e"
+          "value": "070df97cf65713df820733803e99be6650fb69196e857dc76501d4c6dd899dc7"
         }
       ],
       "hashes": [
@@ -676,7 +681,7 @@
         },
         {
           "name": "bsp:license-evidence-sha256",
-          "value": "10a4f5effcc8a0c2746970db4f2bcaaa2d675a4eed362ebf390939206b021c5e"
+          "value": "070df97cf65713df820733803e99be6650fb69196e857dc76501d4c6dd899dc7"
         }
       ],
       "hashes": [
@@ -773,7 +778,7 @@
         },
         {
           "name": "bsp:license-evidence-sha256",
-          "value": "10a4f5effcc8a0c2746970db4f2bcaaa2d675a4eed362ebf390939206b021c5e"
+          "value": "070df97cf65713df820733803e99be6650fb69196e857dc76501d4c6dd899dc7"
         }
       ],
       "purl": "pkg:generic/libusbk@3.0.7.0?arch=amd64",
@@ -862,7 +867,7 @@
         },
         {
           "name": "bsp:license-evidence-sha256",
-          "value": "10a4f5effcc8a0c2746970db4f2bcaaa2d675a4eed362ebf390939206b021c5e"
+          "value": "070df97cf65713df820733803e99be6650fb69196e857dc76501d4c6dd899dc7"
         }
       ],
       "hashes": [
@@ -965,7 +970,7 @@
         },
         {
           "name": "bsp:license-evidence-sha256",
-          "value": "10a4f5effcc8a0c2746970db4f2bcaaa2d675a4eed362ebf390939206b021c5e"
+          "value": "070df97cf65713df820733803e99be6650fb69196e857dc76501d4c6dd899dc7"
         }
       ],
       "hashes": [
@@ -1048,9 +1053,19 @@
         },
         {
           "name": "bsp:license-evidence-sha256",
-          "value": "10a4f5effcc8a0c2746970db4f2bcaaa2d675a4eed362ebf390939206b021c5e"
+          "value": "070df97cf65713df820733803e99be6650fb69196e857dc76501d4c6dd899dc7"
+        },
+        {
+          "name": "bsp:component-origin",
+          "value": "first-party"
         }
-      ]
+      ],
+      "supplier": {
+        "name": "Nuvoton Technology Corp.",
+        "url": [
+          "https://www.nuvoton.com"
+        ]
+      }
     },
     {
       "type": "file",
@@ -1109,9 +1124,16 @@
         },
         {
           "name": "bsp:license-evidence-sha256",
-          "value": "10a4f5effcc8a0c2746970db4f2bcaaa2d675a4eed362ebf390939206b021c5e"
+          "value": "070df97cf65713df820733803e99be6650fb69196e857dc76501d4c6dd899dc7"
+        },
+        {
+          "name": "bsp:component-origin",
+          "value": "third-party"
         }
-      ]
+      ],
+      "supplier": {
+        "name": "libusbK project"
+      }
     },
     {
       "bom-ref": "artifact:5e84d13636fbce7869cddc8b20c7d83fa0063e98c319e8e5ab751edc9ee1da76:3b462e808ada9609",
@@ -1242,7 +1264,7 @@
         },
         {
           "name": "bsp:license-evidence-sha256",
-          "value": "10a4f5effcc8a0c2746970db4f2bcaaa2d675a4eed362ebf390939206b021c5e"
+          "value": "070df97cf65713df820733803e99be6650fb69196e857dc76501d4c6dd899dc7"
         }
       ],
       "hashes": [
@@ -1399,7 +1421,7 @@
         },
         {
           "name": "bsp:license-evidence-sha256",
-          "value": "10a4f5effcc8a0c2746970db4f2bcaaa2d675a4eed362ebf390939206b021c5e"
+          "value": "070df97cf65713df820733803e99be6650fb69196e857dc76501d4c6dd899dc7"
         }
       ],
       "hashes": [
@@ -1500,7 +1522,7 @@
         },
         {
           "name": "bsp:license-evidence-sha256",
-          "value": "10a4f5effcc8a0c2746970db4f2bcaaa2d675a4eed362ebf390939206b021c5e"
+          "value": "070df97cf65713df820733803e99be6650fb69196e857dc76501d4c6dd899dc7"
         }
       ],
       "purl": "pkg:generic/libusb-win32-kernel-driver@1.2.6.0?arch=x86",
@@ -1625,7 +1647,7 @@
         },
         {
           "name": "bsp:license-evidence-sha256",
-          "value": "10a4f5effcc8a0c2746970db4f2bcaaa2d675a4eed362ebf390939206b021c5e"
+          "value": "070df97cf65713df820733803e99be6650fb69196e857dc76501d4c6dd899dc7"
         }
       ],
       "hashes": [
@@ -1730,7 +1752,7 @@
         },
         {
           "name": "bsp:license-evidence-sha256",
-          "value": "10a4f5effcc8a0c2746970db4f2bcaaa2d675a4eed362ebf390939206b021c5e"
+          "value": "070df97cf65713df820733803e99be6650fb69196e857dc76501d4c6dd899dc7"
         }
       ],
       "hashes": [
@@ -1827,7 +1849,7 @@
         },
         {
           "name": "bsp:license-evidence-sha256",
-          "value": "10a4f5effcc8a0c2746970db4f2bcaaa2d675a4eed362ebf390939206b021c5e"
+          "value": "070df97cf65713df820733803e99be6650fb69196e857dc76501d4c6dd899dc7"
         }
       ],
       "purl": "pkg:generic/libusbk@3.0.7.0?arch=x86",
@@ -1916,7 +1938,7 @@
         },
         {
           "name": "bsp:license-evidence-sha256",
-          "value": "10a4f5effcc8a0c2746970db4f2bcaaa2d675a4eed362ebf390939206b021c5e"
+          "value": "070df97cf65713df820733803e99be6650fb69196e857dc76501d4c6dd899dc7"
         }
       ],
       "hashes": [
@@ -2071,7 +2093,7 @@
         },
         {
           "name": "bsp:license-evidence-sha256",
-          "value": "10a4f5effcc8a0c2746970db4f2bcaaa2d675a4eed362ebf390939206b021c5e"
+          "value": "070df97cf65713df820733803e99be6650fb69196e857dc76501d4c6dd899dc7"
         }
       ],
       "hashes": [
@@ -2093,954 +2115,6 @@
         "occurrences": [
           {
             "location": "SampleCode/ISP/ISP_DFU/WindowsDriver/x86/winusbcoinstaller2.dll"
-          }
-        ]
-      }
-    },
-    {
-      "type": "file",
-      "bom-ref": "artifact:33a3b1f4e86efb81d1a35dcc77cf272ef9bebe8236b09a090cc2e572d9e5d24e:68daff7a084996eb",
-      "name": "SampleCode/NuMaker-M03xBT/BLE/Source/Lib/BLELIB_IAR_C.a",
-      "version": "V3.07.000-71-g4dc3d5af",
-      "supplier": {
-        "name": "Nuvoton Technology Corp.",
-        "url": [
-          "https://www.nuvoton.com"
-        ]
-      },
-      "purl": "pkg:generic/nuvoton/m031bsp-binary@V3.07.000-71-g4dc3d5af?file_path=SampleCode%2FNuMaker-M03xBT%2FBLE%2FSource%2FLib%2FBLELIB_IAR_C.a",
-      "hashes": [
-        {
-          "alg": "SHA-256",
-          "content": "33a3b1f4e86efb81d1a35dcc77cf272ef9bebe8236b09a090cc2e572d9e5d24e"
-        }
-      ],
-      "licenses": [
-        {
-          "expression": "LicenseRef-Unresolved-Pending-Evidence"
-        }
-      ],
-      "scope": "required",
-      "description": "Binary artifact distributed in the M031BSP test-sample scope.",
-      "properties": [
-        {
-          "name": "bsp:sbom-category",
-          "value": "test-sample"
-        },
-        {
-          "name": "bsp:component-origin",
-          "value": "first-party"
-        },
-        {
-          "name": "bsp:identity-basis",
-          "value": "exact distributed file path, SHA-256, and BSP release"
-        },
-        {
-          "name": "bsp:path",
-          "value": "SampleCode/NuMaker-M03xBT/BLE/Source/Lib/BLELIB_IAR_C.a"
-        },
-        {
-          "name": "bsp:component-granularity",
-          "value": "file"
-        },
-        {
-          "name": "bsp:license-status",
-          "value": "unresolved"
-        },
-        {
-          "name": "bsp:license-evidence",
-          "value": "Document/SBOM/evidence/binary-license-database.json"
-        },
-        {
-          "name": "bsp:license-evidence-record",
-          "value": "artifact:33a3b1f4e86efb81d1a35dcc77cf272ef9bebe8236b09a090cc2e572d9e5d24e:68daff7a084996eb"
-        },
-        {
-          "name": "bsp:artifact-binding",
-          "value": "SHA-256: 33a3b1f4e86efb81d1a35dcc77cf272ef9bebe8236b09a090cc2e572d9e5d24e"
-        },
-        {
-          "name": "bsp:release-blocker",
-          "value": "LIC-01"
-        },
-        {
-          "name": "bsp:license-evidence-sha256",
-          "value": "10a4f5effcc8a0c2746970db4f2bcaaa2d675a4eed362ebf390939206b021c5e"
-        }
-      ],
-      "evidence": {
-        "occurrences": [
-          {
-            "location": "SampleCode/NuMaker-M03xBT/BLE/Source/Lib/BLELIB_IAR_C.a"
-          }
-        ]
-      }
-    },
-    {
-      "type": "file",
-      "bom-ref": "artifact:97e4d9fa81a36946e94b9d8fbb5886cb32c1fda2c2b19eb108106ddbb7c3e2be:421520d4561401ee",
-      "name": "SampleCode/NuMaker-M03xBT/BLE/Source/Lib/BLELIB_IAR_NOCONN.a",
-      "version": "V3.07.000-71-g4dc3d5af",
-      "supplier": {
-        "name": "Nuvoton Technology Corp.",
-        "url": [
-          "https://www.nuvoton.com"
-        ]
-      },
-      "purl": "pkg:generic/nuvoton/m031bsp-binary@V3.07.000-71-g4dc3d5af?file_path=SampleCode%2FNuMaker-M03xBT%2FBLE%2FSource%2FLib%2FBLELIB_IAR_NOCONN.a",
-      "hashes": [
-        {
-          "alg": "SHA-256",
-          "content": "97e4d9fa81a36946e94b9d8fbb5886cb32c1fda2c2b19eb108106ddbb7c3e2be"
-        }
-      ],
-      "licenses": [
-        {
-          "expression": "LicenseRef-Unresolved-Pending-Evidence"
-        }
-      ],
-      "scope": "required",
-      "description": "Binary artifact distributed in the M031BSP test-sample scope.",
-      "properties": [
-        {
-          "name": "bsp:sbom-category",
-          "value": "test-sample"
-        },
-        {
-          "name": "bsp:component-origin",
-          "value": "first-party"
-        },
-        {
-          "name": "bsp:identity-basis",
-          "value": "exact distributed file path, SHA-256, and BSP release"
-        },
-        {
-          "name": "bsp:path",
-          "value": "SampleCode/NuMaker-M03xBT/BLE/Source/Lib/BLELIB_IAR_NOCONN.a"
-        },
-        {
-          "name": "bsp:component-granularity",
-          "value": "file"
-        },
-        {
-          "name": "bsp:license-status",
-          "value": "unresolved"
-        },
-        {
-          "name": "bsp:license-evidence",
-          "value": "Document/SBOM/evidence/binary-license-database.json"
-        },
-        {
-          "name": "bsp:license-evidence-record",
-          "value": "artifact:97e4d9fa81a36946e94b9d8fbb5886cb32c1fda2c2b19eb108106ddbb7c3e2be:421520d4561401ee"
-        },
-        {
-          "name": "bsp:artifact-binding",
-          "value": "SHA-256: 97e4d9fa81a36946e94b9d8fbb5886cb32c1fda2c2b19eb108106ddbb7c3e2be"
-        },
-        {
-          "name": "bsp:release-blocker",
-          "value": "LIC-01"
-        },
-        {
-          "name": "bsp:license-evidence-sha256",
-          "value": "10a4f5effcc8a0c2746970db4f2bcaaa2d675a4eed362ebf390939206b021c5e"
-        }
-      ],
-      "evidence": {
-        "occurrences": [
-          {
-            "location": "SampleCode/NuMaker-M03xBT/BLE/Source/Lib/BLELIB_IAR_NOCONN.a"
-          }
-        ]
-      }
-    },
-    {
-      "type": "file",
-      "bom-ref": "artifact:0d33530ec5017c0bfebe3fe6390a52c45328b595fbf979be6a15abc04abdf05d:e72e28f209ca554a",
-      "name": "SampleCode/NuMaker-M03xBT/BLE/Source/Lib/BLELIB_IAR_P.a",
-      "version": "V3.07.000-71-g4dc3d5af",
-      "supplier": {
-        "name": "Nuvoton Technology Corp.",
-        "url": [
-          "https://www.nuvoton.com"
-        ]
-      },
-      "purl": "pkg:generic/nuvoton/m031bsp-binary@V3.07.000-71-g4dc3d5af?file_path=SampleCode%2FNuMaker-M03xBT%2FBLE%2FSource%2FLib%2FBLELIB_IAR_P.a",
-      "hashes": [
-        {
-          "alg": "SHA-256",
-          "content": "0d33530ec5017c0bfebe3fe6390a52c45328b595fbf979be6a15abc04abdf05d"
-        }
-      ],
-      "licenses": [
-        {
-          "expression": "LicenseRef-Unresolved-Pending-Evidence"
-        }
-      ],
-      "scope": "required",
-      "description": "Binary artifact distributed in the M031BSP test-sample scope.",
-      "properties": [
-        {
-          "name": "bsp:sbom-category",
-          "value": "test-sample"
-        },
-        {
-          "name": "bsp:component-origin",
-          "value": "first-party"
-        },
-        {
-          "name": "bsp:identity-basis",
-          "value": "exact distributed file path, SHA-256, and BSP release"
-        },
-        {
-          "name": "bsp:path",
-          "value": "SampleCode/NuMaker-M03xBT/BLE/Source/Lib/BLELIB_IAR_P.a"
-        },
-        {
-          "name": "bsp:component-granularity",
-          "value": "file"
-        },
-        {
-          "name": "bsp:license-status",
-          "value": "unresolved"
-        },
-        {
-          "name": "bsp:license-evidence",
-          "value": "Document/SBOM/evidence/binary-license-database.json"
-        },
-        {
-          "name": "bsp:license-evidence-record",
-          "value": "artifact:0d33530ec5017c0bfebe3fe6390a52c45328b595fbf979be6a15abc04abdf05d:e72e28f209ca554a"
-        },
-        {
-          "name": "bsp:artifact-binding",
-          "value": "SHA-256: 0d33530ec5017c0bfebe3fe6390a52c45328b595fbf979be6a15abc04abdf05d"
-        },
-        {
-          "name": "bsp:release-blocker",
-          "value": "LIC-01"
-        },
-        {
-          "name": "bsp:license-evidence-sha256",
-          "value": "10a4f5effcc8a0c2746970db4f2bcaaa2d675a4eed362ebf390939206b021c5e"
-        }
-      ],
-      "evidence": {
-        "occurrences": [
-          {
-            "location": "SampleCode/NuMaker-M03xBT/BLE/Source/Lib/BLELIB_IAR_P.a"
-          }
-        ]
-      }
-    },
-    {
-      "type": "file",
-      "bom-ref": "artifact:58a70080eec54b63fd3f8a226d24dccf25579cf67fd395ef21c422352b582ff2:8267bdca0012f11f",
-      "name": "SampleCode/NuMaker-M03xBT/BLE/Source/Lib/BLELIB_IAR_PC.a",
-      "version": "V3.07.000-71-g4dc3d5af",
-      "supplier": {
-        "name": "Nuvoton Technology Corp.",
-        "url": [
-          "https://www.nuvoton.com"
-        ]
-      },
-      "purl": "pkg:generic/nuvoton/m031bsp-binary@V3.07.000-71-g4dc3d5af?file_path=SampleCode%2FNuMaker-M03xBT%2FBLE%2FSource%2FLib%2FBLELIB_IAR_PC.a",
-      "hashes": [
-        {
-          "alg": "SHA-256",
-          "content": "58a70080eec54b63fd3f8a226d24dccf25579cf67fd395ef21c422352b582ff2"
-        }
-      ],
-      "licenses": [
-        {
-          "expression": "LicenseRef-Unresolved-Pending-Evidence"
-        }
-      ],
-      "scope": "required",
-      "description": "Binary artifact distributed in the M031BSP test-sample scope.",
-      "properties": [
-        {
-          "name": "bsp:sbom-category",
-          "value": "test-sample"
-        },
-        {
-          "name": "bsp:component-origin",
-          "value": "first-party"
-        },
-        {
-          "name": "bsp:identity-basis",
-          "value": "exact distributed file path, SHA-256, and BSP release"
-        },
-        {
-          "name": "bsp:path",
-          "value": "SampleCode/NuMaker-M03xBT/BLE/Source/Lib/BLELIB_IAR_PC.a"
-        },
-        {
-          "name": "bsp:component-granularity",
-          "value": "file"
-        },
-        {
-          "name": "bsp:license-status",
-          "value": "unresolved"
-        },
-        {
-          "name": "bsp:license-evidence",
-          "value": "Document/SBOM/evidence/binary-license-database.json"
-        },
-        {
-          "name": "bsp:license-evidence-record",
-          "value": "artifact:58a70080eec54b63fd3f8a226d24dccf25579cf67fd395ef21c422352b582ff2:8267bdca0012f11f"
-        },
-        {
-          "name": "bsp:artifact-binding",
-          "value": "SHA-256: 58a70080eec54b63fd3f8a226d24dccf25579cf67fd395ef21c422352b582ff2"
-        },
-        {
-          "name": "bsp:release-blocker",
-          "value": "LIC-01"
-        },
-        {
-          "name": "bsp:license-evidence-sha256",
-          "value": "10a4f5effcc8a0c2746970db4f2bcaaa2d675a4eed362ebf390939206b021c5e"
-        }
-      ],
-      "evidence": {
-        "occurrences": [
-          {
-            "location": "SampleCode/NuMaker-M03xBT/BLE/Source/Lib/BLELIB_IAR_PC.a"
-          }
-        ]
-      }
-    },
-    {
-      "type": "file",
-      "bom-ref": "artifact:b3e1cd55e2f06c320c685c9c8e3a15b03e997f938a61de2659a2c0d94c351103:4029f756d5aba6ea",
-      "name": "SampleCode/NuMaker-M03xBT/BLE/Source/Lib/BLELIB_Keil_C.lib",
-      "version": "V3.07.000-71-g4dc3d5af",
-      "supplier": {
-        "name": "Nuvoton Technology Corp.",
-        "url": [
-          "https://www.nuvoton.com"
-        ]
-      },
-      "purl": "pkg:generic/nuvoton/m031bsp-binary@V3.07.000-71-g4dc3d5af?file_path=SampleCode%2FNuMaker-M03xBT%2FBLE%2FSource%2FLib%2FBLELIB_Keil_C.lib",
-      "hashes": [
-        {
-          "alg": "SHA-256",
-          "content": "b3e1cd55e2f06c320c685c9c8e3a15b03e997f938a61de2659a2c0d94c351103"
-        }
-      ],
-      "licenses": [
-        {
-          "expression": "LicenseRef-Unresolved-Pending-Evidence"
-        }
-      ],
-      "scope": "required",
-      "description": "Binary artifact distributed in the M031BSP test-sample scope.",
-      "properties": [
-        {
-          "name": "bsp:sbom-category",
-          "value": "test-sample"
-        },
-        {
-          "name": "bsp:component-origin",
-          "value": "first-party"
-        },
-        {
-          "name": "bsp:identity-basis",
-          "value": "exact distributed file path, SHA-256, and BSP release"
-        },
-        {
-          "name": "bsp:path",
-          "value": "SampleCode/NuMaker-M03xBT/BLE/Source/Lib/BLELIB_Keil_C.lib"
-        },
-        {
-          "name": "bsp:component-granularity",
-          "value": "file"
-        },
-        {
-          "name": "bsp:license-status",
-          "value": "unresolved"
-        },
-        {
-          "name": "bsp:license-evidence",
-          "value": "Document/SBOM/evidence/binary-license-database.json"
-        },
-        {
-          "name": "bsp:license-evidence-record",
-          "value": "artifact:b3e1cd55e2f06c320c685c9c8e3a15b03e997f938a61de2659a2c0d94c351103:4029f756d5aba6ea"
-        },
-        {
-          "name": "bsp:artifact-binding",
-          "value": "SHA-256: b3e1cd55e2f06c320c685c9c8e3a15b03e997f938a61de2659a2c0d94c351103"
-        },
-        {
-          "name": "bsp:release-blocker",
-          "value": "LIC-01"
-        },
-        {
-          "name": "bsp:license-evidence-sha256",
-          "value": "10a4f5effcc8a0c2746970db4f2bcaaa2d675a4eed362ebf390939206b021c5e"
-        }
-      ],
-      "evidence": {
-        "occurrences": [
-          {
-            "location": "SampleCode/NuMaker-M03xBT/BLE/Source/Lib/BLELIB_Keil_C.lib"
-          }
-        ]
-      }
-    },
-    {
-      "type": "file",
-      "bom-ref": "artifact:22732d5f78af439ab83c4c2565c54003fa9f31fb7c017d92dff4e5cf5f534947:516963b5f6d58de4",
-      "name": "SampleCode/NuMaker-M03xBT/BLE/Source/Lib/BLELIB_Keil_NOCONN.lib",
-      "version": "V3.07.000-71-g4dc3d5af",
-      "supplier": {
-        "name": "Nuvoton Technology Corp.",
-        "url": [
-          "https://www.nuvoton.com"
-        ]
-      },
-      "purl": "pkg:generic/nuvoton/m031bsp-binary@V3.07.000-71-g4dc3d5af?file_path=SampleCode%2FNuMaker-M03xBT%2FBLE%2FSource%2FLib%2FBLELIB_Keil_NOCONN.lib",
-      "hashes": [
-        {
-          "alg": "SHA-256",
-          "content": "22732d5f78af439ab83c4c2565c54003fa9f31fb7c017d92dff4e5cf5f534947"
-        }
-      ],
-      "licenses": [
-        {
-          "expression": "LicenseRef-Unresolved-Pending-Evidence"
-        }
-      ],
-      "scope": "required",
-      "description": "Binary artifact distributed in the M031BSP test-sample scope.",
-      "properties": [
-        {
-          "name": "bsp:sbom-category",
-          "value": "test-sample"
-        },
-        {
-          "name": "bsp:component-origin",
-          "value": "first-party"
-        },
-        {
-          "name": "bsp:identity-basis",
-          "value": "exact distributed file path, SHA-256, and BSP release"
-        },
-        {
-          "name": "bsp:path",
-          "value": "SampleCode/NuMaker-M03xBT/BLE/Source/Lib/BLELIB_Keil_NOCONN.lib"
-        },
-        {
-          "name": "bsp:component-granularity",
-          "value": "file"
-        },
-        {
-          "name": "bsp:license-status",
-          "value": "unresolved"
-        },
-        {
-          "name": "bsp:license-evidence",
-          "value": "Document/SBOM/evidence/binary-license-database.json"
-        },
-        {
-          "name": "bsp:license-evidence-record",
-          "value": "artifact:22732d5f78af439ab83c4c2565c54003fa9f31fb7c017d92dff4e5cf5f534947:516963b5f6d58de4"
-        },
-        {
-          "name": "bsp:artifact-binding",
-          "value": "SHA-256: 22732d5f78af439ab83c4c2565c54003fa9f31fb7c017d92dff4e5cf5f534947"
-        },
-        {
-          "name": "bsp:release-blocker",
-          "value": "LIC-01"
-        },
-        {
-          "name": "bsp:license-evidence-sha256",
-          "value": "10a4f5effcc8a0c2746970db4f2bcaaa2d675a4eed362ebf390939206b021c5e"
-        }
-      ],
-      "evidence": {
-        "occurrences": [
-          {
-            "location": "SampleCode/NuMaker-M03xBT/BLE/Source/Lib/BLELIB_Keil_NOCONN.lib"
-          }
-        ]
-      }
-    },
-    {
-      "type": "file",
-      "bom-ref": "artifact:205f8f4811e14f61364002363b4dec68a6caa98ab6cb05ec6b33f98d3020e8fe:53e4bcc516bd2598",
-      "name": "SampleCode/NuMaker-M03xBT/BLE/Source/Lib/BLELIB_Keil_P.lib",
-      "version": "V3.07.000-71-g4dc3d5af",
-      "supplier": {
-        "name": "Nuvoton Technology Corp.",
-        "url": [
-          "https://www.nuvoton.com"
-        ]
-      },
-      "purl": "pkg:generic/nuvoton/m031bsp-binary@V3.07.000-71-g4dc3d5af?file_path=SampleCode%2FNuMaker-M03xBT%2FBLE%2FSource%2FLib%2FBLELIB_Keil_P.lib",
-      "hashes": [
-        {
-          "alg": "SHA-256",
-          "content": "205f8f4811e14f61364002363b4dec68a6caa98ab6cb05ec6b33f98d3020e8fe"
-        }
-      ],
-      "licenses": [
-        {
-          "expression": "LicenseRef-Unresolved-Pending-Evidence"
-        }
-      ],
-      "scope": "required",
-      "description": "Binary artifact distributed in the M031BSP test-sample scope.",
-      "properties": [
-        {
-          "name": "bsp:sbom-category",
-          "value": "test-sample"
-        },
-        {
-          "name": "bsp:component-origin",
-          "value": "first-party"
-        },
-        {
-          "name": "bsp:identity-basis",
-          "value": "exact distributed file path, SHA-256, and BSP release"
-        },
-        {
-          "name": "bsp:path",
-          "value": "SampleCode/NuMaker-M03xBT/BLE/Source/Lib/BLELIB_Keil_P.lib"
-        },
-        {
-          "name": "bsp:component-granularity",
-          "value": "file"
-        },
-        {
-          "name": "bsp:license-status",
-          "value": "unresolved"
-        },
-        {
-          "name": "bsp:license-evidence",
-          "value": "Document/SBOM/evidence/binary-license-database.json"
-        },
-        {
-          "name": "bsp:license-evidence-record",
-          "value": "artifact:205f8f4811e14f61364002363b4dec68a6caa98ab6cb05ec6b33f98d3020e8fe:53e4bcc516bd2598"
-        },
-        {
-          "name": "bsp:artifact-binding",
-          "value": "SHA-256: 205f8f4811e14f61364002363b4dec68a6caa98ab6cb05ec6b33f98d3020e8fe"
-        },
-        {
-          "name": "bsp:release-blocker",
-          "value": "LIC-01"
-        },
-        {
-          "name": "bsp:license-evidence-sha256",
-          "value": "10a4f5effcc8a0c2746970db4f2bcaaa2d675a4eed362ebf390939206b021c5e"
-        }
-      ],
-      "evidence": {
-        "occurrences": [
-          {
-            "location": "SampleCode/NuMaker-M03xBT/BLE/Source/Lib/BLELIB_Keil_P.lib"
-          }
-        ]
-      }
-    },
-    {
-      "type": "file",
-      "bom-ref": "artifact:49d5d003705d90871771773f3fedd6105822b214301ee5916234541d890ca4fe:a2cf5bc16c578adc",
-      "name": "SampleCode/NuMaker-M03xBT/BLE/Source/Lib/BLELIB_Keil_PC.lib",
-      "version": "V3.07.000-71-g4dc3d5af",
-      "supplier": {
-        "name": "Nuvoton Technology Corp.",
-        "url": [
-          "https://www.nuvoton.com"
-        ]
-      },
-      "purl": "pkg:generic/nuvoton/m031bsp-binary@V3.07.000-71-g4dc3d5af?file_path=SampleCode%2FNuMaker-M03xBT%2FBLE%2FSource%2FLib%2FBLELIB_Keil_PC.lib",
-      "hashes": [
-        {
-          "alg": "SHA-256",
-          "content": "49d5d003705d90871771773f3fedd6105822b214301ee5916234541d890ca4fe"
-        }
-      ],
-      "licenses": [
-        {
-          "expression": "LicenseRef-Unresolved-Pending-Evidence"
-        }
-      ],
-      "scope": "required",
-      "description": "Binary artifact distributed in the M031BSP test-sample scope.",
-      "properties": [
-        {
-          "name": "bsp:sbom-category",
-          "value": "test-sample"
-        },
-        {
-          "name": "bsp:component-origin",
-          "value": "first-party"
-        },
-        {
-          "name": "bsp:identity-basis",
-          "value": "exact distributed file path, SHA-256, and BSP release"
-        },
-        {
-          "name": "bsp:path",
-          "value": "SampleCode/NuMaker-M03xBT/BLE/Source/Lib/BLELIB_Keil_PC.lib"
-        },
-        {
-          "name": "bsp:component-granularity",
-          "value": "file"
-        },
-        {
-          "name": "bsp:license-status",
-          "value": "unresolved"
-        },
-        {
-          "name": "bsp:license-evidence",
-          "value": "Document/SBOM/evidence/binary-license-database.json"
-        },
-        {
-          "name": "bsp:license-evidence-record",
-          "value": "artifact:49d5d003705d90871771773f3fedd6105822b214301ee5916234541d890ca4fe:a2cf5bc16c578adc"
-        },
-        {
-          "name": "bsp:artifact-binding",
-          "value": "SHA-256: 49d5d003705d90871771773f3fedd6105822b214301ee5916234541d890ca4fe"
-        },
-        {
-          "name": "bsp:release-blocker",
-          "value": "LIC-01"
-        },
-        {
-          "name": "bsp:license-evidence-sha256",
-          "value": "10a4f5effcc8a0c2746970db4f2bcaaa2d675a4eed362ebf390939206b021c5e"
-        }
-      ],
-      "evidence": {
-        "occurrences": [
-          {
-            "location": "SampleCode/NuMaker-M03xBT/BLE/Source/Lib/BLELIB_Keil_PC.lib"
-          }
-        ]
-      }
-    },
-    {
-      "type": "file",
-      "bom-ref": "artifact:453638963a71ec7ee9fe920b48e5e747cb00a3c616242247df2dc0085dbda7e2:dc36946726e4af10",
-      "name": "SampleCode/NuMaker-M03xBT/BLE/Source/Lib/libBLELIB_GCC_C.a",
-      "version": "V3.07.000-71-g4dc3d5af",
-      "supplier": {
-        "name": "Nuvoton Technology Corp.",
-        "url": [
-          "https://www.nuvoton.com"
-        ]
-      },
-      "purl": "pkg:generic/nuvoton/m031bsp-binary@V3.07.000-71-g4dc3d5af?file_path=SampleCode%2FNuMaker-M03xBT%2FBLE%2FSource%2FLib%2FlibBLELIB_GCC_C.a",
-      "hashes": [
-        {
-          "alg": "SHA-256",
-          "content": "453638963a71ec7ee9fe920b48e5e747cb00a3c616242247df2dc0085dbda7e2"
-        }
-      ],
-      "licenses": [
-        {
-          "expression": "LicenseRef-Unresolved-Pending-Evidence"
-        }
-      ],
-      "scope": "required",
-      "description": "Binary artifact distributed in the M031BSP test-sample scope.",
-      "properties": [
-        {
-          "name": "bsp:sbom-category",
-          "value": "test-sample"
-        },
-        {
-          "name": "bsp:component-origin",
-          "value": "first-party"
-        },
-        {
-          "name": "bsp:identity-basis",
-          "value": "exact distributed file path, SHA-256, and BSP release"
-        },
-        {
-          "name": "bsp:path",
-          "value": "SampleCode/NuMaker-M03xBT/BLE/Source/Lib/libBLELIB_GCC_C.a"
-        },
-        {
-          "name": "bsp:component-granularity",
-          "value": "file"
-        },
-        {
-          "name": "bsp:license-status",
-          "value": "unresolved"
-        },
-        {
-          "name": "bsp:license-evidence",
-          "value": "Document/SBOM/evidence/binary-license-database.json"
-        },
-        {
-          "name": "bsp:license-evidence-record",
-          "value": "artifact:453638963a71ec7ee9fe920b48e5e747cb00a3c616242247df2dc0085dbda7e2:dc36946726e4af10"
-        },
-        {
-          "name": "bsp:artifact-binding",
-          "value": "SHA-256: 453638963a71ec7ee9fe920b48e5e747cb00a3c616242247df2dc0085dbda7e2"
-        },
-        {
-          "name": "bsp:release-blocker",
-          "value": "LIC-01"
-        },
-        {
-          "name": "bsp:license-evidence-sha256",
-          "value": "10a4f5effcc8a0c2746970db4f2bcaaa2d675a4eed362ebf390939206b021c5e"
-        }
-      ],
-      "evidence": {
-        "occurrences": [
-          {
-            "location": "SampleCode/NuMaker-M03xBT/BLE/Source/Lib/libBLELIB_GCC_C.a"
-          }
-        ]
-      }
-    },
-    {
-      "type": "file",
-      "bom-ref": "artifact:9614e3743d25acc0baa4fb209f06685fcbc639ba4a344a5159b3c80388d50b47:395c5cd7d9cae89e",
-      "name": "SampleCode/NuMaker-M03xBT/BLE/Source/Lib/libBLELIB_GCC_NOCONN.a",
-      "version": "V3.07.000-71-g4dc3d5af",
-      "supplier": {
-        "name": "Nuvoton Technology Corp.",
-        "url": [
-          "https://www.nuvoton.com"
-        ]
-      },
-      "purl": "pkg:generic/nuvoton/m031bsp-binary@V3.07.000-71-g4dc3d5af?file_path=SampleCode%2FNuMaker-M03xBT%2FBLE%2FSource%2FLib%2FlibBLELIB_GCC_NOCONN.a",
-      "hashes": [
-        {
-          "alg": "SHA-256",
-          "content": "9614e3743d25acc0baa4fb209f06685fcbc639ba4a344a5159b3c80388d50b47"
-        }
-      ],
-      "licenses": [
-        {
-          "expression": "LicenseRef-Unresolved-Pending-Evidence"
-        }
-      ],
-      "scope": "required",
-      "description": "Binary artifact distributed in the M031BSP test-sample scope.",
-      "properties": [
-        {
-          "name": "bsp:sbom-category",
-          "value": "test-sample"
-        },
-        {
-          "name": "bsp:component-origin",
-          "value": "first-party"
-        },
-        {
-          "name": "bsp:identity-basis",
-          "value": "exact distributed file path, SHA-256, and BSP release"
-        },
-        {
-          "name": "bsp:path",
-          "value": "SampleCode/NuMaker-M03xBT/BLE/Source/Lib/libBLELIB_GCC_NOCONN.a"
-        },
-        {
-          "name": "bsp:component-granularity",
-          "value": "file"
-        },
-        {
-          "name": "bsp:license-status",
-          "value": "unresolved"
-        },
-        {
-          "name": "bsp:license-evidence",
-          "value": "Document/SBOM/evidence/binary-license-database.json"
-        },
-        {
-          "name": "bsp:license-evidence-record",
-          "value": "artifact:9614e3743d25acc0baa4fb209f06685fcbc639ba4a344a5159b3c80388d50b47:395c5cd7d9cae89e"
-        },
-        {
-          "name": "bsp:artifact-binding",
-          "value": "SHA-256: 9614e3743d25acc0baa4fb209f06685fcbc639ba4a344a5159b3c80388d50b47"
-        },
-        {
-          "name": "bsp:release-blocker",
-          "value": "LIC-01"
-        },
-        {
-          "name": "bsp:license-evidence-sha256",
-          "value": "10a4f5effcc8a0c2746970db4f2bcaaa2d675a4eed362ebf390939206b021c5e"
-        }
-      ],
-      "evidence": {
-        "occurrences": [
-          {
-            "location": "SampleCode/NuMaker-M03xBT/BLE/Source/Lib/libBLELIB_GCC_NOCONN.a"
-          }
-        ]
-      }
-    },
-    {
-      "type": "file",
-      "bom-ref": "artifact:655e4f8c1a15742b5e4000d58918933f6a926013b22747334b0b8c43e0ff9f55:0df74fe587430c1c",
-      "name": "SampleCode/NuMaker-M03xBT/BLE/Source/Lib/libBLELIB_GCC_P.a",
-      "version": "V3.07.000-71-g4dc3d5af",
-      "supplier": {
-        "name": "Nuvoton Technology Corp.",
-        "url": [
-          "https://www.nuvoton.com"
-        ]
-      },
-      "purl": "pkg:generic/nuvoton/m031bsp-binary@V3.07.000-71-g4dc3d5af?file_path=SampleCode%2FNuMaker-M03xBT%2FBLE%2FSource%2FLib%2FlibBLELIB_GCC_P.a",
-      "hashes": [
-        {
-          "alg": "SHA-256",
-          "content": "655e4f8c1a15742b5e4000d58918933f6a926013b22747334b0b8c43e0ff9f55"
-        }
-      ],
-      "licenses": [
-        {
-          "expression": "LicenseRef-Unresolved-Pending-Evidence"
-        }
-      ],
-      "scope": "required",
-      "description": "Binary artifact distributed in the M031BSP test-sample scope.",
-      "properties": [
-        {
-          "name": "bsp:sbom-category",
-          "value": "test-sample"
-        },
-        {
-          "name": "bsp:component-origin",
-          "value": "first-party"
-        },
-        {
-          "name": "bsp:identity-basis",
-          "value": "exact distributed file path, SHA-256, and BSP release"
-        },
-        {
-          "name": "bsp:path",
-          "value": "SampleCode/NuMaker-M03xBT/BLE/Source/Lib/libBLELIB_GCC_P.a"
-        },
-        {
-          "name": "bsp:component-granularity",
-          "value": "file"
-        },
-        {
-          "name": "bsp:license-status",
-          "value": "unresolved"
-        },
-        {
-          "name": "bsp:license-evidence",
-          "value": "Document/SBOM/evidence/binary-license-database.json"
-        },
-        {
-          "name": "bsp:license-evidence-record",
-          "value": "artifact:655e4f8c1a15742b5e4000d58918933f6a926013b22747334b0b8c43e0ff9f55:0df74fe587430c1c"
-        },
-        {
-          "name": "bsp:artifact-binding",
-          "value": "SHA-256: 655e4f8c1a15742b5e4000d58918933f6a926013b22747334b0b8c43e0ff9f55"
-        },
-        {
-          "name": "bsp:release-blocker",
-          "value": "LIC-01"
-        },
-        {
-          "name": "bsp:license-evidence-sha256",
-          "value": "10a4f5effcc8a0c2746970db4f2bcaaa2d675a4eed362ebf390939206b021c5e"
-        }
-      ],
-      "evidence": {
-        "occurrences": [
-          {
-            "location": "SampleCode/NuMaker-M03xBT/BLE/Source/Lib/libBLELIB_GCC_P.a"
-          }
-        ]
-      }
-    },
-    {
-      "type": "file",
-      "bom-ref": "artifact:21788eb5a9664184ea9bd9ad268d4b03ffd955bb1c97514ebb93f712c6c6eace:f2410f8bd466f21b",
-      "name": "SampleCode/NuMaker-M03xBT/BLE/Source/Lib/libBLELIB_GCC_PC.a",
-      "version": "V3.07.000-71-g4dc3d5af",
-      "supplier": {
-        "name": "Nuvoton Technology Corp.",
-        "url": [
-          "https://www.nuvoton.com"
-        ]
-      },
-      "purl": "pkg:generic/nuvoton/m031bsp-binary@V3.07.000-71-g4dc3d5af?file_path=SampleCode%2FNuMaker-M03xBT%2FBLE%2FSource%2FLib%2FlibBLELIB_GCC_PC.a",
-      "hashes": [
-        {
-          "alg": "SHA-256",
-          "content": "21788eb5a9664184ea9bd9ad268d4b03ffd955bb1c97514ebb93f712c6c6eace"
-        }
-      ],
-      "licenses": [
-        {
-          "expression": "LicenseRef-Unresolved-Pending-Evidence"
-        }
-      ],
-      "scope": "required",
-      "description": "Binary artifact distributed in the M031BSP test-sample scope.",
-      "properties": [
-        {
-          "name": "bsp:sbom-category",
-          "value": "test-sample"
-        },
-        {
-          "name": "bsp:component-origin",
-          "value": "first-party"
-        },
-        {
-          "name": "bsp:identity-basis",
-          "value": "exact distributed file path, SHA-256, and BSP release"
-        },
-        {
-          "name": "bsp:path",
-          "value": "SampleCode/NuMaker-M03xBT/BLE/Source/Lib/libBLELIB_GCC_PC.a"
-        },
-        {
-          "name": "bsp:component-granularity",
-          "value": "file"
-        },
-        {
-          "name": "bsp:license-status",
-          "value": "unresolved"
-        },
-        {
-          "name": "bsp:license-evidence",
-          "value": "Document/SBOM/evidence/binary-license-database.json"
-        },
-        {
-          "name": "bsp:license-evidence-record",
-          "value": "artifact:21788eb5a9664184ea9bd9ad268d4b03ffd955bb1c97514ebb93f712c6c6eace:f2410f8bd466f21b"
-        },
-        {
-          "name": "bsp:artifact-binding",
-          "value": "SHA-256: 21788eb5a9664184ea9bd9ad268d4b03ffd955bb1c97514ebb93f712c6c6eace"
-        },
-        {
-          "name": "bsp:release-blocker",
-          "value": "LIC-01"
-        },
-        {
-          "name": "bsp:license-evidence-sha256",
-          "value": "10a4f5effcc8a0c2746970db4f2bcaaa2d675a4eed362ebf390939206b021c5e"
-        }
-      ],
-      "evidence": {
-        "occurrences": [
-          {
-            "location": "SampleCode/NuMaker-M03xBT/BLE/Source/Lib/libBLELIB_GCC_PC.a"
           }
         ]
       }
@@ -3113,7 +2187,7 @@
         },
         {
           "name": "bsp:license-evidence-sha256",
-          "value": "10a4f5effcc8a0c2746970db4f2bcaaa2d675a4eed362ebf390939206b021c5e"
+          "value": "070df97cf65713df820733803e99be6650fb69196e857dc76501d4c6dd899dc7"
         }
       ],
       "evidence": {
@@ -3192,7 +2266,7 @@
         },
         {
           "name": "bsp:license-evidence-sha256",
-          "value": "10a4f5effcc8a0c2746970db4f2bcaaa2d675a4eed362ebf390939206b021c5e"
+          "value": "070df97cf65713df820733803e99be6650fb69196e857dc76501d4c6dd899dc7"
         }
       ],
       "evidence": {
@@ -3271,7 +2345,7 @@
         },
         {
           "name": "bsp:license-evidence-sha256",
-          "value": "10a4f5effcc8a0c2746970db4f2bcaaa2d675a4eed362ebf390939206b021c5e"
+          "value": "070df97cf65713df820733803e99be6650fb69196e857dc76501d4c6dd899dc7"
         }
       ],
       "evidence": {
@@ -3350,7 +2424,7 @@
         },
         {
           "name": "bsp:license-evidence-sha256",
-          "value": "10a4f5effcc8a0c2746970db4f2bcaaa2d675a4eed362ebf390939206b021c5e"
+          "value": "070df97cf65713df820733803e99be6650fb69196e857dc76501d4c6dd899dc7"
         }
       ],
       "evidence": {
@@ -3429,7 +2503,7 @@
         },
         {
           "name": "bsp:license-evidence-sha256",
-          "value": "10a4f5effcc8a0c2746970db4f2bcaaa2d675a4eed362ebf390939206b021c5e"
+          "value": "070df97cf65713df820733803e99be6650fb69196e857dc76501d4c6dd899dc7"
         }
       ],
       "evidence": {
@@ -3508,7 +2582,7 @@
         },
         {
           "name": "bsp:license-evidence-sha256",
-          "value": "10a4f5effcc8a0c2746970db4f2bcaaa2d675a4eed362ebf390939206b021c5e"
+          "value": "070df97cf65713df820733803e99be6650fb69196e857dc76501d4c6dd899dc7"
         }
       ],
       "evidence": {
@@ -3587,7 +2661,7 @@
         },
         {
           "name": "bsp:license-evidence-sha256",
-          "value": "10a4f5effcc8a0c2746970db4f2bcaaa2d675a4eed362ebf390939206b021c5e"
+          "value": "070df97cf65713df820733803e99be6650fb69196e857dc76501d4c6dd899dc7"
         }
       ],
       "evidence": {
@@ -3666,7 +2740,7 @@
         },
         {
           "name": "bsp:license-evidence-sha256",
-          "value": "10a4f5effcc8a0c2746970db4f2bcaaa2d675a4eed362ebf390939206b021c5e"
+          "value": "070df97cf65713df820733803e99be6650fb69196e857dc76501d4c6dd899dc7"
         }
       ],
       "evidence": {
@@ -3734,7 +2808,7 @@
         },
         {
           "name": "bsp:license-evidence-sha256",
-          "value": "10a4f5effcc8a0c2746970db4f2bcaaa2d675a4eed362ebf390939206b021c5e"
+          "value": "070df97cf65713df820733803e99be6650fb69196e857dc76501d4c6dd899dc7"
         }
       ],
       "hashes": [
@@ -3835,7 +2909,7 @@
         },
         {
           "name": "bsp:license-evidence-sha256",
-          "value": "10a4f5effcc8a0c2746970db4f2bcaaa2d675a4eed362ebf390939206b021c5e"
+          "value": "070df97cf65713df820733803e99be6650fb69196e857dc76501d4c6dd899dc7"
         }
       ],
       "hashes": [
@@ -3946,7 +3020,7 @@
         },
         {
           "name": "bsp:license-evidence-sha256",
-          "value": "10a4f5effcc8a0c2746970db4f2bcaaa2d675a4eed362ebf390939206b021c5e"
+          "value": "070df97cf65713df820733803e99be6650fb69196e857dc76501d4c6dd899dc7"
         }
       ],
       "hashes": [
@@ -4057,7 +3131,7 @@
         },
         {
           "name": "bsp:license-evidence-sha256",
-          "value": "10a4f5effcc8a0c2746970db4f2bcaaa2d675a4eed362ebf390939206b021c5e"
+          "value": "070df97cf65713df820733803e99be6650fb69196e857dc76501d4c6dd899dc7"
         }
       ],
       "hashes": [
@@ -4140,9 +3214,19 @@
         },
         {
           "name": "bsp:license-evidence-sha256",
-          "value": "10a4f5effcc8a0c2746970db4f2bcaaa2d675a4eed362ebf390939206b021c5e"
+          "value": "070df97cf65713df820733803e99be6650fb69196e857dc76501d4c6dd899dc7"
+        },
+        {
+          "name": "bsp:component-origin",
+          "value": "first-party"
         }
-      ]
+      ],
+      "supplier": {
+        "name": "Nuvoton Technology Corp.",
+        "url": [
+          "https://www.nuvoton.com"
+        ]
+      }
     },
     {
       "type": "file",
@@ -4201,9 +3285,19 @@
         },
         {
           "name": "bsp:license-evidence-sha256",
-          "value": "10a4f5effcc8a0c2746970db4f2bcaaa2d675a4eed362ebf390939206b021c5e"
+          "value": "070df97cf65713df820733803e99be6650fb69196e857dc76501d4c6dd899dc7"
+        },
+        {
+          "name": "bsp:component-origin",
+          "value": "first-party"
         }
-      ]
+      ],
+      "supplier": {
+        "name": "Nuvoton Technology Corp.",
+        "url": [
+          "https://www.nuvoton.com"
+        ]
+      }
     },
     {
       "type": "file",
@@ -4262,9 +3356,19 @@
         },
         {
           "name": "bsp:license-evidence-sha256",
-          "value": "10a4f5effcc8a0c2746970db4f2bcaaa2d675a4eed362ebf390939206b021c5e"
+          "value": "070df97cf65713df820733803e99be6650fb69196e857dc76501d4c6dd899dc7"
+        },
+        {
+          "name": "bsp:component-origin",
+          "value": "first-party"
         }
-      ]
+      ],
+      "supplier": {
+        "name": "Nuvoton Technology Corp.",
+        "url": [
+          "https://www.nuvoton.com"
+        ]
+      }
     },
     {
       "type": "file",
@@ -4323,9 +3427,19 @@
         },
         {
           "name": "bsp:license-evidence-sha256",
-          "value": "10a4f5effcc8a0c2746970db4f2bcaaa2d675a4eed362ebf390939206b021c5e"
+          "value": "070df97cf65713df820733803e99be6650fb69196e857dc76501d4c6dd899dc7"
+        },
+        {
+          "name": "bsp:component-origin",
+          "value": "first-party"
         }
-      ]
+      ],
+      "supplier": {
+        "name": "Nuvoton Technology Corp.",
+        "url": [
+          "https://www.nuvoton.com"
+        ]
+      }
     },
     {
       "type": "file",
@@ -4384,9 +3498,19 @@
         },
         {
           "name": "bsp:license-evidence-sha256",
-          "value": "10a4f5effcc8a0c2746970db4f2bcaaa2d675a4eed362ebf390939206b021c5e"
+          "value": "070df97cf65713df820733803e99be6650fb69196e857dc76501d4c6dd899dc7"
+        },
+        {
+          "name": "bsp:component-origin",
+          "value": "first-party"
         }
-      ]
+      ],
+      "supplier": {
+        "name": "Nuvoton Technology Corp.",
+        "url": [
+          "https://www.nuvoton.com"
+        ]
+      }
     },
     {
       "type": "file",
@@ -4445,9 +3569,19 @@
         },
         {
           "name": "bsp:license-evidence-sha256",
-          "value": "10a4f5effcc8a0c2746970db4f2bcaaa2d675a4eed362ebf390939206b021c5e"
+          "value": "070df97cf65713df820733803e99be6650fb69196e857dc76501d4c6dd899dc7"
+        },
+        {
+          "name": "bsp:component-origin",
+          "value": "first-party"
         }
-      ]
+      ],
+      "supplier": {
+        "name": "Nuvoton Technology Corp.",
+        "url": [
+          "https://www.nuvoton.com"
+        ]
+      }
     },
     {
       "type": "file",
@@ -4506,9 +3640,19 @@
         },
         {
           "name": "bsp:license-evidence-sha256",
-          "value": "10a4f5effcc8a0c2746970db4f2bcaaa2d675a4eed362ebf390939206b021c5e"
+          "value": "070df97cf65713df820733803e99be6650fb69196e857dc76501d4c6dd899dc7"
+        },
+        {
+          "name": "bsp:component-origin",
+          "value": "first-party"
         }
-      ]
+      ],
+      "supplier": {
+        "name": "Nuvoton Technology Corp.",
+        "url": [
+          "https://www.nuvoton.com"
+        ]
+      }
     },
     {
       "type": "file",
@@ -4567,9 +3711,19 @@
         },
         {
           "name": "bsp:license-evidence-sha256",
-          "value": "10a4f5effcc8a0c2746970db4f2bcaaa2d675a4eed362ebf390939206b021c5e"
+          "value": "070df97cf65713df820733803e99be6650fb69196e857dc76501d4c6dd899dc7"
+        },
+        {
+          "name": "bsp:component-origin",
+          "value": "first-party"
         }
-      ]
+      ],
+      "supplier": {
+        "name": "Nuvoton Technology Corp.",
+        "url": [
+          "https://www.nuvoton.com"
+        ]
+      }
     },
     {
       "type": "file",
@@ -4628,9 +3782,19 @@
         },
         {
           "name": "bsp:license-evidence-sha256",
-          "value": "10a4f5effcc8a0c2746970db4f2bcaaa2d675a4eed362ebf390939206b021c5e"
+          "value": "070df97cf65713df820733803e99be6650fb69196e857dc76501d4c6dd899dc7"
+        },
+        {
+          "name": "bsp:component-origin",
+          "value": "first-party"
         }
-      ]
+      ],
+      "supplier": {
+        "name": "Nuvoton Technology Corp.",
+        "url": [
+          "https://www.nuvoton.com"
+        ]
+      }
     },
     {
       "type": "file",
@@ -4689,290 +3853,17 @@
         },
         {
           "name": "bsp:license-evidence-sha256",
-          "value": "10a4f5effcc8a0c2746970db4f2bcaaa2d675a4eed362ebf390939206b021c5e"
-        }
-      ]
-    },
-    {
-      "type": "application",
-      "bom-ref": "artifact:261a4b82b19e68ae7e2bed31b191ce016aa3219a4fdda2a3b2c63e220421987a:903ea295e7f25a4d",
-      "name": "NuBLE Android",
-      "version": "2.2.13",
-      "scope": "required",
-      "author": "Nuvoton Technology Corporation",
-      "supplier": {
-        "name": "Nuvoton Technology Corporation"
-      },
-      "purl": "pkg:generic/nuble-android@2.2.13",
-      "description": "Android BLE utility application.",
-      "licenses": [
-        {
-          "expression": "LicenseRef-Unresolved-Pending-Evidence"
-        }
-      ],
-      "properties": [
-        {
-          "name": "integration",
-          "value": "vendored_binary"
+          "value": "070df97cf65713df820733803e99be6650fb69196e857dc76501d4c6dd899dc7"
         },
         {
           "name": "bsp:component-origin",
           "value": "first-party"
-        },
-        {
-          "name": "bsp:component-source",
-          "value": "Nuvoton Technology Corporation"
-        },
-        {
-          "name": "bsp:evidence-file",
-          "value": "Document/SBOM/components/TestSampleView/sca_nuble_android.json"
-        },
-        {
-          "name": "bsp:version-evidence",
-          "value": "Tool/BLE/Android/NuBLE_v2.2.13-210728.apk"
-        },
-        {
-          "name": "bsp:included-in-product-firmware",
-          "value": "false"
-        },
-        {
-          "name": "bsp:runtime-dependency",
-          "value": "false"
-        },
-        {
-          "name": "bsp:path",
-          "value": "Tool/BLE/Android/NuBLE_v2.2.13-210728.apk"
-        },
-        {
-          "name": "bsp:component-granularity",
-          "value": "file"
-        },
-        {
-          "name": "bsp:license-status",
-          "value": "unresolved"
-        },
-        {
-          "name": "bsp:license-evidence",
-          "value": "Document/SBOM/evidence/binary-license-database.json"
-        },
-        {
-          "name": "bsp:license-evidence-record",
-          "value": "artifact:261a4b82b19e68ae7e2bed31b191ce016aa3219a4fdda2a3b2c63e220421987a:903ea295e7f25a4d"
-        },
-        {
-          "name": "bsp:artifact-binding",
-          "value": "SHA-256: 261a4b82b19e68ae7e2bed31b191ce016aa3219a4fdda2a3b2c63e220421987a"
-        },
-        {
-          "name": "bsp:release-blocker",
-          "value": "EVID-01"
-        },
-        {
-          "name": "bsp:license-evidence-sha256",
-          "value": "10a4f5effcc8a0c2746970db4f2bcaaa2d675a4eed362ebf390939206b021c5e"
         }
       ],
-      "hashes": [
-        {
-          "alg": "SHA-256",
-          "content": "261a4b82b19e68ae7e2bed31b191ce016aa3219a4fdda2a3b2c63e220421987a"
-        }
-      ],
-      "evidence": {
-        "occurrences": [
-          {
-            "location": "Tool/BLE/Android/NuBLE_v2.2.13-210728.apk"
-          }
-        ]
-      }
-    },
-    {
-      "type": "application",
-      "bom-ref": "artifact:d00ad71a871c4e0838761f0ba4b976a7bba1ff7f7d006e513a62e74f17dadd44:df658793e1d20e85",
-      "name": "BLE_DTM_Lab_Test_Tool",
-      "version": "1.0.0.1",
-      "scope": "required",
-      "author": "Nuvoton Technology Corporation",
       "supplier": {
-        "name": "Nuvoton Technology Corp."
-      },
-      "purl": "pkg:generic/ble-dtm-lab-test-tool@1.0.0.1",
-      "description": "BLE DTM laboratory testing utility.",
-      "licenses": [
-        {
-          "license": {
-            "id": "Apache-2.0"
-          }
-        }
-      ],
-      "properties": [
-        {
-          "name": "integration",
-          "value": "vendored_binary"
-        },
-        {
-          "name": "bsp:component-origin",
-          "value": "first-party"
-        },
-        {
-          "name": "bsp:component-source",
-          "value": "Nuvoton Technology Corporation"
-        },
-        {
-          "name": "bsp:evidence-file",
-          "value": "Document/SBOM/components/TestSampleView/sca_ble_dtm_lab_test_tool.json"
-        },
-        {
-          "name": "bsp:version-evidence",
-          "value": "Tool/BLE/BLE_DTM_Lab_Test_Tool_v1.6B.exe"
-        },
-        {
-          "name": "bsp:included-in-product-firmware",
-          "value": "false"
-        },
-        {
-          "name": "bsp:runtime-dependency",
-          "value": "false"
-        },
-        {
-          "name": "bsp:path",
-          "value": "Tool/BLE/BLE_DTM_Lab_Test_Tool_v1.6B.exe"
-        },
-        {
-          "name": "bsp:component-granularity",
-          "value": "file"
-        },
-        {
-          "name": "bsp:license-status",
-          "value": "identified-from-formal-hash-bound-evidence"
-        },
-        {
-          "name": "bsp:license-evidence",
-          "value": "Document/SBOM/evidence/binary-license-database.json"
-        },
-        {
-          "name": "bsp:license-evidence-record",
-          "value": "artifact:d00ad71a871c4e0838761f0ba4b976a7bba1ff7f7d006e513a62e74f17dadd44:df658793e1d20e85"
-        },
-        {
-          "name": "bsp:artifact-binding",
-          "value": "SHA-256: d00ad71a871c4e0838761f0ba4b976a7bba1ff7f7d006e513a62e74f17dadd44"
-        },
-        {
-          "name": "bsp:observed-license-claims",
-          "value": "[\"Apache-2.0\",\"LicenseRef-Nuvoton-Proprietary\"]"
-        },
-        {
-          "name": "bsp:license-evidence-sha256",
-          "value": "10a4f5effcc8a0c2746970db4f2bcaaa2d675a4eed362ebf390939206b021c5e"
-        }
-      ],
-      "hashes": [
-        {
-          "alg": "SHA-256",
-          "content": "d00ad71a871c4e0838761f0ba4b976a7bba1ff7f7d006e513a62e74f17dadd44"
-        }
-      ],
-      "evidence": {
-        "occurrences": [
-          {
-            "location": "Tool/BLE/BLE_DTM_Lab_Test_Tool_v1.6B.exe"
-          }
-        ]
-      }
-    },
-    {
-      "type": "application",
-      "bom-ref": "artifact:51a18e92a4e8cc77624fd917bddca59bdebb8b6aa369e73482d6376b4935b0c4:8a410d2341ad85c4",
-      "name": "FOTA Tool",
-      "version": "1.0.0.0",
-      "scope": "required",
-      "author": "Nuvoton Technology Corporation",
-      "supplier": {
-        "name": "Nuvoton Technology Corp."
-      },
-      "purl": "pkg:generic/fota-tool@1.0.0.0",
-      "description": "Bluetooth firmware over-the-air update utility.",
-      "licenses": [
-        {
-          "license": {
-            "id": "Apache-2.0"
-          }
-        }
-      ],
-      "properties": [
-        {
-          "name": "integration",
-          "value": "vendored_binary"
-        },
-        {
-          "name": "bsp:component-origin",
-          "value": "first-party"
-        },
-        {
-          "name": "bsp:component-source",
-          "value": "Nuvoton Technology Corporation"
-        },
-        {
-          "name": "bsp:evidence-file",
-          "value": "Document/SBOM/components/TestSampleView/sca_fota_tool.json"
-        },
-        {
-          "name": "bsp:version-evidence",
-          "value": "Tool/BLE/FOTA_Tool_v0.0.3_210423.exe"
-        },
-        {
-          "name": "bsp:included-in-product-firmware",
-          "value": "false"
-        },
-        {
-          "name": "bsp:runtime-dependency",
-          "value": "false"
-        },
-        {
-          "name": "bsp:path",
-          "value": "Tool/BLE/FOTA_Tool_v0.0.3_210423.exe"
-        },
-        {
-          "name": "bsp:component-granularity",
-          "value": "file"
-        },
-        {
-          "name": "bsp:license-status",
-          "value": "identified-from-formal-hash-bound-evidence"
-        },
-        {
-          "name": "bsp:license-evidence",
-          "value": "Document/SBOM/evidence/binary-license-database.json"
-        },
-        {
-          "name": "bsp:license-evidence-record",
-          "value": "artifact:51a18e92a4e8cc77624fd917bddca59bdebb8b6aa369e73482d6376b4935b0c4:8a410d2341ad85c4"
-        },
-        {
-          "name": "bsp:artifact-binding",
-          "value": "SHA-256: 51a18e92a4e8cc77624fd917bddca59bdebb8b6aa369e73482d6376b4935b0c4"
-        },
-        {
-          "name": "bsp:observed-license-claims",
-          "value": "[\"Apache-2.0\",\"LicenseRef-Nuvoton-Proprietary\"]"
-        },
-        {
-          "name": "bsp:license-evidence-sha256",
-          "value": "10a4f5effcc8a0c2746970db4f2bcaaa2d675a4eed362ebf390939206b021c5e"
-        }
-      ],
-      "hashes": [
-        {
-          "alg": "SHA-256",
-          "content": "51a18e92a4e8cc77624fd917bddca59bdebb8b6aa369e73482d6376b4935b0c4"
-        }
-      ],
-      "evidence": {
-        "occurrences": [
-          {
-            "location": "Tool/BLE/FOTA_Tool_v0.0.3_210423.exe"
-          }
+        "name": "Nuvoton Technology Corp.",
+        "url": [
+          "https://www.nuvoton.com"
         ]
       }
     },
@@ -5054,7 +3945,7 @@
         },
         {
           "name": "bsp:license-evidence-sha256",
-          "value": "10a4f5effcc8a0c2746970db4f2bcaaa2d675a4eed362ebf390939206b021c5e"
+          "value": "070df97cf65713df820733803e99be6650fb69196e857dc76501d4c6dd899dc7"
         }
       ],
       "hashes": [
@@ -5097,7 +3988,7 @@
         },
         {
           "name": "bsp:component-origin",
-          "value": "first-party"
+          "value": "third-party"
         },
         {
           "name": "bsp:identity-basis",
@@ -5133,7 +4024,7 @@
         },
         {
           "name": "bsp:license-evidence-sha256",
-          "value": "10a4f5effcc8a0c2746970db4f2bcaaa2d675a4eed362ebf390939206b021c5e"
+          "value": "070df97cf65713df820733803e99be6650fb69196e857dc76501d4c6dd899dc7"
         }
       ],
       "evidence": {
@@ -5142,6 +4033,9 @@
             "location": "Tool/HIDCtrlTransferTest/HIDCtrlTransferTest/hid.lib"
           }
         ]
+      },
+      "supplier": {
+        "name": "Microsoft Corporation"
       }
     },
     {
@@ -5170,7 +4064,7 @@
         },
         {
           "name": "bsp:component-origin",
-          "value": "first-party"
+          "value": "third-party"
         },
         {
           "name": "bsp:identity-basis",
@@ -5206,7 +4100,7 @@
         },
         {
           "name": "bsp:license-evidence-sha256",
-          "value": "10a4f5effcc8a0c2746970db4f2bcaaa2d675a4eed362ebf390939206b021c5e"
+          "value": "070df97cf65713df820733803e99be6650fb69196e857dc76501d4c6dd899dc7"
         }
       ],
       "evidence": {
@@ -5215,6 +4109,9 @@
             "location": "Tool/HIDCtrlTransferTest/HIDCtrlTransferTest/hidclass.lib"
           }
         ]
+      },
+      "supplier": {
+        "name": "Microsoft Corporation"
       }
     },
     {
@@ -5243,7 +4140,7 @@
         },
         {
           "name": "bsp:component-origin",
-          "value": "first-party"
+          "value": "third-party"
         },
         {
           "name": "bsp:identity-basis",
@@ -5279,7 +4176,7 @@
         },
         {
           "name": "bsp:license-evidence-sha256",
-          "value": "10a4f5effcc8a0c2746970db4f2bcaaa2d675a4eed362ebf390939206b021c5e"
+          "value": "070df97cf65713df820733803e99be6650fb69196e857dc76501d4c6dd899dc7"
         }
       ],
       "evidence": {
@@ -5288,6 +4185,9 @@
             "location": "Tool/HIDCtrlTransferTest/HIDCtrlTransferTest/hidparse.lib"
           }
         ]
+      },
+      "supplier": {
+        "name": "Microsoft Corporation"
       }
     },
     {
@@ -5316,7 +4216,7 @@
         },
         {
           "name": "bsp:component-origin",
-          "value": "first-party"
+          "value": "third-party"
         },
         {
           "name": "bsp:identity-basis",
@@ -5352,7 +4252,7 @@
         },
         {
           "name": "bsp:license-evidence-sha256",
-          "value": "10a4f5effcc8a0c2746970db4f2bcaaa2d675a4eed362ebf390939206b021c5e"
+          "value": "070df97cf65713df820733803e99be6650fb69196e857dc76501d4c6dd899dc7"
         }
       ],
       "evidence": {
@@ -5361,6 +4261,9 @@
             "location": "Tool/HIDCtrlTransferTest/HIDCtrlTransferTest/setupapi.lib"
           }
         ]
+      },
+      "supplier": {
+        "name": "Microsoft Corporation"
       }
     },
     {
@@ -5441,7 +4344,7 @@
         },
         {
           "name": "bsp:license-evidence-sha256",
-          "value": "10a4f5effcc8a0c2746970db4f2bcaaa2d675a4eed362ebf390939206b021c5e"
+          "value": "070df97cf65713df820733803e99be6650fb69196e857dc76501d4c6dd899dc7"
         }
       ],
       "hashes": [
@@ -5484,7 +4387,7 @@
         },
         {
           "name": "bsp:component-origin",
-          "value": "first-party"
+          "value": "third-party"
         },
         {
           "name": "bsp:identity-basis",
@@ -5520,7 +4423,7 @@
         },
         {
           "name": "bsp:license-evidence-sha256",
-          "value": "10a4f5effcc8a0c2746970db4f2bcaaa2d675a4eed362ebf390939206b021c5e"
+          "value": "070df97cf65713df820733803e99be6650fb69196e857dc76501d4c6dd899dc7"
         }
       ],
       "evidence": {
@@ -5529,6 +4432,9 @@
             "location": "Tool/HIDTransferTest/HIDTransferTest/hid.lib"
           }
         ]
+      },
+      "supplier": {
+        "name": "Microsoft Corporation"
       }
     }
   ],
@@ -5554,18 +4460,6 @@
         "artifact:6265ae9ae5c49f515613f0b749ad8390a1b34ca326203318bffeb6c2c281d2d0:24a26b41086e9a93",
         "artifact:c7649879a10c9332fc0f9744c7e3224647aee9e7e62c7e21cf9e987462e3dd06:bd42d6bd491296ab",
         "artifact:ebe3b7708dd974ee87efed3113028d266af87ca8dbae77c47c6f7612824d3d6c:e3b02a89dec958d0",
-        "artifact:33a3b1f4e86efb81d1a35dcc77cf272ef9bebe8236b09a090cc2e572d9e5d24e:68daff7a084996eb",
-        "artifact:97e4d9fa81a36946e94b9d8fbb5886cb32c1fda2c2b19eb108106ddbb7c3e2be:421520d4561401ee",
-        "artifact:0d33530ec5017c0bfebe3fe6390a52c45328b595fbf979be6a15abc04abdf05d:e72e28f209ca554a",
-        "artifact:58a70080eec54b63fd3f8a226d24dccf25579cf67fd395ef21c422352b582ff2:8267bdca0012f11f",
-        "artifact:b3e1cd55e2f06c320c685c9c8e3a15b03e997f938a61de2659a2c0d94c351103:4029f756d5aba6ea",
-        "artifact:22732d5f78af439ab83c4c2565c54003fa9f31fb7c017d92dff4e5cf5f534947:516963b5f6d58de4",
-        "artifact:205f8f4811e14f61364002363b4dec68a6caa98ab6cb05ec6b33f98d3020e8fe:53e4bcc516bd2598",
-        "artifact:49d5d003705d90871771773f3fedd6105822b214301ee5916234541d890ca4fe:a2cf5bc16c578adc",
-        "artifact:453638963a71ec7ee9fe920b48e5e747cb00a3c616242247df2dc0085dbda7e2:dc36946726e4af10",
-        "artifact:9614e3743d25acc0baa4fb209f06685fcbc639ba4a344a5159b3c80388d50b47:395c5cd7d9cae89e",
-        "artifact:655e4f8c1a15742b5e4000d58918933f6a926013b22747334b0b8c43e0ff9f55:0df74fe587430c1c",
-        "artifact:21788eb5a9664184ea9bd9ad268d4b03ffd955bb1c97514ebb93f712c6c6eace:f2410f8bd466f21b",
         "artifact:fff05ae5fc2ca8b59143a8439b68f12913909fb279cc75211b39ec8e8728e51a:319f82be2aceb655",
         "artifact:fa4361f326707722d8f8053a7d8aedf6063b800864635ed0201ef0160593d921:6dd0d472170e5ddc",
         "artifact:46c736165ed4d4fd8ed429e4a61434e7d3a87b517746e33c070894a210010680:cf7b4ae79b3290df",
@@ -5588,9 +4482,6 @@
         "artifact:7b81c10c81dead4c1e2b1226f6ab378887aea5e58a56f33941008a0ee693371b:ff9e5b938c467588",
         "artifact:bac75c972b9aaa66b7b7b54a8894eeadaa32812c6db9c66fbfbcaac160b075ad:0e1f8b1e33a3d7b0",
         "artifact:9039ff5dc29a10ce09c78a33a994f3fb499ae8890b6d8d930e25905982608628:9e592c992b33fd33",
-        "artifact:261a4b82b19e68ae7e2bed31b191ce016aa3219a4fdda2a3b2c63e220421987a:903ea295e7f25a4d",
-        "artifact:d00ad71a871c4e0838761f0ba4b976a7bba1ff7f7d006e513a62e74f17dadd44:df658793e1d20e85",
-        "artifact:51a18e92a4e8cc77624fd917bddca59bdebb8b6aa369e73482d6376b4935b0c4:8a410d2341ad85c4",
         "artifact:9099be6e12479e50b0706e3dfe1828fa4fd62dcbcc0c2a462db1783b35ecac5f:78228f8aaa1ab4cb",
         "artifact:3f80f3213b65a99268cc19e38b1378cf381e8cb92730290ed4fce9c3e55dc756:d82c4a2c407f62ac",
         "artifact:8b8721bf4e19b875082e5c0bbcdd191fc00442ca755f66947e5b21a8862ad3d4:275f308d9b6e7762",
@@ -5670,54 +4561,6 @@
     },
     {
       "ref": "artifact:ebe3b7708dd974ee87efed3113028d266af87ca8dbae77c47c6f7612824d3d6c:e3b02a89dec958d0",
-      "dependsOn": []
-    },
-    {
-      "ref": "artifact:33a3b1f4e86efb81d1a35dcc77cf272ef9bebe8236b09a090cc2e572d9e5d24e:68daff7a084996eb",
-      "dependsOn": []
-    },
-    {
-      "ref": "artifact:97e4d9fa81a36946e94b9d8fbb5886cb32c1fda2c2b19eb108106ddbb7c3e2be:421520d4561401ee",
-      "dependsOn": []
-    },
-    {
-      "ref": "artifact:0d33530ec5017c0bfebe3fe6390a52c45328b595fbf979be6a15abc04abdf05d:e72e28f209ca554a",
-      "dependsOn": []
-    },
-    {
-      "ref": "artifact:58a70080eec54b63fd3f8a226d24dccf25579cf67fd395ef21c422352b582ff2:8267bdca0012f11f",
-      "dependsOn": []
-    },
-    {
-      "ref": "artifact:b3e1cd55e2f06c320c685c9c8e3a15b03e997f938a61de2659a2c0d94c351103:4029f756d5aba6ea",
-      "dependsOn": []
-    },
-    {
-      "ref": "artifact:22732d5f78af439ab83c4c2565c54003fa9f31fb7c017d92dff4e5cf5f534947:516963b5f6d58de4",
-      "dependsOn": []
-    },
-    {
-      "ref": "artifact:205f8f4811e14f61364002363b4dec68a6caa98ab6cb05ec6b33f98d3020e8fe:53e4bcc516bd2598",
-      "dependsOn": []
-    },
-    {
-      "ref": "artifact:49d5d003705d90871771773f3fedd6105822b214301ee5916234541d890ca4fe:a2cf5bc16c578adc",
-      "dependsOn": []
-    },
-    {
-      "ref": "artifact:453638963a71ec7ee9fe920b48e5e747cb00a3c616242247df2dc0085dbda7e2:dc36946726e4af10",
-      "dependsOn": []
-    },
-    {
-      "ref": "artifact:9614e3743d25acc0baa4fb209f06685fcbc639ba4a344a5159b3c80388d50b47:395c5cd7d9cae89e",
-      "dependsOn": []
-    },
-    {
-      "ref": "artifact:655e4f8c1a15742b5e4000d58918933f6a926013b22747334b0b8c43e0ff9f55:0df74fe587430c1c",
-      "dependsOn": []
-    },
-    {
-      "ref": "artifact:21788eb5a9664184ea9bd9ad268d4b03ffd955bb1c97514ebb93f712c6c6eace:f2410f8bd466f21b",
       "dependsOn": []
     },
     {
@@ -5809,18 +4652,6 @@
       "dependsOn": []
     },
     {
-      "ref": "artifact:261a4b82b19e68ae7e2bed31b191ce016aa3219a4fdda2a3b2c63e220421987a:903ea295e7f25a4d",
-      "dependsOn": []
-    },
-    {
-      "ref": "artifact:d00ad71a871c4e0838761f0ba4b976a7bba1ff7f7d006e513a62e74f17dadd44:df658793e1d20e85",
-      "dependsOn": []
-    },
-    {
-      "ref": "artifact:51a18e92a4e8cc77624fd917bddca59bdebb8b6aa369e73482d6376b4935b0c4:8a410d2341ad85c4",
-      "dependsOn": []
-    },
-    {
       "ref": "artifact:9099be6e12479e50b0706e3dfe1828fa4fd62dcbcc0c2a462db1783b35ecac5f:78228f8aaa1ab4cb",
       "dependsOn": []
     },
@@ -5848,5 +4679,16 @@
       "ref": "artifact:22bcccaed9b092f4ab2aa12e1471959ed1847296f350bb6d7390b0718fdb5ca4:43e8a20b5287d05e",
       "dependsOn": []
     }
-  ]
+  ],
+  "signature": {
+    "algorithm": "ES256",
+    "keyId": "M031BSP-internal-test",
+    "publicKey": {
+      "kty": "EC",
+      "crv": "P-256",
+      "x": "K5qm2IwKBj0LyPh_gOiRy4REyOjZLiQ5Q6GWYljOBuA",
+      "y": "bwPbMuGwSo0gstksq0G1UOkzXy1TlznFYAznyf_DUxo"
+    },
+    "value": "FyB7ZaOB4hxMYxcvcrRUtCuPiu9ON7RADzcXRJZxwzsb-XD8kjmRQikx8GfWQVKfjIZ1wb5o8ngps091mDDPgQ"
+  }
 }
