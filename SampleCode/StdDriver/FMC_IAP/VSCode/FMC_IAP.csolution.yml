@@ -6,7 +6,6 @@ solution:
     - compiler: GCC@>=10.3.1
   build-types:
     - type: Release         # build-type name, used in context with: .Release
-      optimize: balanced    # balanced optimization
       debug: on             # generate debug info. for the release build (Set off to disable)
   target-types:
     - type: ARMCLANG

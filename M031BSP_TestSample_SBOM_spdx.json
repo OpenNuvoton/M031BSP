@@ -1,0 +1,1424 @@
+{
+  "spdxVersion": "SPDX-2.3",
+  "dataLicense": "CC0-1.0",
+  "SPDXID": "SPDXRef-DOCUMENT",
+  "name": "MCU Test Sample (SPDX conversion candidate)",
+  "documentNamespace": "https://spdx.org/spdxdocs/m031bsp-e8aa2dc1-4540-595a-a8ed-619020a469f0",
+  "creationInfo": {
+    "created": "2026-12-14T02:59:50Z",
+    "creators": [
+      "Tool: M031BSP-CycloneDX-to-SPDX-1.0"
+    ],
+    "comment": "Derived from M031BSP_TestSample_SBOM_cdx.json; SHA-256: d92a978c4da85893a3140236e1ff5ddc79ef6bad2f307d7ccbf43b87354fb6a8. This document is unsigned and release is blocked. Original CycloneDX component fields are preserved in SPDX comments. NOASSERTION does not mean no license applies."
+  },
+  "packages": [
+    {
+      "SPDXID": "SPDXRef-b89c1ff4346dfe4903447d2740eb5161007a24200954d5c28d7f1ce562154e2c",
+      "name": "MCU Test Sample",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "Apache-2.0",
+      "copyrightText": "NOASSERTION",
+      "comment": "Original CycloneDX component (JSON): {\"bom-ref\":\"0c318f422c21e438\",\"licenses\":[{\"license\":{\"id\":\"Apache-2.0\"}}],\"name\":\"MCU Test Sample\",\"properties\":[{\"name\":\"bsp:scope\",\"value\":\"Components used only for examples, demonstrations, validation, host-side utilities, or testing; not included in product runtime unless explicitly integrated by the user.\"},{\"name\":\"bsp:scope-policy-file\",\"value\":\"test-sample-scope.yaml\"},{\"name\":\"bsp:runtime-scope\",\"value\":\"false\"},{\"name\":\"bsp:included-in-product-firmware\",\"value\":\"false\"},{\"name\":\"bsp:test-sample-scope-include-path\",\"value\":\"SampleCode/\"},{\"name\":\"bsp:test-sample-scope-include-path\",\"value\":\"ThirdParty/\"},{\"name\":\"bsp:test-sample-scope-include-path\",\"value\":\"Tool/\"},{\"name\":\"bsp:test-sample-scope-exclude-path\",\"value\":\"Document/\"},{\"name\":\"bsp:test-sample-scope-exclude-path\",\"value\":\"Library/\"},{\"name\":\"bsp:formal-source-commit\",\"value\":\"4dc3d5af62330f8a4366d2392c3b2f773200b3ab\"},{\"name\":\"bsp:sbom-sync-base-commit\",\"value\":\"14039966eeb207be101a34d1de4942fc09864af3\"},{\"name\":\"bsp:release-state\",\"value\":\"pending\"},{\"name\":\"bsp:distribution-state\",\"value\":\"pending\"},{\"name\":\"bsp:scan-status\",\"value\":\"blocked-pending-identity\"},{\"name\":\"bsp:vex-status\",\"value\":\"not_assessed\"},{\"name\":\"bsp:security-approval\",\"value\":\"pending\"},{\"name\":\"bsp:release-gate\",\"value\":\"blocked\"},{\"name\":\"bsp:sbom-category\",\"value\":\"test-sample\"},{\"name\":\"bsp:license-evidence\",\"value\":\"LICENSE\"},{\"name\":\"bsp:license-evidence-sha256\",\"value\":\"49bbe9114e49214df2ccc324cb3ac8d1d1aa1c3a0947f94c286765e86647b32e\"},{\"name\":\"bsp:notice-evidence\",\"value\":\"NOTICE\"},{\"name\":\"bsp:notice-evidence-sha256\",\"value\":\"2e0ea189389b3d07cdf25707d7e49c3938684a904b40d93fe1dbe2a52bf4d642\"}],\"purl\":\"pkg:generic/nuvoton/mcu-test-sample@V3.07.000-71-g4dc3d5af\",\"supplier\":{\"name\":\"Nuvoton Technology Corp.\",\"url\":[\"https://www.nuvoton.com\"]},\"type\":\"application\",\"version\":\"V3.07.000-71-g4dc3d5af\"}",
+      "versionInfo": "V3.07.000-71-g4dc3d5af",
+      "supplier": "Organization: Nuvoton Technology Corp.",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:generic/nuvoton/mcu-test-sample@V3.07.000-71-g4dc3d5af"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-e0b56810de3672e31d6eaef402eb772d698fac8e07f9806bbd6f8fdd07fde3ce",
+      "name": "M031 SampleCode",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "Apache-2.0",
+      "copyrightText": "NOASSERTION",
+      "comment": "Original CycloneDX component (JSON): {\"bom-ref\":\"m031bsp:test-sample-component:samplecode\",\"description\":\"Directory-level first-party BSP test-sample component included from test-sample scope path SampleCode/\",\"hashes\":[{\"alg\":\"SHA-256\",\"content\":\"5f5ce43c4006a9b4e89d21f9abebe829f0877199d1334d7de6dee75be63122bf\"}],\"licenses\":[{\"license\":{\"id\":\"Apache-2.0\"}}],\"name\":\"M031 SampleCode\",\"properties\":[{\"name\":\"bsp:sbom-category\",\"value\":\"test-sample\"},{\"name\":\"bsp:component-origin\",\"value\":\"first-party\"},{\"name\":\"bsp:component-granularity\",\"value\":\"directory\"},{\"name\":\"bsp:scope-policy-file\",\"value\":\"test-sample-scope.yaml\"},{\"name\":\"bsp:runtime-scope\",\"value\":\"false\"},{\"name\":\"bsp:included-in-product-firmware\",\"value\":\"false\"},{\"name\":\"bsp:path\",\"value\":\"SampleCode\"},{\"name\":\"bsp:component-hash-algorithm\",\"value\":\"sha256-path-nul-content-nul-v1\"},{\"name\":\"bsp:component-hash-file-count\",\"value\":\"5856\"}],\"purl\":\"pkg:generic/nuvoton/samplecode@V3.07.000-71-g4dc3d5af\",\"scope\":\"required\",\"supplier\":{\"name\":\"Nuvoton Technology Corp.\",\"url\":[\"https://www.nuvoton.com\"]},\"type\":\"application\",\"version\":\"V3.07.000-71-g4dc3d5af\"}",
+      "versionInfo": "V3.07.000-71-g4dc3d5af",
+      "description": "Directory-level first-party BSP test-sample component included from test-sample scope path SampleCode/",
+      "supplier": "Organization: Nuvoton Technology Corp.",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:generic/nuvoton/samplecode@V3.07.000-71-g4dc3d5af"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-be17c3213c5e3eb92078b3f9b7e42cffb5a99b12c9e101cbe140aa1be3d3c548",
+      "name": "FreeRTOS",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "MIT",
+      "copyrightText": "NOASSERTION",
+      "comment": "Original CycloneDX component (JSON): {\"author\":\"FreeRTOS Project / Amazon\",\"bom-ref\":\"pkg:generic/freertos-kernel@10.4.3?source=vendored&path=ThirdParty/FreeRTOS\",\"cpe\":\"cpe:2.3:o:amazon:freertos:10.4.3:*:*:*:*:*:*:*\",\"description\":\"FreeRTOS Kernel included in M031 BSP test sample scope.\",\"hashes\":[{\"alg\":\"SHA-256\",\"content\":\"59b08ad5eb335193b42a7a60d84e38db500890ddfd37d606450df71e86462cc0\"}],\"licenses\":[{\"license\":{\"id\":\"MIT\"}}],\"name\":\"FreeRTOS\",\"properties\":[{\"name\":\"integration\",\"value\":\"vendored_source\"},{\"name\":\"bsp:component-origin\",\"value\":\"third-party\"},{\"name\":\"bsp:component-source\",\"value\":\"FreeRTOS Project\"},{\"name\":\"bsp:upstream-repository\",\"value\":\"https://github.com/FreeRTOS/FreeRTOS-Kernel\"},{\"name\":\"bsp:evidence-file\",\"value\":\"Document/SBOM/components/TestSampleView/sca_freertos.json\"},{\"name\":\"bsp:version-evidence\",\"value\":\"ThirdParty/FreeRTOS/Source/include/task.h\"},{\"name\":\"bsp:component-granularity\",\"value\":\"directory\"},{\"name\":\"bsp:license-evidence\",\"value\":\"ThirdParty/FreeRTOS/Source/include/task.h\"},{\"name\":\"bsp:license-evidence-sha256\",\"value\":\"b734313c3c29ecf83b7dc7d625387e6b442ce6e171d98e1a2b93d18c6980f23d\"},{\"name\":\"bsp:cpe-status\",\"value\":\"matched-nvd-dictionary-and-upstream-tag\"},{\"name\":\"bsp:cpe-evidence\",\"value\":\"Document/SBOM/components/TestSampleView/sca_freertos.md\"},{\"name\":\"bsp:scanner-coverage-status\",\"value\":\"pending-final-scan\"},{\"name\":\"bsp:path\",\"value\":\"ThirdParty/FreeRTOS\"},{\"name\":\"bsp:component-hash-algorithm\",\"value\":\"sha256-path-nul-content-nul-v1\"},{\"name\":\"bsp:component-hash-file-count\",\"value\":\"171\"},{\"name\":\"bsp:aggregate-inventory\",\"value\":\"Document/SBOM/evidence/freertos-inventory.json\"}],\"purl\":\"pkg:generic/freertos-kernel@10.4.3\",\"scope\":\"required\",\"supplier\":{\"name\":\"FreeRTOS Project / Amazon\"},\"type\":\"library\",\"version\":\"10.4.3\"}",
+      "versionInfo": "10.4.3",
+      "description": "FreeRTOS Kernel included in M031 BSP test sample scope.",
+      "supplier": "Organization: FreeRTOS Project / Amazon",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:generic/freertos-kernel@10.4.3"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceType": "cpe23Type",
+          "referenceLocator": "cpe:2.3:o:amazon:freertos:10.4.3:*:*:*:*:*:*:*"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-01a941bd29b5be110c1310cd6c3d491695c5f12db518b34d3a0aecc6f9e01823",
+      "name": "libusb-win32 - DLL",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "LGPL-2.1-or-later",
+      "copyrightText": "NOASSERTION",
+      "comment": "Original CycloneDX component (JSON): {\"bom-ref\":\"artifact:4f18b5d2c28aa66b648c8683c6d09b52b92cbbee85984bbefad5f38a64bc2a14:d6895f2a4607765f\",\"cpe\":\"cpe:2.3:a:libusb-win32_-_DLL:libusb-win32_-_DLL:1.2.6.0:*:*:*:*:*:*:*\",\"evidence\":{\"occurrences\":[{\"location\":\"SampleCode/ISP/ISP_DFU/WindowsDriver/amd64/libusb0.dll\"}]},\"hashes\":[{\"alg\":\"SHA-256\",\"content\":\"4f18b5d2c28aa66b648c8683c6d09b52b92cbbee85984bbefad5f38a64bc2a14\"}],\"licenses\":[{\"license\":{\"id\":\"LGPL-2.1-or-later\"}}],\"name\":\"libusb-win32 - DLL\",\"properties\":[{\"name\":\"syft:package:foundBy\",\"value\":\"pe-binary-package-cataloger\"},{\"name\":\"syft:package:type\",\"value\":\"binary\"},{\"name\":\"syft:package:metadataType\",\"value\":\"pe-binary\"},{\"name\":\"syft:cpe23\",\"value\":\"cpe:2.3:a:libusb-win32_-_DLL:libusb_win32___DLL:1.2.6.0:*:*:*:*:*:*:*\"},{\"name\":\"syft:cpe23\",\"value\":\"cpe:2.3:a:libusb_win32___DLL:libusb-win32_-_DLL:1.2.6.0:*:*:*:*:*:*:*\"},{\"name\":\"syft:cpe23\",\"value\":\"cpe:2.3:a:libusb_win32___DLL:libusb_win32___DLL:1.2.6.0:*:*:*:*:*:*:*\"},{\"name\":\"syft:cpe23\",\"value\":\"cpe:2.3:a:libusb-win32_:libusb-win32_-_DLL:1.2.6.0:*:*:*:*:*:*:*\"},{\"name\":\"syft:cpe23\",\"value\":\"cpe:2.3:a:libusb-win32_:libusb_win32___DLL:1.2.6.0:*:*:*:*:*:*:*\"},{\"name\":\"syft:cpe23\",\"value\":\"cpe:2.3:a:libusb_win32_:libusb-win32_-_DLL:1.2.6.0:*:*:*:*:*:*:*\"},{\"name\":\"syft:cpe23\",\"value\":\"cpe:2.3:a:libusb_win32_:libusb_win32___DLL:1.2.6.0:*:*:*:*:*:*:*\"},{\"name\":\"syft:cpe23\",\"value\":\"cpe:2.3:a:libusb:libusb-win32_-_DLL:1.2.6.0:*:*:*:*:*:*:*\"},{\"name\":\"syft:cpe23\",\"value\":\"cpe:2.3:a:libusb:libusb_win32___DLL:1.2.6.0:*:*:*:*:*:*:*\"},{\"name\":\"bsp:component-origin\",\"value\":\"third-party\"},{\"name\":\"bsp:license-source\",\"value\":\"manual-binary-license-mapping\"},{\"name\":\"bsp:license-match-method\",\"value\":\"sha256\"},{\"name\":\"bsp:included-in-product-firmware\",\"value\":\"false\"},{\"name\":\"bsp:runtime-dependency\",\"value\":\"false\"},{\"name\":\"bsp:usage\",\"value\":\"host-side Windows USB user-space library/tool dependency\"},{\"name\":\"bsp:version-basis\",\"value\":\"BSP release identity when no PE version is available\"},{\"name\":\"bsp:path\",\"value\":\"SampleCode/ISP/ISP_DFU/WindowsDriver/amd64/libusb0.dll\"},{\"name\":\"bsp:component-granularity\",\"value\":\"file\"},{\"name\":\"bsp:license-status\",\"value\":\"identified-from-formal-hash-bound-evidence\"},{\"name\":\"bsp:license-evidence\",\"value\":\"Document/SBOM/evidence/binary-license-database.json\"},{\"name\":\"bsp:license-evidence-record\",\"value\":\"artifact:4f18b5d2c28aa66b648c8683c6d09b52b92cbbee85984bbefad5f38a64bc2a14:d6895f2a4607765f\"},{\"name\":\"bsp:artifact-binding\",\"value\":\"SHA-256: 4f18b5d2c28aa66b648c8683c6d09b52b92cbbee85984bbefad5f38a64bc2a14\"},{\"name\":\"bsp:observed-license-claims\",\"value\":\"[\\\"LGPL-2.1-or-later\\\",\\\"LicenseRef-Nuvoton-Proprietary\\\"]\"},{\"name\":\"bsp:license-evidence-sha256\",\"value\":\"3f243a71cdfc76fc86b96f9d042ca3d99b243280452f62a69b5a0c3725d7809c\"}],\"purl\":\"pkg:generic/nuvoton/m031bsp-binary@V3.07.000-71-g4dc3d5af?file_path=SampleCode%2FISP%2FISP_DFU%2FWindowsDriver%2Famd64%2Flibusb0.dll\",\"supplier\":{\"name\":\"libusb-win32 project\"},\"type\":\"library\",\"version\":\"1.2.6.0\"}",
+      "versionInfo": "1.2.6.0",
+      "supplier": "Organization: libusb-win32 project",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:generic/nuvoton/m031bsp-binary@V3.07.000-71-g4dc3d5af?file_path=SampleCode%2FISP%2FISP_DFU%2FWindowsDriver%2Famd64%2Flibusb0.dll"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceType": "cpe23Type",
+          "referenceLocator": "cpe:2.3:a:libusb-win32_-_DLL:libusb-win32_-_DLL:1.2.6.0:*:*:*:*:*:*:*"
+        }
+      ],
+      "packageFileName": "SampleCode/ISP/ISP_DFU/WindowsDriver/amd64/libusb0.dll",
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "4f18b5d2c28aa66b648c8683c6d09b52b92cbbee85984bbefad5f38a64bc2a14"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-c03474dcd3b5af340d31ce87885ad8941ff4194a4c8b33bd1e90afe87e4058dc",
+      "name": "libusb-win32 - Install-Filter",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "LGPL-2.1-or-later",
+      "copyrightText": "NOASSERTION",
+      "comment": "Original CycloneDX component (JSON): {\"bom-ref\":\"artifact:5e84d13636fbce7869cddc8b20c7d83fa0063e98c319e8e5ab751edc9ee1da76:f836201765fe349f\",\"cpe\":\"cpe:2.3:a:libusb-win32_-_Install-Filter:libusb-win32_-_Install-Filter:1.2.6.0:*:*:*:*:*:*:*\",\"evidence\":{\"occurrences\":[{\"location\":\"SampleCode/ISP/ISP_DFU/WindowsDriver/amd64/libusb0_x86.dll\"}]},\"hashes\":[{\"alg\":\"SHA-256\",\"content\":\"5e84d13636fbce7869cddc8b20c7d83fa0063e98c319e8e5ab751edc9ee1da76\"}],\"licenses\":[{\"license\":{\"id\":\"LGPL-2.1-or-later\"}}],\"name\":\"libusb-win32 - Install-Filter\",\"properties\":[{\"name\":\"syft:package:foundBy\",\"value\":\"pe-binary-package-cataloger\"},{\"name\":\"syft:package:type\",\"value\":\"binary\"},{\"name\":\"syft:package:metadataType\",\"value\":\"pe-binary\"},{\"name\":\"syft:cpe23\",\"value\":\"cpe:2.3:a:libusb-win32_-_Install-Filter:libusb_win32___Install_Filter:1.2.6.0:*:*:*:*:*:*:*\"},{\"name\":\"syft:cpe23\",\"value\":\"cpe:2.3:a:libusb_win32___Install_Filter:libusb-win32_-_Install-Filter:1.2.6.0:*:*:*:*:*:*:*\"},{\"name\":\"syft:cpe23\",\"value\":\"cpe:2.3:a:libusb_win32___Install_Filter:libusb_win32___Install_Filter:1.2.6.0:*:*:*:*:*:*:*\"},{\"name\":\"syft:cpe23\",\"value\":\"cpe:2.3:a:libusb-win32_-_Install:libusb-win32_-_Install-Filter:1.2.6.0:*:*:*:*:*:*:*\"},{\"name\":\"syft:cpe23\",\"value\":\"cpe:2.3:a:libusb-win32_-_Install:libusb_win32___Install_Filter:1.2.6.0:*:*:*:*:*:*:*\"},{\"name\":\"syft:cpe23\",\"value\":\"cpe:2.3:a:libusb_win32___Install:libusb-win32_-_Install-Filter:1.2.6.0:*:*:*:*:*:*:*\"},{\"name\":\"syft:cpe23\",\"value\":\"cpe:2.3:a:libusb_win32___Install:libusb_win32___Install_Filter:1.2.6.0:*:*:*:*:*:*:*\"},{\"name\":\"syft:cpe23\",\"value\":\"cpe:2.3:a:libusb-win32_:libusb-win32_-_Install-Filter:1.2.6.0:*:*:*:*:*:*:*\"},{\"name\":\"syft:cpe23\",\"value\":\"cpe:2.3:a:libusb-win32_:libusb_win32___Install_Filter:1.2.6.0:*:*:*:*:*:*:*\"},{\"name\":\"syft:cpe23\",\"value\":\"cpe:2.3:a:libusb_win32_:libusb-win32_-_Install-Filter:1.2.6.0:*:*:*:*:*:*:*\"},{\"name\":\"syft:cpe23\",\"value\":\"cpe:2.3:a:libusb_win32_:libusb_win32___Install_Filter:1.2.6.0:*:*:*:*:*:*:*\"},{\"name\":\"syft:cpe23\",\"value\":\"cpe:2.3:a:libusb:libusb-win32_-_Install-Filter:1.2.6.0:*:*:*:*:*:*:*\"},{\"name\":\"syft:cpe23\",\"value\":\"cpe:2.3:a:libusb:libusb_win32___Install_Filter:1.2.6.0:*:*:*:*:*:*:*\"},{\"name\":\"bsp:component-origin\",\"value\":\"third-party\"},{\"name\":\"bsp:license-source\",\"value\":\"manual-binary-license-mapping\"},{\"name\":\"bsp:license-match-method\",\"value\":\"sha256\"},{\"name\":\"bsp:included-in-product-firmware\",\"value\":\"false\"},{\"name\":\"bsp:runtime-dependency\",\"value\":\"false\"},{\"name\":\"bsp:usage\",\"value\":\"host-side Windows USB user-space library/tool dependency\"},{\"name\":\"bsp:version-basis\",\"value\":\"BSP release identity when no PE version is available\"},{\"name\":\"bsp:path\",\"value\":\"SampleCode/ISP/ISP_DFU/WindowsDriver/amd64/libusb0_x86.dll\"},{\"name\":\"bsp:component-granularity\",\"value\":\"file\"},{\"name\":\"bsp:license-status\",\"value\":\"identified-from-formal-hash-bound-evidence\"},{\"name\":\"bsp:license-evidence\",\"value\":\"Document/SBOM/evidence/binary-license-database.json\"},{\"name\":\"bsp:license-evidence-record\",\"value\":\"artifact:5e84d13636fbce7869cddc8b20c7d83fa0063e98c319e8e5ab751edc9ee1da76:f836201765fe349f\"},{\"name\":\"bsp:artifact-binding\",\"value\":\"SHA-256: 5e84d13636fbce7869cddc8b20c7d83fa0063e98c319e8e5ab751edc9ee1da76\"},{\"name\":\"bsp:observed-license-claims\",\"value\":\"[\\\"LGPL-2.1-or-later\\\",\\\"LicenseRef-Nuvoton-Proprietary\\\"]\"},{\"name\":\"bsp:license-evidence-sha256\",\"value\":\"3f243a71cdfc76fc86b96f9d042ca3d99b243280452f62a69b5a0c3725d7809c\"}],\"purl\":\"pkg:generic/nuvoton/m031bsp-binary@V3.07.000-71-g4dc3d5af?file_path=SampleCode%2FISP%2FISP_DFU%2FWindowsDriver%2Famd64%2Flibusb0_x86.dll\",\"supplier\":{\"name\":\"libusb-win32 project\"},\"type\":\"library\",\"version\":\"1.2.6.0\"}",
+      "versionInfo": "1.2.6.0",
+      "supplier": "Organization: libusb-win32 project",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:generic/nuvoton/m031bsp-binary@V3.07.000-71-g4dc3d5af?file_path=SampleCode%2FISP%2FISP_DFU%2FWindowsDriver%2Famd64%2Flibusb0_x86.dll"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceType": "cpe23Type",
+          "referenceLocator": "cpe:2.3:a:libusb-win32_-_Install-Filter:libusb-win32_-_Install-Filter:1.2.6.0:*:*:*:*:*:*:*"
+        }
+      ],
+      "packageFileName": "SampleCode/ISP/ISP_DFU/WindowsDriver/amd64/libusb0_x86.dll",
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "5e84d13636fbce7869cddc8b20c7d83fa0063e98c319e8e5ab751edc9ee1da76"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-de5cbbb9bad16376791841ee35a07876c134b2221c5667e383bce1d6880ca565",
+      "name": "libusbK.dll",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "BSD-3-Clause OR GPL-3.0-only",
+      "copyrightText": "NOASSERTION",
+      "comment": "Original CycloneDX component (JSON): {\"bom-ref\":\"artifact:592cd24bae321f1cb6cbe2f6e1bc5c05e279328e1c86814eb64ea1e89fdea188:6f68e2c1d6f8a91d\",\"cpe\":\"cpe:2.3:a:libusbK.dll:libusbK.dll:3.0.7.0:*:*:*:*:*:*:*\",\"evidence\":{\"occurrences\":[{\"location\":\"SampleCode/ISP/ISP_DFU/WindowsDriver/amd64/libusbK.dll\"}]},\"hashes\":[{\"alg\":\"SHA-256\",\"content\":\"592cd24bae321f1cb6cbe2f6e1bc5c05e279328e1c86814eb64ea1e89fdea188\"}],\"licenses\":[{\"expression\":\"BSD-3-Clause OR GPL-3.0-only\"}],\"name\":\"libusbK.dll\",\"properties\":[{\"name\":\"syft:package:foundBy\",\"value\":\"pe-binary-package-cataloger\"},{\"name\":\"syft:package:type\",\"value\":\"binary\"},{\"name\":\"syft:package:metadataType\",\"value\":\"pe-binary\"},{\"name\":\"bsp:component-origin\",\"value\":\"third-party\"},{\"name\":\"bsp:license-source\",\"value\":\"manual-binary-license-mapping\"},{\"name\":\"bsp:license-match-method\",\"value\":\"sha256\"},{\"name\":\"bsp:included-in-product-firmware\",\"value\":\"false\"},{\"name\":\"bsp:runtime-dependency\",\"value\":\"false\"},{\"name\":\"bsp:usage\",\"value\":\"host-side Windows USB driver/library dependency\"},{\"name\":\"bsp:version-basis\",\"value\":\"BSP release identity when no PE version is available\"},{\"name\":\"bsp:path\",\"value\":\"SampleCode/ISP/ISP_DFU/WindowsDriver/amd64/libusbK.dll\"},{\"name\":\"bsp:component-granularity\",\"value\":\"file\"},{\"name\":\"bsp:license-status\",\"value\":\"identified-from-formal-hash-bound-evidence\"},{\"name\":\"bsp:license-evidence\",\"value\":\"Document/SBOM/evidence/binary-license-database.json\"},{\"name\":\"bsp:license-evidence-record\",\"value\":\"artifact:592cd24bae321f1cb6cbe2f6e1bc5c05e279328e1c86814eb64ea1e89fdea188:6f68e2c1d6f8a91d\"},{\"name\":\"bsp:artifact-binding\",\"value\":\"SHA-256: 592cd24bae321f1cb6cbe2f6e1bc5c05e279328e1c86814eb64ea1e89fdea188\"},{\"name\":\"bsp:observed-license-claims\",\"value\":\"[\\\"BSD-3-Clause OR GPL-3.0-only\\\",\\\"LicenseRef-Nuvoton-Proprietary\\\"]\"},{\"name\":\"bsp:license-evidence-sha256\",\"value\":\"3f243a71cdfc76fc86b96f9d042ca3d99b243280452f62a69b5a0c3725d7809c\"}],\"purl\":\"pkg:generic/nuvoton/m031bsp-binary@V3.07.000-71-g4dc3d5af?file_path=SampleCode%2FISP%2FISP_DFU%2FWindowsDriver%2Famd64%2FlibusbK.dll\",\"supplier\":{\"name\":\"libusbK project\"},\"type\":\"library\",\"version\":\"3.0.7.0\"}",
+      "versionInfo": "3.0.7.0",
+      "supplier": "Organization: libusbK project",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:generic/nuvoton/m031bsp-binary@V3.07.000-71-g4dc3d5af?file_path=SampleCode%2FISP%2FISP_DFU%2FWindowsDriver%2Famd64%2FlibusbK.dll"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceType": "cpe23Type",
+          "referenceLocator": "cpe:2.3:a:libusbK.dll:libusbK.dll:3.0.7.0:*:*:*:*:*:*:*"
+        }
+      ],
+      "packageFileName": "SampleCode/ISP/ISP_DFU/WindowsDriver/amd64/libusbK.dll",
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "592cd24bae321f1cb6cbe2f6e1bc5c05e279328e1c86814eb64ea1e89fdea188"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-ebba8431a4aa48b4fa7d0ccb90bf342cfbb1f9fd86f791518ced57001bcbe541",
+      "name": "libusbK",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "BSD-3-Clause OR GPL-3.0-only",
+      "copyrightText": "NOASSERTION",
+      "comment": "Original CycloneDX component (JSON): {\"bom-ref\":\"artifact:1df66ff22e2eaec27180756d90926ca5b07e8bcf6b0e4e3c56471e63a3a05fa6:05716b7f8143959d\",\"description\":\"host-side Windows USB driver/library dependency\",\"evidence\":{\"occurrences\":[{\"location\":\"SampleCode/ISP/ISP_DFU/WindowsDriver/amd64/libusbK.sys\"}]},\"hashes\":[{\"alg\":\"SHA-256\",\"content\":\"1df66ff22e2eaec27180756d90926ca5b07e8bcf6b0e4e3c56471e63a3a05fa6\"}],\"licenses\":[{\"expression\":\"BSD-3-Clause OR GPL-3.0-only\"}],\"name\":\"libusbK\",\"properties\":[{\"name\":\"bsp:component-origin\",\"value\":\"third-party\"},{\"name\":\"bsp:license-source\",\"value\":\"manual-binary-license-mapping\"},{\"name\":\"bsp:license-match-method\",\"value\":\"sha256\"},{\"name\":\"bsp:included-in-product-firmware\",\"value\":\"false\"},{\"name\":\"bsp:runtime-dependency\",\"value\":\"false\"},{\"name\":\"bsp:usage\",\"value\":\"host-side Windows USB driver/library dependency\"},{\"name\":\"bsp:path\",\"value\":\"SampleCode/ISP/ISP_DFU/WindowsDriver/amd64/libusbK.sys\"},{\"name\":\"bsp:component-granularity\",\"value\":\"file\"},{\"name\":\"bsp:license-status\",\"value\":\"identified-from-formal-hash-bound-evidence\"},{\"name\":\"bsp:license-evidence\",\"value\":\"Document/SBOM/evidence/binary-license-database.json\"},{\"name\":\"bsp:license-evidence-record\",\"value\":\"artifact:1df66ff22e2eaec27180756d90926ca5b07e8bcf6b0e4e3c56471e63a3a05fa6:05716b7f8143959d\"},{\"name\":\"bsp:artifact-binding\",\"value\":\"SHA-256: 1df66ff22e2eaec27180756d90926ca5b07e8bcf6b0e4e3c56471e63a3a05fa6\"},{\"name\":\"bsp:license-evidence-sha256\",\"value\":\"3f243a71cdfc76fc86b96f9d042ca3d99b243280452f62a69b5a0c3725d7809c\"}],\"purl\":\"pkg:generic/libusbk@3.0.7.0?arch=amd64\",\"supplier\":{\"name\":\"libusbK project\"},\"type\":\"device-driver\",\"version\":\"3.0.7.0 built by: WinDDK\"}",
+      "versionInfo": "3.0.7.0 built by: WinDDK",
+      "description": "host-side Windows USB driver/library dependency",
+      "supplier": "Organization: libusbK project",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:generic/libusbk@3.0.7.0?arch=amd64"
+        }
+      ],
+      "packageFileName": "SampleCode/ISP/ISP_DFU/WindowsDriver/amd64/libusbK.sys",
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "1df66ff22e2eaec27180756d90926ca5b07e8bcf6b0e4e3c56471e63a3a05fa6"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-c05ea42a410189a12a9d3209ebad56721f99b395747a3f90bb6fa5887fe6417f",
+      "name": "libusbK.dll",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "BSD-3-Clause OR GPL-3.0-only",
+      "copyrightText": "NOASSERTION",
+      "comment": "Original CycloneDX component (JSON): {\"bom-ref\":\"artifact:22803c719494f193d22519bfaff9484fecdcf1fadd6f082efd024fcee0b97ba4:b9791c799f7df765\",\"cpe\":\"cpe:2.3:a:libusbK.dll:libusbK.dll:3.0.7.0:*:*:*:*:*:*:*\",\"evidence\":{\"occurrences\":[{\"location\":\"SampleCode/ISP/ISP_DFU/WindowsDriver/amd64/libusbK_x86.dll\"}]},\"hashes\":[{\"alg\":\"SHA-256\",\"content\":\"22803c719494f193d22519bfaff9484fecdcf1fadd6f082efd024fcee0b97ba4\"}],\"licenses\":[{\"expression\":\"BSD-3-Clause OR GPL-3.0-only\"}],\"name\":\"libusbK.dll\",\"properties\":[{\"name\":\"syft:package:foundBy\",\"value\":\"pe-binary-package-cataloger\"},{\"name\":\"syft:package:type\",\"value\":\"binary\"},{\"name\":\"syft:package:metadataType\",\"value\":\"pe-binary\"},{\"name\":\"bsp:component-origin\",\"value\":\"third-party\"},{\"name\":\"bsp:license-source\",\"value\":\"manual-binary-license-mapping\"},{\"name\":\"bsp:license-match-method\",\"value\":\"sha256\"},{\"name\":\"bsp:included-in-product-firmware\",\"value\":\"false\"},{\"name\":\"bsp:runtime-dependency\",\"value\":\"false\"},{\"name\":\"bsp:usage\",\"value\":\"host-side Windows USB driver/library dependency\"},{\"name\":\"bsp:version-basis\",\"value\":\"BSP release identity when no PE version is available\"},{\"name\":\"bsp:path\",\"value\":\"SampleCode/ISP/ISP_DFU/WindowsDriver/amd64/libusbK_x86.dll\"},{\"name\":\"bsp:component-granularity\",\"value\":\"file\"},{\"name\":\"bsp:license-status\",\"value\":\"identified-from-formal-hash-bound-evidence\"},{\"name\":\"bsp:license-evidence\",\"value\":\"Document/SBOM/evidence/binary-license-database.json\"},{\"name\":\"bsp:license-evidence-record\",\"value\":\"artifact:22803c719494f193d22519bfaff9484fecdcf1fadd6f082efd024fcee0b97ba4:b9791c799f7df765\"},{\"name\":\"bsp:artifact-binding\",\"value\":\"SHA-256: 22803c719494f193d22519bfaff9484fecdcf1fadd6f082efd024fcee0b97ba4\"},{\"name\":\"bsp:observed-license-claims\",\"value\":\"[\\\"BSD-3-Clause OR GPL-3.0-only\\\",\\\"LicenseRef-Nuvoton-Proprietary\\\"]\"},{\"name\":\"bsp:license-evidence-sha256\",\"value\":\"3f243a71cdfc76fc86b96f9d042ca3d99b243280452f62a69b5a0c3725d7809c\"}],\"purl\":\"pkg:generic/nuvoton/m031bsp-binary@V3.07.000-71-g4dc3d5af?file_path=SampleCode%2FISP%2FISP_DFU%2FWindowsDriver%2Famd64%2FlibusbK_x86.dll\",\"supplier\":{\"name\":\"libusbK project\"},\"type\":\"library\",\"version\":\"3.0.7.0\"}",
+      "versionInfo": "3.0.7.0",
+      "supplier": "Organization: libusbK project",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:generic/nuvoton/m031bsp-binary@V3.07.000-71-g4dc3d5af?file_path=SampleCode%2FISP%2FISP_DFU%2FWindowsDriver%2Famd64%2FlibusbK_x86.dll"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceType": "cpe23Type",
+          "referenceLocator": "cpe:2.3:a:libusbK.dll:libusbK.dll:3.0.7.0:*:*:*:*:*:*:*"
+        }
+      ],
+      "packageFileName": "SampleCode/ISP/ISP_DFU/WindowsDriver/amd64/libusbK_x86.dll",
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "22803c719494f193d22519bfaff9484fecdcf1fadd6f082efd024fcee0b97ba4"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-eb0170f7b283c6373053339f64fa7374567154986f10be07d0759796d5d1de6d",
+      "name": "WDF Coinstaller",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "NOASSERTION",
+      "comment": "Original CycloneDX component (JSON): {\"bom-ref\":\"artifact:c7649879a10c9332fc0f9744c7e3224647aee9e7e62c7e21cf9e987462e3dd06:e05d0c4f3554d3c5\",\"cpe\":\"cpe:2.3:a:WDF_Coinstaller:WDF_Coinstaller:1.11.9200.16384:*:*:*:*:*:*:*\",\"evidence\":{\"occurrences\":[{\"location\":\"SampleCode/ISP/ISP_DFU/WindowsDriver/amd64/WdfCoInstaller01011.dll\"}]},\"hashes\":[{\"alg\":\"SHA-256\",\"content\":\"c7649879a10c9332fc0f9744c7e3224647aee9e7e62c7e21cf9e987462e3dd06\"}],\"licenses\":[{\"expression\":\"LicenseRef-Microsoft-Software-License-Terms\"}],\"name\":\"WDF Coinstaller\",\"properties\":[{\"name\":\"syft:package:foundBy\",\"value\":\"pe-binary-package-cataloger\"},{\"name\":\"syft:package:type\",\"value\":\"binary\"},{\"name\":\"syft:package:metadataType\",\"value\":\"pe-binary\"},{\"name\":\"bsp:component-origin\",\"value\":\"third-party\"},{\"name\":\"bsp:license-source\",\"value\":\"manual-binary-license-mapping\"},{\"name\":\"bsp:license-match-method\",\"value\":\"sha256\"},{\"name\":\"bsp:included-in-product-firmware\",\"value\":\"false\"},{\"name\":\"bsp:runtime-dependency\",\"value\":\"false\"},{\"name\":\"bsp:usage\",\"value\":\"host-side Windows driver co-installer\"},{\"name\":\"bsp:version-basis\",\"value\":\"BSP release identity when no PE version is available\"},{\"name\":\"bsp:path\",\"value\":\"SampleCode/ISP/ISP_DFU/WindowsDriver/amd64/WdfCoInstaller01011.dll\"},{\"name\":\"bsp:component-granularity\",\"value\":\"file\"},{\"name\":\"bsp:license-status\",\"value\":\"identified-from-formal-hash-bound-evidence\"},{\"name\":\"bsp:license-evidence\",\"value\":\"Document/SBOM/evidence/binary-license-database.json\"},{\"name\":\"bsp:license-evidence-record\",\"value\":\"artifact:c7649879a10c9332fc0f9744c7e3224647aee9e7e62c7e21cf9e987462e3dd06:e05d0c4f3554d3c5\"},{\"name\":\"bsp:artifact-binding\",\"value\":\"SHA-256: c7649879a10c9332fc0f9744c7e3224647aee9e7e62c7e21cf9e987462e3dd06\"},{\"name\":\"bsp:observed-license-claims\",\"value\":\"[\\\"LicenseRef-Microsoft-Software-License-Terms\\\",\\\"LicenseRef-Nuvoton-Proprietary\\\"]\"},{\"name\":\"bsp:license-evidence-sha256\",\"value\":\"3f243a71cdfc76fc86b96f9d042ca3d99b243280452f62a69b5a0c3725d7809c\"}],\"purl\":\"pkg:generic/nuvoton/m031bsp-binary@V3.07.000-71-g4dc3d5af?file_path=SampleCode%2FISP%2FISP_DFU%2FWindowsDriver%2Famd64%2FWdfCoInstaller01011.dll\",\"supplier\":{\"name\":\"Microsoft Corporation\"},\"type\":\"application\",\"version\":\"1.11.9200.16384\"}",
+      "versionInfo": "1.11.9200.16384",
+      "supplier": "Organization: Microsoft Corporation",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:generic/nuvoton/m031bsp-binary@V3.07.000-71-g4dc3d5af?file_path=SampleCode%2FISP%2FISP_DFU%2FWindowsDriver%2Famd64%2FWdfCoInstaller01011.dll"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceType": "cpe23Type",
+          "referenceLocator": "cpe:2.3:a:WDF_Coinstaller:WDF_Coinstaller:1.11.9200.16384:*:*:*:*:*:*:*"
+        }
+      ],
+      "packageFileName": "SampleCode/ISP/ISP_DFU/WindowsDriver/amd64/WdfCoInstaller01011.dll",
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "c7649879a10c9332fc0f9744c7e3224647aee9e7e62c7e21cf9e987462e3dd06"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-6f09b2038d51aedf19e93b5228ddf436db96836742db9db21d369568655232bb",
+      "name": "libusb-win32 - Install-Filter",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "LGPL-2.1-or-later",
+      "copyrightText": "NOASSERTION",
+      "comment": "Original CycloneDX component (JSON): {\"bom-ref\":\"artifact:5e84d13636fbce7869cddc8b20c7d83fa0063e98c319e8e5ab751edc9ee1da76:3b462e808ada9609\",\"cpe\":\"cpe:2.3:a:libusb-win32_-_Install-Filter:libusb-win32_-_Install-Filter:1.2.6.0:*:*:*:*:*:*:*\",\"evidence\":{\"occurrences\":[{\"location\":\"SampleCode/ISP/ISP_DFU/WindowsDriver/x86/install-filter.exe\"}]},\"hashes\":[{\"alg\":\"SHA-256\",\"content\":\"5e84d13636fbce7869cddc8b20c7d83fa0063e98c319e8e5ab751edc9ee1da76\"}],\"licenses\":[{\"license\":{\"id\":\"LGPL-2.1-or-later\"}}],\"name\":\"libusb-win32 - Install-Filter\",\"properties\":[{\"name\":\"syft:package:foundBy\",\"value\":\"pe-binary-package-cataloger\"},{\"name\":\"syft:package:type\",\"value\":\"binary\"},{\"name\":\"syft:package:metadataType\",\"value\":\"pe-binary\"},{\"name\":\"syft:cpe23\",\"value\":\"cpe:2.3:a:libusb-win32_-_Install-Filter:libusb_win32___Install_Filter:1.2.6.0:*:*:*:*:*:*:*\"},{\"name\":\"syft:cpe23\",\"value\":\"cpe:2.3:a:libusb_win32___Install_Filter:libusb-win32_-_Install-Filter:1.2.6.0:*:*:*:*:*:*:*\"},{\"name\":\"syft:cpe23\",\"value\":\"cpe:2.3:a:libusb_win32___Install_Filter:libusb_win32___Install_Filter:1.2.6.0:*:*:*:*:*:*:*\"},{\"name\":\"syft:cpe23\",\"value\":\"cpe:2.3:a:libusb-win32_-_Install:libusb-win32_-_Install-Filter:1.2.6.0:*:*:*:*:*:*:*\"},{\"name\":\"syft:cpe23\",\"value\":\"cpe:2.3:a:libusb-win32_-_Install:libusb_win32___Install_Filter:1.2.6.0:*:*:*:*:*:*:*\"},{\"name\":\"syft:cpe23\",\"value\":\"cpe:2.3:a:libusb_win32___Install:libusb-win32_-_Install-Filter:1.2.6.0:*:*:*:*:*:*:*\"},{\"name\":\"syft:cpe23\",\"value\":\"cpe:2.3:a:libusb_win32___Install:libusb_win32___Install_Filter:1.2.6.0:*:*:*:*:*:*:*\"},{\"name\":\"syft:cpe23\",\"value\":\"cpe:2.3:a:libusb-win32_:libusb-win32_-_Install-Filter:1.2.6.0:*:*:*:*:*:*:*\"},{\"name\":\"syft:cpe23\",\"value\":\"cpe:2.3:a:libusb-win32_:libusb_win32___Install_Filter:1.2.6.0:*:*:*:*:*:*:*\"},{\"name\":\"syft:cpe23\",\"value\":\"cpe:2.3:a:libusb_win32_:libusb-win32_-_Install-Filter:1.2.6.0:*:*:*:*:*:*:*\"},{\"name\":\"syft:cpe23\",\"value\":\"cpe:2.3:a:libusb_win32_:libusb_win32___Install_Filter:1.2.6.0:*:*:*:*:*:*:*\"},{\"name\":\"syft:cpe23\",\"value\":\"cpe:2.3:a:libusb:libusb-win32_-_Install-Filter:1.2.6.0:*:*:*:*:*:*:*\"},{\"name\":\"syft:cpe23\",\"value\":\"cpe:2.3:a:libusb:libusb_win32___Install_Filter:1.2.6.0:*:*:*:*:*:*:*\"},{\"name\":\"bsp:component-origin\",\"value\":\"third-party\"},{\"name\":\"bsp:license-source\",\"value\":\"manual-binary-license-mapping\"},{\"name\":\"bsp:license-match-method\",\"value\":\"sha256\"},{\"name\":\"bsp:included-in-product-firmware\",\"value\":\"false\"},{\"name\":\"bsp:runtime-dependency\",\"value\":\"false\"},{\"name\":\"bsp:usage\",\"value\":\"host-side Windows USB user-space library/tool dependency\"},{\"name\":\"bsp:version-basis\",\"value\":\"BSP release identity when no PE version is available\"},{\"name\":\"bsp:path\",\"value\":\"SampleCode/ISP/ISP_DFU/WindowsDriver/x86/install-filter.exe\"},{\"name\":\"bsp:component-granularity\",\"value\":\"file\"},{\"name\":\"bsp:license-status\",\"value\":\"identified-from-formal-hash-bound-evidence\"},{\"name\":\"bsp:license-evidence\",\"value\":\"Document/SBOM/evidence/binary-license-database.json\"},{\"name\":\"bsp:license-evidence-record\",\"value\":\"artifact:5e84d13636fbce7869cddc8b20c7d83fa0063e98c319e8e5ab751edc9ee1da76:3b462e808ada9609\"},{\"name\":\"bsp:artifact-binding\",\"value\":\"SHA-256: 5e84d13636fbce7869cddc8b20c7d83fa0063e98c319e8e5ab751edc9ee1da76\"},{\"name\":\"bsp:observed-license-claims\",\"value\":\"[\\\"LGPL-2.1-or-later\\\",\\\"LicenseRef-Nuvoton-Proprietary\\\"]\"},{\"name\":\"bsp:license-evidence-sha256\",\"value\":\"3f243a71cdfc76fc86b96f9d042ca3d99b243280452f62a69b5a0c3725d7809c\"}],\"purl\":\"pkg:generic/nuvoton/m031bsp-binary@V3.07.000-71-g4dc3d5af?file_path=SampleCode%2FISP%2FISP_DFU%2FWindowsDriver%2Fx86%2Finstall-filter.exe\",\"supplier\":{\"name\":\"libusb-win32 project\"},\"type\":\"library\",\"version\":\"1.2.6.0\"}",
+      "versionInfo": "1.2.6.0",
+      "supplier": "Organization: libusb-win32 project",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:generic/nuvoton/m031bsp-binary@V3.07.000-71-g4dc3d5af?file_path=SampleCode%2FISP%2FISP_DFU%2FWindowsDriver%2Fx86%2Finstall-filter.exe"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceType": "cpe23Type",
+          "referenceLocator": "cpe:2.3:a:libusb-win32_-_Install-Filter:libusb-win32_-_Install-Filter:1.2.6.0:*:*:*:*:*:*:*"
+        }
+      ],
+      "packageFileName": "SampleCode/ISP/ISP_DFU/WindowsDriver/x86/install-filter.exe",
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "5e84d13636fbce7869cddc8b20c7d83fa0063e98c319e8e5ab751edc9ee1da76"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-a3d1110a2657c7b6eab8c5a1574092ccef3eef8bb4d89ef2b1e07f98fbf9cca2",
+      "name": "libusb-win32 - Install-Filter",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "LGPL-2.1-or-later",
+      "copyrightText": "NOASSERTION",
+      "comment": "Original CycloneDX component (JSON): {\"bom-ref\":\"artifact:5e84d13636fbce7869cddc8b20c7d83fa0063e98c319e8e5ab751edc9ee1da76:83e47bf6f822fccb\",\"cpe\":\"cpe:2.3:a:libusb-win32_-_Install-Filter:libusb-win32_-_Install-Filter:1.2.6.0:*:*:*:*:*:*:*\",\"evidence\":{\"occurrences\":[{\"location\":\"SampleCode/ISP/ISP_DFU/WindowsDriver/x86/libusb0.dll\"}]},\"hashes\":[{\"alg\":\"SHA-256\",\"content\":\"5e84d13636fbce7869cddc8b20c7d83fa0063e98c319e8e5ab751edc9ee1da76\"}],\"licenses\":[{\"license\":{\"id\":\"LGPL-2.1-or-later\"}}],\"name\":\"libusb-win32 - Install-Filter\",\"properties\":[{\"name\":\"syft:package:foundBy\",\"value\":\"pe-binary-package-cataloger\"},{\"name\":\"syft:package:type\",\"value\":\"binary\"},{\"name\":\"syft:package:metadataType\",\"value\":\"pe-binary\"},{\"name\":\"syft:cpe23\",\"value\":\"cpe:2.3:a:libusb-win32_-_Install-Filter:libusb_win32___Install_Filter:1.2.6.0:*:*:*:*:*:*:*\"},{\"name\":\"syft:cpe23\",\"value\":\"cpe:2.3:a:libusb_win32___Install_Filter:libusb-win32_-_Install-Filter:1.2.6.0:*:*:*:*:*:*:*\"},{\"name\":\"syft:cpe23\",\"value\":\"cpe:2.3:a:libusb_win32___Install_Filter:libusb_win32___Install_Filter:1.2.6.0:*:*:*:*:*:*:*\"},{\"name\":\"syft:cpe23\",\"value\":\"cpe:2.3:a:libusb-win32_-_Install:libusb-win32_-_Install-Filter:1.2.6.0:*:*:*:*:*:*:*\"},{\"name\":\"syft:cpe23\",\"value\":\"cpe:2.3:a:libusb-win32_-_Install:libusb_win32___Install_Filter:1.2.6.0:*:*:*:*:*:*:*\"},{\"name\":\"syft:cpe23\",\"value\":\"cpe:2.3:a:libusb_win32___Install:libusb-win32_-_Install-Filter:1.2.6.0:*:*:*:*:*:*:*\"},{\"name\":\"syft:cpe23\",\"value\":\"cpe:2.3:a:libusb_win32___Install:libusb_win32___Install_Filter:1.2.6.0:*:*:*:*:*:*:*\"},{\"name\":\"syft:cpe23\",\"value\":\"cpe:2.3:a:libusb-win32_:libusb-win32_-_Install-Filter:1.2.6.0:*:*:*:*:*:*:*\"},{\"name\":\"syft:cpe23\",\"value\":\"cpe:2.3:a:libusb-win32_:libusb_win32___Install_Filter:1.2.6.0:*:*:*:*:*:*:*\"},{\"name\":\"syft:cpe23\",\"value\":\"cpe:2.3:a:libusb_win32_:libusb-win32_-_Install-Filter:1.2.6.0:*:*:*:*:*:*:*\"},{\"name\":\"syft:cpe23\",\"value\":\"cpe:2.3:a:libusb_win32_:libusb_win32___Install_Filter:1.2.6.0:*:*:*:*:*:*:*\"},{\"name\":\"syft:cpe23\",\"value\":\"cpe:2.3:a:libusb:libusb-win32_-_Install-Filter:1.2.6.0:*:*:*:*:*:*:*\"},{\"name\":\"syft:cpe23\",\"value\":\"cpe:2.3:a:libusb:libusb_win32___Install_Filter:1.2.6.0:*:*:*:*:*:*:*\"},{\"name\":\"bsp:component-origin\",\"value\":\"third-party\"},{\"name\":\"bsp:license-source\",\"value\":\"manual-binary-license-mapping\"},{\"name\":\"bsp:license-match-method\",\"value\":\"sha256\"},{\"name\":\"bsp:included-in-product-firmware\",\"value\":\"false\"},{\"name\":\"bsp:runtime-dependency\",\"value\":\"false\"},{\"name\":\"bsp:usage\",\"value\":\"host-side Windows USB user-space library/tool dependency\"},{\"name\":\"bsp:version-basis\",\"value\":\"BSP release identity when no PE version is available\"},{\"name\":\"bsp:path\",\"value\":\"SampleCode/ISP/ISP_DFU/WindowsDriver/x86/libusb0.dll\"},{\"name\":\"bsp:component-granularity\",\"value\":\"file\"},{\"name\":\"bsp:license-status\",\"value\":\"identified-from-formal-hash-bound-evidence\"},{\"name\":\"bsp:license-evidence\",\"value\":\"Document/SBOM/evidence/binary-license-database.json\"},{\"name\":\"bsp:license-evidence-record\",\"value\":\"artifact:5e84d13636fbce7869cddc8b20c7d83fa0063e98c319e8e5ab751edc9ee1da76:83e47bf6f822fccb\"},{\"name\":\"bsp:artifact-binding\",\"value\":\"SHA-256: 5e84d13636fbce7869cddc8b20c7d83fa0063e98c319e8e5ab751edc9ee1da76\"},{\"name\":\"bsp:observed-license-claims\",\"value\":\"[\\\"LGPL-2.1-or-later\\\",\\\"LicenseRef-Nuvoton-Proprietary\\\"]\"},{\"name\":\"bsp:license-evidence-sha256\",\"value\":\"3f243a71cdfc76fc86b96f9d042ca3d99b243280452f62a69b5a0c3725d7809c\"}],\"purl\":\"pkg:generic/nuvoton/m031bsp-binary@V3.07.000-71-g4dc3d5af?file_path=SampleCode%2FISP%2FISP_DFU%2FWindowsDriver%2Fx86%2Flibusb0.dll\",\"supplier\":{\"name\":\"libusb-win32 project\"},\"type\":\"library\",\"version\":\"1.2.6.0\"}",
+      "versionInfo": "1.2.6.0",
+      "supplier": "Organization: libusb-win32 project",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:generic/nuvoton/m031bsp-binary@V3.07.000-71-g4dc3d5af?file_path=SampleCode%2FISP%2FISP_DFU%2FWindowsDriver%2Fx86%2Flibusb0.dll"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceType": "cpe23Type",
+          "referenceLocator": "cpe:2.3:a:libusb-win32_-_Install-Filter:libusb-win32_-_Install-Filter:1.2.6.0:*:*:*:*:*:*:*"
+        }
+      ],
+      "packageFileName": "SampleCode/ISP/ISP_DFU/WindowsDriver/x86/libusb0.dll",
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "5e84d13636fbce7869cddc8b20c7d83fa0063e98c319e8e5ab751edc9ee1da76"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-8b4d0015d06f16c2d6fab3b1814cda45842f4b5d0f0e6c6953231b09a6dfb196",
+      "name": "libusb-win32 kernel driver",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "GPL-2.0-or-later",
+      "copyrightText": "NOASSERTION",
+      "comment": "Original CycloneDX component (JSON): {\"bom-ref\":\"artifact:aa7d75a4d01b405aab7c848674bbed392b64c6e374e20fd72adc3c96294e2f00:63317fac0af71aac\",\"description\":\"host-side Windows USB kernel driver dependency\",\"evidence\":{\"occurrences\":[{\"location\":\"SampleCode/ISP/ISP_DFU/WindowsDriver/x86/libusb0.sys\"}]},\"hashes\":[{\"alg\":\"SHA-256\",\"content\":\"aa7d75a4d01b405aab7c848674bbed392b64c6e374e20fd72adc3c96294e2f00\"}],\"licenses\":[{\"license\":{\"id\":\"GPL-2.0-or-later\"}}],\"name\":\"libusb-win32 kernel driver\",\"properties\":[{\"name\":\"bsp:component-origin\",\"value\":\"third-party\"},{\"name\":\"bsp:license-source\",\"value\":\"manual-binary-license-mapping\"},{\"name\":\"bsp:license-match-method\",\"value\":\"sha256\"},{\"name\":\"bsp:included-in-product-firmware\",\"value\":\"false\"},{\"name\":\"bsp:runtime-dependency\",\"value\":\"false\"},{\"name\":\"bsp:usage\",\"value\":\"host-side Windows USB kernel driver dependency\"},{\"name\":\"bsp:path\",\"value\":\"SampleCode/ISP/ISP_DFU/WindowsDriver/x86/libusb0.sys\"},{\"name\":\"bsp:component-granularity\",\"value\":\"file\"},{\"name\":\"bsp:license-status\",\"value\":\"identified-from-formal-hash-bound-evidence\"},{\"name\":\"bsp:license-evidence\",\"value\":\"Document/SBOM/evidence/binary-license-database.json\"},{\"name\":\"bsp:license-evidence-record\",\"value\":\"artifact:aa7d75a4d01b405aab7c848674bbed392b64c6e374e20fd72adc3c96294e2f00:63317fac0af71aac\"},{\"name\":\"bsp:artifact-binding\",\"value\":\"SHA-256: aa7d75a4d01b405aab7c848674bbed392b64c6e374e20fd72adc3c96294e2f00\"},{\"name\":\"bsp:license-evidence-sha256\",\"value\":\"3f243a71cdfc76fc86b96f9d042ca3d99b243280452f62a69b5a0c3725d7809c\"}],\"purl\":\"pkg:generic/libusb-win32-kernel-driver@1.2.6.0?arch=x86\",\"supplier\":{\"name\":\"libusb-win32 project\"},\"type\":\"device-driver\",\"version\":\"1.2.6.0\"}",
+      "versionInfo": "1.2.6.0",
+      "description": "host-side Windows USB kernel driver dependency",
+      "supplier": "Organization: libusb-win32 project",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:generic/libusb-win32-kernel-driver@1.2.6.0?arch=x86"
+        }
+      ],
+      "packageFileName": "SampleCode/ISP/ISP_DFU/WindowsDriver/x86/libusb0.sys",
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "aa7d75a4d01b405aab7c848674bbed392b64c6e374e20fd72adc3c96294e2f00"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-0e507881ea16547d3c736a299f328ab289861480335c35b8592be5b88b5a388c",
+      "name": "libusb-win32 - DLL",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "LGPL-2.1-or-later",
+      "copyrightText": "NOASSERTION",
+      "comment": "Original CycloneDX component (JSON): {\"bom-ref\":\"artifact:00caca07869b19d10b370552ac7cc2f6f2ee246fc15db11650f6cd3f4ef9b666:8aa3d5ad788cb917\",\"cpe\":\"cpe:2.3:a:libusb-win32_-_DLL:libusb-win32_-_DLL:1.2.6.0:*:*:*:*:*:*:*\",\"evidence\":{\"occurrences\":[{\"location\":\"SampleCode/ISP/ISP_DFU/WindowsDriver/x86/libusb0_x86.dll\"}]},\"hashes\":[{\"alg\":\"SHA-256\",\"content\":\"00caca07869b19d10b370552ac7cc2f6f2ee246fc15db11650f6cd3f4ef9b666\"}],\"licenses\":[{\"license\":{\"id\":\"LGPL-2.1-or-later\"}}],\"name\":\"libusb-win32 - DLL\",\"properties\":[{\"name\":\"syft:package:foundBy\",\"value\":\"pe-binary-package-cataloger\"},{\"name\":\"syft:package:type\",\"value\":\"binary\"},{\"name\":\"syft:package:metadataType\",\"value\":\"pe-binary\"},{\"name\":\"syft:cpe23\",\"value\":\"cpe:2.3:a:libusb-win32_-_DLL:libusb_win32___DLL:1.2.6.0:*:*:*:*:*:*:*\"},{\"name\":\"syft:cpe23\",\"value\":\"cpe:2.3:a:libusb_win32___DLL:libusb-win32_-_DLL:1.2.6.0:*:*:*:*:*:*:*\"},{\"name\":\"syft:cpe23\",\"value\":\"cpe:2.3:a:libusb_win32___DLL:libusb_win32___DLL:1.2.6.0:*:*:*:*:*:*:*\"},{\"name\":\"syft:cpe23\",\"value\":\"cpe:2.3:a:libusb-win32_:libusb-win32_-_DLL:1.2.6.0:*:*:*:*:*:*:*\"},{\"name\":\"syft:cpe23\",\"value\":\"cpe:2.3:a:libusb-win32_:libusb_win32___DLL:1.2.6.0:*:*:*:*:*:*:*\"},{\"name\":\"syft:cpe23\",\"value\":\"cpe:2.3:a:libusb_win32_:libusb-win32_-_DLL:1.2.6.0:*:*:*:*:*:*:*\"},{\"name\":\"syft:cpe23\",\"value\":\"cpe:2.3:a:libusb_win32_:libusb_win32___DLL:1.2.6.0:*:*:*:*:*:*:*\"},{\"name\":\"syft:cpe23\",\"value\":\"cpe:2.3:a:libusb:libusb-win32_-_DLL:1.2.6.0:*:*:*:*:*:*:*\"},{\"name\":\"syft:cpe23\",\"value\":\"cpe:2.3:a:libusb:libusb_win32___DLL:1.2.6.0:*:*:*:*:*:*:*\"},{\"name\":\"bsp:component-origin\",\"value\":\"third-party\"},{\"name\":\"bsp:license-source\",\"value\":\"manual-binary-license-mapping\"},{\"name\":\"bsp:license-match-method\",\"value\":\"sha256\"},{\"name\":\"bsp:included-in-product-firmware\",\"value\":\"false\"},{\"name\":\"bsp:runtime-dependency\",\"value\":\"false\"},{\"name\":\"bsp:usage\",\"value\":\"host-side Windows USB user-space library/tool dependency\"},{\"name\":\"bsp:version-basis\",\"value\":\"BSP release identity when no PE version is available\"},{\"name\":\"bsp:path\",\"value\":\"SampleCode/ISP/ISP_DFU/WindowsDriver/x86/libusb0_x86.dll\"},{\"name\":\"bsp:component-granularity\",\"value\":\"file\"},{\"name\":\"bsp:license-status\",\"value\":\"identified-from-formal-hash-bound-evidence\"},{\"name\":\"bsp:license-evidence\",\"value\":\"Document/SBOM/evidence/binary-license-database.json\"},{\"name\":\"bsp:license-evidence-record\",\"value\":\"artifact:00caca07869b19d10b370552ac7cc2f6f2ee246fc15db11650f6cd3f4ef9b666:8aa3d5ad788cb917\"},{\"name\":\"bsp:artifact-binding\",\"value\":\"SHA-256: 00caca07869b19d10b370552ac7cc2f6f2ee246fc15db11650f6cd3f4ef9b666\"},{\"name\":\"bsp:observed-license-claims\",\"value\":\"[\\\"LGPL-2.1-or-later\\\",\\\"LicenseRef-Nuvoton-Proprietary\\\"]\"},{\"name\":\"bsp:license-evidence-sha256\",\"value\":\"3f243a71cdfc76fc86b96f9d042ca3d99b243280452f62a69b5a0c3725d7809c\"}],\"purl\":\"pkg:generic/nuvoton/m031bsp-binary@V3.07.000-71-g4dc3d5af?file_path=SampleCode%2FISP%2FISP_DFU%2FWindowsDriver%2Fx86%2Flibusb0_x86.dll\",\"supplier\":{\"name\":\"libusb-win32 project\"},\"type\":\"library\",\"version\":\"1.2.6.0\"}",
+      "versionInfo": "1.2.6.0",
+      "supplier": "Organization: libusb-win32 project",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:generic/nuvoton/m031bsp-binary@V3.07.000-71-g4dc3d5af?file_path=SampleCode%2FISP%2FISP_DFU%2FWindowsDriver%2Fx86%2Flibusb0_x86.dll"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceType": "cpe23Type",
+          "referenceLocator": "cpe:2.3:a:libusb-win32_-_DLL:libusb-win32_-_DLL:1.2.6.0:*:*:*:*:*:*:*"
+        }
+      ],
+      "packageFileName": "SampleCode/ISP/ISP_DFU/WindowsDriver/x86/libusb0_x86.dll",
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "00caca07869b19d10b370552ac7cc2f6f2ee246fc15db11650f6cd3f4ef9b666"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-a1c2b185809b7b99e4fc5662745894f809878ccda6c26071d4e493b92265f4d2",
+      "name": "libusbK.dll",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "BSD-3-Clause OR GPL-3.0-only",
+      "copyrightText": "NOASSERTION",
+      "comment": "Original CycloneDX component (JSON): {\"bom-ref\":\"artifact:22803c719494f193d22519bfaff9484fecdcf1fadd6f082efd024fcee0b97ba4:b08468b7f57a3b2e\",\"cpe\":\"cpe:2.3:a:libusbK.dll:libusbK.dll:3.0.7.0:*:*:*:*:*:*:*\",\"evidence\":{\"occurrences\":[{\"location\":\"SampleCode/ISP/ISP_DFU/WindowsDriver/x86/libusbK.dll\"}]},\"hashes\":[{\"alg\":\"SHA-256\",\"content\":\"22803c719494f193d22519bfaff9484fecdcf1fadd6f082efd024fcee0b97ba4\"}],\"licenses\":[{\"expression\":\"BSD-3-Clause OR GPL-3.0-only\"}],\"name\":\"libusbK.dll\",\"properties\":[{\"name\":\"syft:package:foundBy\",\"value\":\"pe-binary-package-cataloger\"},{\"name\":\"syft:package:type\",\"value\":\"binary\"},{\"name\":\"syft:package:metadataType\",\"value\":\"pe-binary\"},{\"name\":\"bsp:component-origin\",\"value\":\"third-party\"},{\"name\":\"bsp:license-source\",\"value\":\"manual-binary-license-mapping\"},{\"name\":\"bsp:license-match-method\",\"value\":\"sha256\"},{\"name\":\"bsp:included-in-product-firmware\",\"value\":\"false\"},{\"name\":\"bsp:runtime-dependency\",\"value\":\"false\"},{\"name\":\"bsp:usage\",\"value\":\"host-side Windows USB driver/library dependency\"},{\"name\":\"bsp:version-basis\",\"value\":\"BSP release identity when no PE version is available\"},{\"name\":\"bsp:path\",\"value\":\"SampleCode/ISP/ISP_DFU/WindowsDriver/x86/libusbK.dll\"},{\"name\":\"bsp:component-granularity\",\"value\":\"file\"},{\"name\":\"bsp:license-status\",\"value\":\"identified-from-formal-hash-bound-evidence\"},{\"name\":\"bsp:license-evidence\",\"value\":\"Document/SBOM/evidence/binary-license-database.json\"},{\"name\":\"bsp:license-evidence-record\",\"value\":\"artifact:22803c719494f193d22519bfaff9484fecdcf1fadd6f082efd024fcee0b97ba4:b08468b7f57a3b2e\"},{\"name\":\"bsp:artifact-binding\",\"value\":\"SHA-256: 22803c719494f193d22519bfaff9484fecdcf1fadd6f082efd024fcee0b97ba4\"},{\"name\":\"bsp:observed-license-claims\",\"value\":\"[\\\"BSD-3-Clause OR GPL-3.0-only\\\",\\\"LicenseRef-Nuvoton-Proprietary\\\"]\"},{\"name\":\"bsp:license-evidence-sha256\",\"value\":\"3f243a71cdfc76fc86b96f9d042ca3d99b243280452f62a69b5a0c3725d7809c\"}],\"purl\":\"pkg:generic/nuvoton/m031bsp-binary@V3.07.000-71-g4dc3d5af?file_path=SampleCode%2FISP%2FISP_DFU%2FWindowsDriver%2Fx86%2FlibusbK.dll\",\"supplier\":{\"name\":\"libusbK project\"},\"type\":\"library\",\"version\":\"3.0.7.0\"}",
+      "versionInfo": "3.0.7.0",
+      "supplier": "Organization: libusbK project",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:generic/nuvoton/m031bsp-binary@V3.07.000-71-g4dc3d5af?file_path=SampleCode%2FISP%2FISP_DFU%2FWindowsDriver%2Fx86%2FlibusbK.dll"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceType": "cpe23Type",
+          "referenceLocator": "cpe:2.3:a:libusbK.dll:libusbK.dll:3.0.7.0:*:*:*:*:*:*:*"
+        }
+      ],
+      "packageFileName": "SampleCode/ISP/ISP_DFU/WindowsDriver/x86/libusbK.dll",
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "22803c719494f193d22519bfaff9484fecdcf1fadd6f082efd024fcee0b97ba4"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-cd16f033785cacdf6f9ecc006aeddacb2d79b9c1da26eec652e3ba422297653a",
+      "name": "libusbK",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "BSD-3-Clause OR GPL-3.0-only",
+      "copyrightText": "NOASSERTION",
+      "comment": "Original CycloneDX component (JSON): {\"bom-ref\":\"artifact:6265ae9ae5c49f515613f0b749ad8390a1b34ca326203318bffeb6c2c281d2d0:24a26b41086e9a93\",\"description\":\"host-side Windows USB driver/library dependency\",\"evidence\":{\"occurrences\":[{\"location\":\"SampleCode/ISP/ISP_DFU/WindowsDriver/x86/libusbK.sys\"}]},\"hashes\":[{\"alg\":\"SHA-256\",\"content\":\"6265ae9ae5c49f515613f0b749ad8390a1b34ca326203318bffeb6c2c281d2d0\"}],\"licenses\":[{\"expression\":\"BSD-3-Clause OR GPL-3.0-only\"}],\"name\":\"libusbK\",\"properties\":[{\"name\":\"bsp:component-origin\",\"value\":\"third-party\"},{\"name\":\"bsp:license-source\",\"value\":\"manual-binary-license-mapping\"},{\"name\":\"bsp:license-match-method\",\"value\":\"sha256\"},{\"name\":\"bsp:included-in-product-firmware\",\"value\":\"false\"},{\"name\":\"bsp:runtime-dependency\",\"value\":\"false\"},{\"name\":\"bsp:usage\",\"value\":\"host-side Windows USB driver/library dependency\"},{\"name\":\"bsp:path\",\"value\":\"SampleCode/ISP/ISP_DFU/WindowsDriver/x86/libusbK.sys\"},{\"name\":\"bsp:component-granularity\",\"value\":\"file\"},{\"name\":\"bsp:license-status\",\"value\":\"identified-from-formal-hash-bound-evidence\"},{\"name\":\"bsp:license-evidence\",\"value\":\"Document/SBOM/evidence/binary-license-database.json\"},{\"name\":\"bsp:license-evidence-record\",\"value\":\"artifact:6265ae9ae5c49f515613f0b749ad8390a1b34ca326203318bffeb6c2c281d2d0:24a26b41086e9a93\"},{\"name\":\"bsp:artifact-binding\",\"value\":\"SHA-256: 6265ae9ae5c49f515613f0b749ad8390a1b34ca326203318bffeb6c2c281d2d0\"},{\"name\":\"bsp:license-evidence-sha256\",\"value\":\"3f243a71cdfc76fc86b96f9d042ca3d99b243280452f62a69b5a0c3725d7809c\"}],\"purl\":\"pkg:generic/libusbk@3.0.7.0?arch=x86\",\"supplier\":{\"name\":\"libusbK project\"},\"type\":\"device-driver\",\"version\":\"3.0.7.0 built by: WinDDK\"}",
+      "versionInfo": "3.0.7.0 built by: WinDDK",
+      "description": "host-side Windows USB driver/library dependency",
+      "supplier": "Organization: libusbK project",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:generic/libusbk@3.0.7.0?arch=x86"
+        }
+      ],
+      "packageFileName": "SampleCode/ISP/ISP_DFU/WindowsDriver/x86/libusbK.sys",
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "6265ae9ae5c49f515613f0b749ad8390a1b34ca326203318bffeb6c2c281d2d0"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-801ab9a1a902a6f4afb5e39c98c945e9274273a5ab280700fa913f150aa68d9b",
+      "name": "WDF Coinstaller",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "NOASSERTION",
+      "comment": "Original CycloneDX component (JSON): {\"bom-ref\":\"artifact:c7649879a10c9332fc0f9744c7e3224647aee9e7e62c7e21cf9e987462e3dd06:bd42d6bd491296ab\",\"cpe\":\"cpe:2.3:a:WDF_Coinstaller:WDF_Coinstaller:1.11.9200.16384:*:*:*:*:*:*:*\",\"evidence\":{\"occurrences\":[{\"location\":\"SampleCode/ISP/ISP_DFU/WindowsDriver/x86/WdfCoInstaller01011.dll\"}]},\"hashes\":[{\"alg\":\"SHA-256\",\"content\":\"c7649879a10c9332fc0f9744c7e3224647aee9e7e62c7e21cf9e987462e3dd06\"}],\"licenses\":[{\"expression\":\"LicenseRef-Microsoft-Software-License-Terms\"}],\"name\":\"WDF Coinstaller\",\"properties\":[{\"name\":\"syft:package:foundBy\",\"value\":\"pe-binary-package-cataloger\"},{\"name\":\"syft:package:type\",\"value\":\"binary\"},{\"name\":\"syft:package:metadataType\",\"value\":\"pe-binary\"},{\"name\":\"bsp:component-origin\",\"value\":\"third-party\"},{\"name\":\"bsp:license-source\",\"value\":\"manual-binary-license-mapping\"},{\"name\":\"bsp:license-match-method\",\"value\":\"sha256\"},{\"name\":\"bsp:included-in-product-firmware\",\"value\":\"false\"},{\"name\":\"bsp:runtime-dependency\",\"value\":\"false\"},{\"name\":\"bsp:usage\",\"value\":\"host-side Windows driver co-installer\"},{\"name\":\"bsp:version-basis\",\"value\":\"BSP release identity when no PE version is available\"},{\"name\":\"bsp:path\",\"value\":\"SampleCode/ISP/ISP_DFU/WindowsDriver/x86/WdfCoInstaller01011.dll\"},{\"name\":\"bsp:component-granularity\",\"value\":\"file\"},{\"name\":\"bsp:license-status\",\"value\":\"identified-from-formal-hash-bound-evidence\"},{\"name\":\"bsp:license-evidence\",\"value\":\"Document/SBOM/evidence/binary-license-database.json\"},{\"name\":\"bsp:license-evidence-record\",\"value\":\"artifact:c7649879a10c9332fc0f9744c7e3224647aee9e7e62c7e21cf9e987462e3dd06:bd42d6bd491296ab\"},{\"name\":\"bsp:artifact-binding\",\"value\":\"SHA-256: c7649879a10c9332fc0f9744c7e3224647aee9e7e62c7e21cf9e987462e3dd06\"},{\"name\":\"bsp:observed-license-claims\",\"value\":\"[\\\"LicenseRef-Microsoft-Software-License-Terms\\\",\\\"LicenseRef-Nuvoton-Proprietary\\\"]\"},{\"name\":\"bsp:license-evidence-sha256\",\"value\":\"3f243a71cdfc76fc86b96f9d042ca3d99b243280452f62a69b5a0c3725d7809c\"}],\"purl\":\"pkg:generic/nuvoton/m031bsp-binary@V3.07.000-71-g4dc3d5af?file_path=SampleCode%2FISP%2FISP_DFU%2FWindowsDriver%2Fx86%2FWdfCoInstaller01011.dll\",\"supplier\":{\"name\":\"Microsoft Corporation\"},\"type\":\"application\",\"version\":\"1.11.9200.16384\"}",
+      "versionInfo": "1.11.9200.16384",
+      "supplier": "Organization: Microsoft Corporation",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:generic/nuvoton/m031bsp-binary@V3.07.000-71-g4dc3d5af?file_path=SampleCode%2FISP%2FISP_DFU%2FWindowsDriver%2Fx86%2FWdfCoInstaller01011.dll"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceType": "cpe23Type",
+          "referenceLocator": "cpe:2.3:a:WDF_Coinstaller:WDF_Coinstaller:1.11.9200.16384:*:*:*:*:*:*:*"
+        }
+      ],
+      "packageFileName": "SampleCode/ISP/ISP_DFU/WindowsDriver/x86/WdfCoInstaller01011.dll",
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "c7649879a10c9332fc0f9744c7e3224647aee9e7e62c7e21cf9e987462e3dd06"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-ff9b152951e6503f538350eb66cd981175c9959abec932c4baf0f51430d17f98",
+      "name": "Windows Driver Foundation - User-mode Platform Device Update Co-Installer",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "NOASSERTION",
+      "comment": "Original CycloneDX component (JSON): {\"bom-ref\":\"artifact:ebe3b7708dd974ee87efed3113028d266af87ca8dbae77c47c6f7612824d3d6c:e3b02a89dec958d0\",\"cpe\":\"cpe:2.3:a:Windows_Driver_Foundation_-_User-mode_Platform_Device_Update_Co-Installer:Windows_Driver_Foundation_-_User-mode_Platform_Device_Update_Co-Installer:6.1.7600.16385:*:*:*:*:*:*:*\",\"evidence\":{\"occurrences\":[{\"location\":\"SampleCode/ISP/ISP_DFU/WindowsDriver/x86/winusbcoinstaller2.dll\"}]},\"hashes\":[{\"alg\":\"SHA-256\",\"content\":\"ebe3b7708dd974ee87efed3113028d266af87ca8dbae77c47c6f7612824d3d6c\"}],\"licenses\":[{\"expression\":\"LicenseRef-Microsoft-Software-License-Terms\"}],\"name\":\"Windows Driver Foundation - User-mode Platform Device Update Co-Installer\",\"properties\":[{\"name\":\"syft:package:foundBy\",\"value\":\"pe-binary-package-cataloger\"},{\"name\":\"syft:package:type\",\"value\":\"binary\"},{\"name\":\"syft:package:metadataType\",\"value\":\"pe-binary\"},{\"name\":\"syft:cpe23\",\"value\":\"cpe:2.3:a:Windows_Driver_Foundation_-_User-mode_Platform_Device_Update_Co-Installer:Windows_Driver_Foundation___User_mode_Platform_Device_Update_Co_Installer:6.1.7600.16385:*:*:*:*:*:*:*\"},{\"name\":\"syft:cpe23\",\"value\":\"cpe:2.3:a:Windows_Driver_Foundation___User_mode_Platform_Device_Update_Co_Installer:Windows_Driver_Foundation_-_User-mode_Platform_Device_Update_Co-Installer:6.1.7600.16385:*:*:*:*:*:*:*\"},{\"name\":\"syft:cpe23\",\"value\":\"cpe:2.3:a:Windows_Driver_Foundation___User_mode_Platform_Device_Update_Co_Installer:Windows_Driver_Foundation___User_mode_Platform_Device_Update_Co_Installer:6.1.7600.16385:*:*:*:*:*:*:*\"},{\"name\":\"syft:cpe23\",\"value\":\"cpe:2.3:a:Windows_Driver_Foundation_-_User-mode_Platform_Device_Update_Co:Windows_Driver_Foundation_-_User-mode_Platform_Device_Update_Co-Installer:6.1.7600.16385:*:*:*:*:*:*:*\"},{\"name\":\"syft:cpe23\",\"value\":\"cpe:2.3:a:Windows_Driver_Foundation_-_User-mode_Platform_Device_Update_Co:Windows_Driver_Foundation___User_mode_Platform_Device_Update_Co_Installer:6.1.7600.16385:*:*:*:*:*:*:*\"},{\"name\":\"syft:cpe23\",\"value\":\"cpe:2.3:a:Windows_Driver_Foundation___User_mode_Platform_Device_Update_Co:Windows_Driver_Foundation_-_User-mode_Platform_Device_Update_Co-Installer:6.1.7600.16385:*:*:*:*:*:*:*\"},{\"name\":\"syft:cpe23\",\"value\":\"cpe:2.3:a:Windows_Driver_Foundation___User_mode_Platform_Device_Update_Co:Windows_Driver_Foundation___User_mode_Platform_Device_Update_Co_Installer:6.1.7600.16385:*:*:*:*:*:*:*\"},{\"name\":\"syft:cpe23\",\"value\":\"cpe:2.3:a:Windows_Driver_Foundation_-_User:Windows_Driver_Foundation_-_User-mode_Platform_Device_Update_Co-Installer:6.1.7600.16385:*:*:*:*:*:*:*\"},{\"name\":\"syft:cpe23\",\"value\":\"cpe:2.3:a:Windows_Driver_Foundation_-_User:Windows_Driver_Foundation___User_mode_Platform_Device_Update_Co_Installer:6.1.7600.16385:*:*:*:*:*:*:*\"},{\"name\":\"syft:cpe23\",\"value\":\"cpe:2.3:a:Windows_Driver_Foundation___User:Windows_Driver_Foundation_-_User-mode_Platform_Device_Update_Co-Installer:6.1.7600.16385:*:*:*:*:*:*:*\"},{\"name\":\"syft:cpe23\",\"value\":\"cpe:2.3:a:Windows_Driver_Foundation___User:Windows_Driver_Foundation___User_mode_Platform_Device_Update_Co_Installer:6.1.7600.16385:*:*:*:*:*:*:*\"},{\"name\":\"syft:cpe23\",\"value\":\"cpe:2.3:a:Windows_Driver_Foundation_:Windows_Driver_Foundation_-_User-mode_Platform_Device_Update_Co-Installer:6.1.7600.16385:*:*:*:*:*:*:*\"},{\"name\":\"syft:cpe23\",\"value\":\"cpe:2.3:a:Windows_Driver_Foundation_:Windows_Driver_Foundation___User_mode_Platform_Device_Update_Co_Installer:6.1.7600.16385:*:*:*:*:*:*:*\"},{\"name\":\"bsp:component-origin\",\"value\":\"third-party\"},{\"name\":\"bsp:license-source\",\"value\":\"manual-binary-license-mapping\"},{\"name\":\"bsp:license-match-method\",\"value\":\"sha256\"},{\"name\":\"bsp:included-in-product-firmware\",\"value\":\"false\"},{\"name\":\"bsp:runtime-dependency\",\"value\":\"false\"},{\"name\":\"bsp:usage\",\"value\":\"host-side Windows driver co-installer\"},{\"name\":\"bsp:version-basis\",\"value\":\"BSP release identity when no PE version is available\"},{\"name\":\"bsp:path\",\"value\":\"SampleCode/ISP/ISP_DFU/WindowsDriver/x86/winusbcoinstaller2.dll\"},{\"name\":\"bsp:component-granularity\",\"value\":\"file\"},{\"name\":\"bsp:license-status\",\"value\":\"identified-from-formal-hash-bound-evidence\"},{\"name\":\"bsp:license-evidence\",\"value\":\"Document/SBOM/evidence/binary-license-database.json\"},{\"name\":\"bsp:license-evidence-record\",\"value\":\"artifact:ebe3b7708dd974ee87efed3113028d266af87ca8dbae77c47c6f7612824d3d6c:e3b02a89dec958d0\"},{\"name\":\"bsp:artifact-binding\",\"value\":\"SHA-256: ebe3b7708dd974ee87efed3113028d266af87ca8dbae77c47c6f7612824d3d6c\"},{\"name\":\"bsp:observed-license-claims\",\"value\":\"[\\\"LicenseRef-Microsoft-Software-License-Terms\\\",\\\"LicenseRef-Nuvoton-Proprietary\\\"]\"},{\"name\":\"bsp:license-evidence-sha256\",\"value\":\"3f243a71cdfc76fc86b96f9d042ca3d99b243280452f62a69b5a0c3725d7809c\"}],\"purl\":\"pkg:generic/nuvoton/m031bsp-binary@V3.07.000-71-g4dc3d5af?file_path=SampleCode%2FISP%2FISP_DFU%2FWindowsDriver%2Fx86%2Fwinusbcoinstaller2.dll\",\"supplier\":{\"name\":\"Microsoft Corporation\"},\"type\":\"application\",\"version\":\"6.1.7600.16385\"}",
+      "versionInfo": "6.1.7600.16385",
+      "supplier": "Organization: Microsoft Corporation",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:generic/nuvoton/m031bsp-binary@V3.07.000-71-g4dc3d5af?file_path=SampleCode%2FISP%2FISP_DFU%2FWindowsDriver%2Fx86%2Fwinusbcoinstaller2.dll"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceType": "cpe23Type",
+          "referenceLocator": "cpe:2.3:a:Windows_Driver_Foundation_-_User-mode_Platform_Device_Update_Co-Installer:Windows_Driver_Foundation_-_User-mode_Platform_Device_Update_Co-Installer:6.1.7600.16385:*:*:*:*:*:*:*"
+        }
+      ],
+      "packageFileName": "SampleCode/ISP/ISP_DFU/WindowsDriver/x86/winusbcoinstaller2.dll",
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "ebe3b7708dd974ee87efed3113028d266af87ca8dbae77c47c6f7612824d3d6c"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-d7a4693857ece39d13adde7daaea8287ded3b680799e5d3f854067e4f9f7f3f8",
+      "name": "ISP Programming Tool",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "Apache-2.0",
+      "copyrightText": "NOASSERTION",
+      "comment": "Original CycloneDX component (JSON): {\"bom-ref\":\"artifact:7a1f198b1d9799e16cd28a6954624520227c057485708b9638ac6bc43bf41eca:15f3b042f35ad381\",\"cpe\":\"cpe:2.3:a:ISP_Programming_Tool:ISP_Programming_Tool:2.04:*:*:*:*:*:*:*\",\"evidence\":{\"occurrences\":[{\"location\":\"SampleCode/StdDriver/UART_115200bps_SingleWire_ISP/Software/NuvoISP_UART_Single_Wire.exe\"}]},\"hashes\":[{\"alg\":\"SHA-256\",\"content\":\"7a1f198b1d9799e16cd28a6954624520227c057485708b9638ac6bc43bf41eca\"}],\"licenses\":[{\"license\":{\"id\":\"Apache-2.0\"}}],\"name\":\"ISP Programming Tool\",\"properties\":[{\"name\":\"syft:package:foundBy\",\"value\":\"pe-binary-package-cataloger\"},{\"name\":\"syft:package:type\",\"value\":\"binary\"},{\"name\":\"syft:package:metadataType\",\"value\":\"pe-binary\"},{\"name\":\"bsp:component-origin\",\"value\":\"first-party\"},{\"name\":\"bsp:version-basis\",\"value\":\"BSP release identity when no PE version is available\"},{\"name\":\"bsp:path\",\"value\":\"SampleCode/StdDriver/UART_115200bps_SingleWire_ISP/Software/NuvoISP_UART_Single_Wire.exe\"},{\"name\":\"bsp:component-granularity\",\"value\":\"file\"},{\"name\":\"bsp:license-status\",\"value\":\"identified-from-formal-hash-bound-evidence\"},{\"name\":\"bsp:license-evidence\",\"value\":\"Document/SBOM/evidence/binary-license-database.json\"},{\"name\":\"bsp:license-evidence-record\",\"value\":\"artifact:7a1f198b1d9799e16cd28a6954624520227c057485708b9638ac6bc43bf41eca:15f3b042f35ad381\"},{\"name\":\"bsp:artifact-binding\",\"value\":\"SHA-256: 7a1f198b1d9799e16cd28a6954624520227c057485708b9638ac6bc43bf41eca\"},{\"name\":\"bsp:observed-license-claims\",\"value\":\"[\\\"Apache-2.0\\\",\\\"LicenseRef-Nuvoton-Proprietary\\\"]\"},{\"name\":\"bsp:license-evidence-sha256\",\"value\":\"3f243a71cdfc76fc86b96f9d042ca3d99b243280452f62a69b5a0c3725d7809c\"}],\"purl\":\"pkg:generic/nuvoton/nuvoisp-uart-single-wire@2.04\",\"supplier\":{\"name\":\"Nuvoton Technology Corp.\"},\"type\":\"application\",\"version\":\"2.04\"}",
+      "versionInfo": "2.04",
+      "supplier": "Organization: Nuvoton Technology Corp.",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:generic/nuvoton/nuvoisp-uart-single-wire@2.04"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceType": "cpe23Type",
+          "referenceLocator": "cpe:2.3:a:ISP_Programming_Tool:ISP_Programming_Tool:2.04:*:*:*:*:*:*:*"
+        }
+      ],
+      "packageFileName": "SampleCode/StdDriver/UART_115200bps_SingleWire_ISP/Software/NuvoISP_UART_Single_Wire.exe",
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "7a1f198b1d9799e16cd28a6954624520227c057485708b9638ac6bc43bf41eca"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-850954c9e7137de354590f6985257f5a437d93457406e6154e6a5bb292b9ce26",
+      "name": "NuvPos58 Driver",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "NOASSERTION",
+      "comment": "Original CycloneDX component (JSON): {\"bom-ref\":\"artifact:911e4c166fe9b06c8e2e31ab46b56ef662c43cba208d2088ca1d41c6d584e183:a5f94c445c17f408\",\"cpe\":\"cpe:2.3:a:NuvPos58_Driver:NuvPos58_Driver:1.0:*:*:*:*:*:*:*\",\"evidence\":{\"occurrences\":[{\"location\":\"SampleCode/StdDriver/USBD_Micro_Printer/Windows driver/NuvPos58_Driver.exe\"}]},\"hashes\":[{\"alg\":\"SHA-256\",\"content\":\"911e4c166fe9b06c8e2e31ab46b56ef662c43cba208d2088ca1d41c6d584e183\"}],\"licenses\":[{\"expression\":\"LicenseRef-Nuvoton-Software-License-Agreement\"}],\"name\":\"NuvPos58 Driver\",\"properties\":[{\"name\":\"syft:package:foundBy\",\"value\":\"pe-binary-package-cataloger\"},{\"name\":\"syft:package:type\",\"value\":\"binary\"},{\"name\":\"syft:package:metadataType\",\"value\":\"pe-binary\"},{\"name\":\"bsp:component-origin\",\"value\":\"first-party\"},{\"name\":\"bsp:license-source\",\"value\":\"manual-binary-license-mapping\"},{\"name\":\"bsp:license-match-method\",\"value\":\"sha256\"},{\"name\":\"bsp:included-in-product-firmware\",\"value\":\"false\"},{\"name\":\"bsp:runtime-dependency\",\"value\":\"false\"},{\"name\":\"bsp:usage\",\"value\":\"host-side Windows printer driver installer\"},{\"name\":\"bsp:version-basis\",\"value\":\"BSP release identity when no PE version is available\"},{\"name\":\"bsp:path\",\"value\":\"SampleCode/StdDriver/USBD_Micro_Printer/Windows driver/NuvPos58_Driver.exe\"},{\"name\":\"bsp:component-granularity\",\"value\":\"file\"},{\"name\":\"bsp:license-status\",\"value\":\"identified-from-formal-hash-bound-evidence\"},{\"name\":\"bsp:license-evidence\",\"value\":\"Document/SBOM/evidence/binary-license-database.json\"},{\"name\":\"bsp:license-evidence-record\",\"value\":\"artifact:911e4c166fe9b06c8e2e31ab46b56ef662c43cba208d2088ca1d41c6d584e183:a5f94c445c17f408\"},{\"name\":\"bsp:artifact-binding\",\"value\":\"SHA-256: 911e4c166fe9b06c8e2e31ab46b56ef662c43cba208d2088ca1d41c6d584e183\"},{\"name\":\"bsp:license-evidence-sha256\",\"value\":\"3f243a71cdfc76fc86b96f9d042ca3d99b243280452f62a69b5a0c3725d7809c\"}],\"purl\":\"pkg:generic/nuvoton/m031bsp-binary@V3.07.000-71-g4dc3d5af?file_path=SampleCode%2FStdDriver%2FUSBD_Micro_Printer%2FWindows%20driver%2FNuvPos58_Driver.exe\",\"supplier\":{\"name\":\"Nuvoton Technology Corp.\"},\"type\":\"application\",\"version\":\"1.0\"}",
+      "versionInfo": "1.0",
+      "supplier": "Organization: Nuvoton Technology Corp.",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:generic/nuvoton/m031bsp-binary@V3.07.000-71-g4dc3d5af?file_path=SampleCode%2FStdDriver%2FUSBD_Micro_Printer%2FWindows%20driver%2FNuvPos58_Driver.exe"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceType": "cpe23Type",
+          "referenceLocator": "cpe:2.3:a:NuvPos58_Driver:NuvPos58_Driver:1.0:*:*:*:*:*:*:*"
+        }
+      ],
+      "packageFileName": "SampleCode/StdDriver/USBD_Micro_Printer/Windows driver/NuvPos58_Driver.exe",
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "911e4c166fe9b06c8e2e31ab46b56ef662c43cba208d2088ca1d41c6d584e183"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-b2b1fcb3cc36170d2c86e494cfc4655120e3f2a907748f11f1d7bab42d9544b5",
+      "name": "NUVPOS58",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "NOASSERTION",
+      "comment": "Original CycloneDX component (JSON): {\"bom-ref\":\"artifact:ce0ed66a5db0a0c061fd92975939f48e93affad15f3f6e806d44b3e82078b3db:0834cff93a752b20\",\"cpe\":\"cpe:2.3:a:NUVPOS58:NUVPOS58:1.01:*:*:*:*:*:*:*\",\"evidence\":{\"occurrences\":[{\"location\":\"SampleCode/StdDriver/USBD_Printer_And_HID_Transfer/Windows driver/NUVPOS58_X64.exe\"}]},\"hashes\":[{\"alg\":\"SHA-256\",\"content\":\"ce0ed66a5db0a0c061fd92975939f48e93affad15f3f6e806d44b3e82078b3db\"}],\"licenses\":[{\"expression\":\"LicenseRef-Nuvoton-Software-License-Agreement\"}],\"name\":\"NUVPOS58\",\"properties\":[{\"name\":\"syft:package:foundBy\",\"value\":\"pe-binary-package-cataloger\"},{\"name\":\"syft:package:type\",\"value\":\"binary\"},{\"name\":\"syft:package:metadataType\",\"value\":\"pe-binary\"},{\"name\":\"syft:cpe23\",\"value\":\"cpe:2.3:a:NUVPOS58:NUVPOS:1.01:*:*:*:*:*:*:*\"},{\"name\":\"syft:cpe23\",\"value\":\"cpe:2.3:a:NUVPOS:NUVPOS58:1.01:*:*:*:*:*:*:*\"},{\"name\":\"syft:cpe23\",\"value\":\"cpe:2.3:a:NUVPOS:NUVPOS:1.01:*:*:*:*:*:*:*\"},{\"name\":\"bsp:component-origin\",\"value\":\"first-party\"},{\"name\":\"bsp:license-source\",\"value\":\"manual-binary-license-mapping\"},{\"name\":\"bsp:license-match-method\",\"value\":\"sha256\"},{\"name\":\"bsp:included-in-product-firmware\",\"value\":\"false\"},{\"name\":\"bsp:runtime-dependency\",\"value\":\"false\"},{\"name\":\"bsp:usage\",\"value\":\"host-side Windows printer driver installer\"},{\"name\":\"bsp:version-basis\",\"value\":\"BSP release identity when no PE version is available\"},{\"name\":\"bsp:path\",\"value\":\"SampleCode/StdDriver/USBD_Printer_And_HID_Transfer/Windows driver/NUVPOS58_X64.exe\"},{\"name\":\"bsp:component-granularity\",\"value\":\"file\"},{\"name\":\"bsp:license-status\",\"value\":\"identified-from-formal-hash-bound-evidence\"},{\"name\":\"bsp:license-evidence\",\"value\":\"Document/SBOM/evidence/binary-license-database.json\"},{\"name\":\"bsp:license-evidence-record\",\"value\":\"artifact:ce0ed66a5db0a0c061fd92975939f48e93affad15f3f6e806d44b3e82078b3db:0834cff93a752b20\"},{\"name\":\"bsp:artifact-binding\",\"value\":\"SHA-256: ce0ed66a5db0a0c061fd92975939f48e93affad15f3f6e806d44b3e82078b3db\"},{\"name\":\"bsp:license-evidence-sha256\",\"value\":\"3f243a71cdfc76fc86b96f9d042ca3d99b243280452f62a69b5a0c3725d7809c\"}],\"purl\":\"pkg:generic/nuvoton/m031bsp-binary@V3.07.000-71-g4dc3d5af?file_path=SampleCode%2FStdDriver%2FUSBD_Printer_And_HID_Transfer%2FWindows%20driver%2FNUVPOS58_X64.exe\",\"supplier\":{\"name\":\"Nuvoton Technology Corp.\"},\"type\":\"application\",\"version\":\"1.01\"}",
+      "versionInfo": "1.01",
+      "supplier": "Organization: Nuvoton Technology Corp.",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:generic/nuvoton/m031bsp-binary@V3.07.000-71-g4dc3d5af?file_path=SampleCode%2FStdDriver%2FUSBD_Printer_And_HID_Transfer%2FWindows%20driver%2FNUVPOS58_X64.exe"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceType": "cpe23Type",
+          "referenceLocator": "cpe:2.3:a:NUVPOS58:NUVPOS58:1.01:*:*:*:*:*:*:*"
+        }
+      ],
+      "packageFileName": "SampleCode/StdDriver/USBD_Printer_And_HID_Transfer/Windows driver/NUVPOS58_X64.exe",
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "ce0ed66a5db0a0c061fd92975939f48e93affad15f3f6e806d44b3e82078b3db"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-0d64562b08fda28d4108c7f8f39896cd1c372fb637c98538195dfbe24303b4fe",
+      "name": "NUVPOS58",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "NOASSERTION",
+      "comment": "Original CycloneDX component (JSON): {\"bom-ref\":\"artifact:76e4d01dbf17ca7525e3a9156bd7e6274c5db0fff88a25943c25c8d2bdd38d92:79d73c1470b69b8d\",\"cpe\":\"cpe:2.3:a:NUVPOS58:NUVPOS58:1.01:*:*:*:*:*:*:*\",\"evidence\":{\"occurrences\":[{\"location\":\"SampleCode/StdDriver/USBD_Printer_And_HID_Transfer/Windows driver/NUVPOS58_X86.exe\"}]},\"hashes\":[{\"alg\":\"SHA-256\",\"content\":\"76e4d01dbf17ca7525e3a9156bd7e6274c5db0fff88a25943c25c8d2bdd38d92\"}],\"licenses\":[{\"expression\":\"LicenseRef-Nuvoton-Software-License-Agreement\"}],\"name\":\"NUVPOS58\",\"properties\":[{\"name\":\"syft:package:foundBy\",\"value\":\"pe-binary-package-cataloger\"},{\"name\":\"syft:package:type\",\"value\":\"binary\"},{\"name\":\"syft:package:metadataType\",\"value\":\"pe-binary\"},{\"name\":\"syft:cpe23\",\"value\":\"cpe:2.3:a:NUVPOS58:NUVPOS:1.01:*:*:*:*:*:*:*\"},{\"name\":\"syft:cpe23\",\"value\":\"cpe:2.3:a:NUVPOS:NUVPOS58:1.01:*:*:*:*:*:*:*\"},{\"name\":\"syft:cpe23\",\"value\":\"cpe:2.3:a:NUVPOS:NUVPOS:1.01:*:*:*:*:*:*:*\"},{\"name\":\"bsp:component-origin\",\"value\":\"first-party\"},{\"name\":\"bsp:license-source\",\"value\":\"manual-binary-license-mapping\"},{\"name\":\"bsp:license-match-method\",\"value\":\"sha256\"},{\"name\":\"bsp:included-in-product-firmware\",\"value\":\"false\"},{\"name\":\"bsp:runtime-dependency\",\"value\":\"false\"},{\"name\":\"bsp:usage\",\"value\":\"host-side Windows printer driver installer\"},{\"name\":\"bsp:version-basis\",\"value\":\"BSP release identity when no PE version is available\"},{\"name\":\"bsp:path\",\"value\":\"SampleCode/StdDriver/USBD_Printer_And_HID_Transfer/Windows driver/NUVPOS58_X86.exe\"},{\"name\":\"bsp:component-granularity\",\"value\":\"file\"},{\"name\":\"bsp:license-status\",\"value\":\"identified-from-formal-hash-bound-evidence\"},{\"name\":\"bsp:license-evidence\",\"value\":\"Document/SBOM/evidence/binary-license-database.json\"},{\"name\":\"bsp:license-evidence-record\",\"value\":\"artifact:76e4d01dbf17ca7525e3a9156bd7e6274c5db0fff88a25943c25c8d2bdd38d92:79d73c1470b69b8d\"},{\"name\":\"bsp:artifact-binding\",\"value\":\"SHA-256: 76e4d01dbf17ca7525e3a9156bd7e6274c5db0fff88a25943c25c8d2bdd38d92\"},{\"name\":\"bsp:license-evidence-sha256\",\"value\":\"3f243a71cdfc76fc86b96f9d042ca3d99b243280452f62a69b5a0c3725d7809c\"}],\"purl\":\"pkg:generic/nuvoton/m031bsp-binary@V3.07.000-71-g4dc3d5af?file_path=SampleCode%2FStdDriver%2FUSBD_Printer_And_HID_Transfer%2FWindows%20driver%2FNUVPOS58_X86.exe\",\"supplier\":{\"name\":\"Nuvoton Technology Corp.\"},\"type\":\"application\",\"version\":\"1.01\"}",
+      "versionInfo": "1.01",
+      "supplier": "Organization: Nuvoton Technology Corp.",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:generic/nuvoton/m031bsp-binary@V3.07.000-71-g4dc3d5af?file_path=SampleCode%2FStdDriver%2FUSBD_Printer_And_HID_Transfer%2FWindows%20driver%2FNUVPOS58_X86.exe"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceType": "cpe23Type",
+          "referenceLocator": "cpe:2.3:a:NUVPOS58:NUVPOS58:1.01:*:*:*:*:*:*:*"
+        }
+      ],
+      "packageFileName": "SampleCode/StdDriver/USBD_Printer_And_HID_Transfer/Windows driver/NUVPOS58_X86.exe",
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "76e4d01dbf17ca7525e3a9156bd7e6274c5db0fff88a25943c25c8d2bdd38d92"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-4c8b494f57fac923e722c39f31e8d444ddd99209a4eaa73b097d4b1c34e9ad1c",
+      "name": "HIDCtrlTransferTest",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "Apache-2.0",
+      "copyrightText": "NOASSERTION",
+      "comment": "Original CycloneDX component (JSON): {\"author\":\"Nuvoton Technology Corporation\",\"bom-ref\":\"artifact:9099be6e12479e50b0706e3dfe1828fa4fd62dcbcc0c2a462db1783b35ecac5f:78228f8aaa1ab4cb\",\"description\":\"Host-side HID control transfer testing utility.\",\"evidence\":{\"occurrences\":[{\"location\":\"Tool/HIDCtrlTransferTest/HIDCtrlTransferTest.exe\"}]},\"hashes\":[{\"alg\":\"SHA-256\",\"content\":\"9099be6e12479e50b0706e3dfe1828fa4fd62dcbcc0c2a462db1783b35ecac5f\"}],\"licenses\":[{\"license\":{\"id\":\"Apache-2.0\"}}],\"name\":\"HIDCtrlTransferTest\",\"properties\":[{\"name\":\"integration\",\"value\":\"vendored_binary\"},{\"name\":\"bsp:component-origin\",\"value\":\"first-party\"},{\"name\":\"bsp:component-source\",\"value\":\"Nuvoton Technology Corporation\"},{\"name\":\"bsp:evidence-file\",\"value\":\"Document/SBOM/components/TestSampleView/sca_hidctrltransfertest.json\"},{\"name\":\"bsp:version-evidence\",\"value\":\"Tool/HIDCtrlTransferTest/HIDCtrlTransferTest/HIDCtrlTransferTest.rc\"},{\"name\":\"bsp:included-in-product-firmware\",\"value\":\"false\"},{\"name\":\"bsp:runtime-dependency\",\"value\":\"false\"},{\"name\":\"bsp:path\",\"value\":\"Tool/HIDCtrlTransferTest/HIDCtrlTransferTest.exe\"},{\"name\":\"bsp:component-granularity\",\"value\":\"file\"},{\"name\":\"bsp:license-status\",\"value\":\"identified-from-formal-hash-bound-evidence\"},{\"name\":\"bsp:license-evidence\",\"value\":\"Document/SBOM/evidence/binary-license-database.json\"},{\"name\":\"bsp:license-evidence-record\",\"value\":\"artifact:9099be6e12479e50b0706e3dfe1828fa4fd62dcbcc0c2a462db1783b35ecac5f:78228f8aaa1ab4cb\"},{\"name\":\"bsp:artifact-binding\",\"value\":\"SHA-256: 9099be6e12479e50b0706e3dfe1828fa4fd62dcbcc0c2a462db1783b35ecac5f\"},{\"name\":\"bsp:observed-license-claims\",\"value\":\"[\\\"Apache-2.0\\\",\\\"LicenseRef-Nuvoton-Proprietary\\\"]\"},{\"name\":\"bsp:license-evidence-sha256\",\"value\":\"3f243a71cdfc76fc86b96f9d042ca3d99b243280452f62a69b5a0c3725d7809c\"}],\"purl\":\"pkg:generic/hidctrltransfertest@1.0.0.1\",\"scope\":\"required\",\"supplier\":{\"name\":\"Nuvoton Technology Corp.\"},\"type\":\"application\",\"version\":\"1.0.0.1\"}",
+      "versionInfo": "1.0.0.1",
+      "description": "Host-side HID control transfer testing utility.",
+      "supplier": "Organization: Nuvoton Technology Corp.",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:generic/hidctrltransfertest@1.0.0.1"
+        }
+      ],
+      "packageFileName": "Tool/HIDCtrlTransferTest/HIDCtrlTransferTest.exe",
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "9099be6e12479e50b0706e3dfe1828fa4fd62dcbcc0c2a462db1783b35ecac5f"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-10fb64fe0e047d3334aed8bb7b3bf608687f196c882b511d6ae330d665ea33f2",
+      "name": "HIDTransferTest",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "Apache-2.0",
+      "copyrightText": "NOASSERTION",
+      "comment": "Original CycloneDX component (JSON): {\"author\":\"Nuvoton Technology Corporation\",\"bom-ref\":\"artifact:24bdd0baadd8ee6632b40757d2f599f391f9b87b87e23f8fb30324c8c873e747:2c03afe34af981e7\",\"description\":\"Host-side HID transfer testing utility.\",\"evidence\":{\"occurrences\":[{\"location\":\"Tool/HIDTransferTest/HIDTransferTest.exe\"}]},\"hashes\":[{\"alg\":\"SHA-256\",\"content\":\"24bdd0baadd8ee6632b40757d2f599f391f9b87b87e23f8fb30324c8c873e747\"}],\"licenses\":[{\"license\":{\"id\":\"Apache-2.0\"}}],\"name\":\"HIDTransferTest\",\"properties\":[{\"name\":\"integration\",\"value\":\"vendored_binary\"},{\"name\":\"bsp:component-origin\",\"value\":\"first-party\"},{\"name\":\"bsp:component-source\",\"value\":\"Nuvoton Technology Corporation\"},{\"name\":\"bsp:evidence-file\",\"value\":\"Document/SBOM/components/TestSampleView/sca_hidtransfertest.json\"},{\"name\":\"bsp:version-evidence\",\"value\":\"Tool/HIDTransferTest/HIDTransferTest.exe\"},{\"name\":\"bsp:included-in-product-firmware\",\"value\":\"false\"},{\"name\":\"bsp:runtime-dependency\",\"value\":\"false\"},{\"name\":\"bsp:path\",\"value\":\"Tool/HIDTransferTest/HIDTransferTest.exe\"},{\"name\":\"bsp:component-granularity\",\"value\":\"file\"},{\"name\":\"bsp:license-status\",\"value\":\"identified-from-formal-hash-bound-evidence\"},{\"name\":\"bsp:license-evidence\",\"value\":\"Document/SBOM/evidence/binary-license-database.json\"},{\"name\":\"bsp:license-evidence-record\",\"value\":\"artifact:24bdd0baadd8ee6632b40757d2f599f391f9b87b87e23f8fb30324c8c873e747:2c03afe34af981e7\"},{\"name\":\"bsp:artifact-binding\",\"value\":\"SHA-256: 24bdd0baadd8ee6632b40757d2f599f391f9b87b87e23f8fb30324c8c873e747\"},{\"name\":\"bsp:observed-license-claims\",\"value\":\"[\\\"Apache-2.0\\\",\\\"LicenseRef-Nuvoton-Proprietary\\\"]\"},{\"name\":\"bsp:license-evidence-sha256\",\"value\":\"3f243a71cdfc76fc86b96f9d042ca3d99b243280452f62a69b5a0c3725d7809c\"}],\"purl\":\"pkg:generic/hidtransfertest@1.1.0.0\",\"scope\":\"required\",\"supplier\":{\"name\":\"Nuvoton Technology Corp.\"},\"type\":\"application\",\"version\":\"1.1.0.0\"}",
+      "versionInfo": "1.1.0.0",
+      "description": "Host-side HID transfer testing utility.",
+      "supplier": "Organization: Nuvoton Technology Corp.",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:generic/hidtransfertest@1.1.0.0"
+        }
+      ],
+      "packageFileName": "Tool/HIDTransferTest/HIDTransferTest.exe",
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "24bdd0baadd8ee6632b40757d2f599f391f9b87b87e23f8fb30324c8c873e747"
+        }
+      ]
+    }
+  ],
+  "files": [
+    {
+      "SPDXID": "SPDXRef-9d8e60d9d2939d75ce37361a7e46ca29d364f1fc45bcf67d85876d15289b4213",
+      "fileName": "SampleCode/ISP/ISP_DFU/WindowsDriver/Nu_DFU.cat",
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "5f9ae7e9ac3d3d0645c701f3be886d9cb4ea2c5090f40c6831879b7fbb2998c1"
+        },
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "6d87364a4b192bbc63a2b62d0e6f6d2cabfbcb43"
+        }
+      ],
+      "licenseConcluded": "NOASSERTION",
+      "licenseInfoInFiles": [
+        "NOASSERTION"
+      ],
+      "copyrightText": "NOASSERTION",
+      "comment": "Original CycloneDX component (JSON): {\"bom-ref\":\"artifact:5f9ae7e9ac3d3d0645c701f3be886d9cb4ea2c5090f40c6831879b7fbb2998c1:4b47c74bb69ea84e\",\"description\":\"Git-tracked artifact distributed in the M031BSP test-sample scope.\",\"evidence\":{\"occurrences\":[{\"location\":\"SampleCode/ISP/ISP_DFU/WindowsDriver/Nu_DFU.cat\"}]},\"hashes\":[{\"alg\":\"SHA-256\",\"content\":\"5f9ae7e9ac3d3d0645c701f3be886d9cb4ea2c5090f40c6831879b7fbb2998c1\"}],\"licenses\":[{\"expression\":\"LicenseRef-Unresolved-Pending-Evidence\"}],\"name\":\"SampleCode/ISP/ISP_DFU/WindowsDriver/Nu_DFU.cat\",\"properties\":[{\"name\":\"bsp:path\",\"value\":\"SampleCode/ISP/ISP_DFU/WindowsDriver/Nu_DFU.cat\"},{\"name\":\"bsp:component-granularity\",\"value\":\"file\"},{\"name\":\"bsp:license-status\",\"value\":\"unresolved\"},{\"name\":\"bsp:license-evidence\",\"value\":\"Document/SBOM/evidence/binary-license-database.json\"},{\"name\":\"bsp:license-evidence-record\",\"value\":\"artifact:5f9ae7e9ac3d3d0645c701f3be886d9cb4ea2c5090f40c6831879b7fbb2998c1:4b47c74bb69ea84e\"},{\"name\":\"bsp:artifact-binding\",\"value\":\"SHA-256: 5f9ae7e9ac3d3d0645c701f3be886d9cb4ea2c5090f40c6831879b7fbb2998c1\"},{\"name\":\"bsp:release-blocker\",\"value\":\"LIC-01\"},{\"name\":\"bsp:license-evidence-sha256\",\"value\":\"3f243a71cdfc76fc86b96f9d042ca3d99b243280452f62a69b5a0c3725d7809c\"},{\"name\":\"bsp:producer-attribution-status\",\"value\":\"pending-review\"},{\"name\":\"bsp:producer-attribution-evidence\",\"value\":\"Valid Authenticode catalog signer observed: SampleCode/ISP/ISP_DFU/WindowsDriver/Nu_DFU.cat\"}],\"purl\":\"pkg:generic/nuvoton/m031bsp-artifact@V3.07.000-71-g4dc3d5af?file_path=SampleCode%2FISP%2FISP_DFU%2FWindowsDriver%2FNu_DFU.cat\",\"scope\":\"required\",\"supplier\":{\"name\":\"Nuvoton Technology Corporation\"},\"type\":\"file\",\"version\":\"V3.07.000-71-g4dc3d5af\"}"
+    },
+    {
+      "SPDXID": "SPDXRef-be1d32bddd4ad3b2c8a2357133c2e11914d9906e9f5b22277f44a732b07246a2",
+      "fileName": "SampleCode/ISP/ISP_DFU/WindowsDriver/Nu_DFU.inf",
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "b432a5cc7275d15d3fd05050642b6184fff94a8b9140ccc80ca15aa375cdd869"
+        },
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "8b66ddf56ec129f9363b1a3acc4a60bb4a1af336"
+        }
+      ],
+      "licenseConcluded": "NOASSERTION",
+      "licenseInfoInFiles": [
+        "NOASSERTION"
+      ],
+      "copyrightText": "NOASSERTION",
+      "comment": "Original CycloneDX component (JSON): {\"bom-ref\":\"artifact:b432a5cc7275d15d3fd05050642b6184fff94a8b9140ccc80ca15aa375cdd869:fca43fa26cea158d\",\"description\":\"Git-tracked artifact distributed in the M031BSP test-sample scope.\",\"evidence\":{\"occurrences\":[{\"location\":\"SampleCode/ISP/ISP_DFU/WindowsDriver/Nu_DFU.inf\"}]},\"hashes\":[{\"alg\":\"SHA-256\",\"content\":\"b432a5cc7275d15d3fd05050642b6184fff94a8b9140ccc80ca15aa375cdd869\"}],\"licenses\":[{\"expression\":\"LicenseRef-Unresolved-Pending-Evidence\"}],\"name\":\"SampleCode/ISP/ISP_DFU/WindowsDriver/Nu_DFU.inf\",\"properties\":[{\"name\":\"bsp:path\",\"value\":\"SampleCode/ISP/ISP_DFU/WindowsDriver/Nu_DFU.inf\"},{\"name\":\"bsp:component-granularity\",\"value\":\"file\"},{\"name\":\"bsp:license-status\",\"value\":\"unresolved\"},{\"name\":\"bsp:license-evidence\",\"value\":\"Document/SBOM/evidence/binary-license-database.json\"},{\"name\":\"bsp:license-evidence-record\",\"value\":\"artifact:b432a5cc7275d15d3fd05050642b6184fff94a8b9140ccc80ca15aa375cdd869:fca43fa26cea158d\"},{\"name\":\"bsp:artifact-binding\",\"value\":\"SHA-256: b432a5cc7275d15d3fd05050642b6184fff94a8b9140ccc80ca15aa375cdd869\"},{\"name\":\"bsp:release-blocker\",\"value\":\"LIC-01\"},{\"name\":\"bsp:license-evidence-sha256\",\"value\":\"3f243a71cdfc76fc86b96f9d042ca3d99b243280452f62a69b5a0c3725d7809c\"},{\"name\":\"bsp:producer-attribution-status\",\"value\":\"pending-review\"},{\"name\":\"bsp:producer-attribution-evidence\",\"value\":\"INF Provider declaration: SampleCode/ISP/ISP_DFU/WindowsDriver/Nu_DFU.inf\"}],\"purl\":\"pkg:generic/nuvoton/m031bsp-artifact@V3.07.000-71-g4dc3d5af?file_path=SampleCode%2FISP%2FISP_DFU%2FWindowsDriver%2FNu_DFU.inf\",\"scope\":\"required\",\"supplier\":{\"name\":\"libusbK\"},\"type\":\"file\",\"version\":\"V3.07.000-71-g4dc3d5af\"}"
+    },
+    {
+      "SPDXID": "SPDXRef-3fcb0370d4165dba98719617ae94396b1ebeb55fd66b9cec5aabf66076c80ebf",
+      "fileName": "SampleCode/RegBased/FMC_IAP/GCC/LDROM_iap/LDROM_iap.bin",
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "107484331c6395c8b5c0a066065b49c3d1c9deb67179b0ed22017a203b12cfe3"
+        },
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "fb84f4d9107b07465d171c6c98b25a1427b92ca7"
+        }
+      ],
+      "licenseConcluded": "NOASSERTION",
+      "licenseInfoInFiles": [
+        "NOASSERTION"
+      ],
+      "copyrightText": "NOASSERTION",
+      "comment": "Original CycloneDX component (JSON): {\"bom-ref\":\"artifact:107484331c6395c8b5c0a066065b49c3d1c9deb67179b0ed22017a203b12cfe3:319f82be2aceb655\",\"description\":\"Binary artifact distributed in the M031BSP test-sample scope.\",\"evidence\":{\"occurrences\":[{\"location\":\"SampleCode/RegBased/FMC_IAP/GCC/LDROM_iap/LDROM_iap.bin\"}]},\"hashes\":[{\"alg\":\"SHA-256\",\"content\":\"107484331c6395c8b5c0a066065b49c3d1c9deb67179b0ed22017a203b12cfe3\"}],\"licenses\":[{\"expression\":\"LicenseRef-Nuvoton-Proprietary\"}],\"name\":\"SampleCode/RegBased/FMC_IAP/GCC/LDROM_iap/LDROM_iap.bin\",\"properties\":[{\"name\":\"bsp:sbom-category\",\"value\":\"test-sample\"},{\"name\":\"bsp:component-origin\",\"value\":\"first-party\"},{\"name\":\"bsp:identity-basis\",\"value\":\"exact distributed file path, SHA-256, and BSP release\"},{\"name\":\"bsp:path\",\"value\":\"SampleCode/RegBased/FMC_IAP/GCC/LDROM_iap/LDROM_iap.bin\"},{\"name\":\"bsp:component-granularity\",\"value\":\"file\"},{\"name\":\"bsp:license-status\",\"value\":\"unresolved\"},{\"name\":\"bsp:license-evidence\",\"value\":\"Document/SBOM/evidence/binary-license-database.json\"},{\"name\":\"bsp:license-evidence-record\",\"value\":\"artifact:107484331c6395c8b5c0a066065b49c3d1c9deb67179b0ed22017a203b12cfe3:319f82be2aceb655\"},{\"name\":\"bsp:artifact-binding\",\"value\":\"SHA-256: 107484331c6395c8b5c0a066065b49c3d1c9deb67179b0ed22017a203b12cfe3\"},{\"name\":\"bsp:release-blocker\",\"value\":\"LIC-01\"},{\"name\":\"bsp:license-evidence-sha256\",\"value\":\"3f243a71cdfc76fc86b96f9d042ca3d99b243280452f62a69b5a0c3725d7809c\"},{\"name\":\"bsp:build-evidence\",\"value\":\"Document/SBOM/evidence/fmc-iap-rebuild-evidence.json\"},{\"name\":\"bsp:build-evidence-sha256\",\"value\":\"13cafbe5d2ccc07255c29208fdedffad960b0a38ac6adbfe698f1a6d12196b85\"},{\"name\":\"bsp:baseline-artifact-sha256\",\"value\":\"fff05ae5fc2ca8b59143a8439b68f12913909fb279cc75211b39ec8e8728e51a\"},{\"name\":\"bsp:hardware-test-status\",\"value\":\"hash-match-test-coverage-unconfirmed\"},{\"name\":\"bsp:hardware-evidence\",\"value\":\"Document/SBOM/evidence/fmc-iap-hardware-test-report.json\"},{\"name\":\"bsp:hardware-evidence-sha256\",\"value\":\"8afd8800604eb6af2bd5046e6f4c6c8914df888de317228b629511768a083884\"},{\"name\":\"bsp:license-investigation\",\"value\":\"Document/SBOM/evidence/fmc-iap-license-investigation.md\"},{\"name\":\"bsp:license-investigation-sha256\",\"value\":\"d227bd0639cdc5d80a065f3aae3b7f12691e6111428c877922697d7f55f10702\"},{\"name\":\"bsp:license-name-status\",\"value\":\"proposed-pending-review\"},{\"name\":\"bsp:license-name\",\"value\":\"Nuvoton Proprietary\"}],\"purl\":\"pkg:generic/nuvoton/m031bsp-binary@V3.07.000-71-g4dc3d5af?file_path=SampleCode%2FRegBased%2FFMC_IAP%2FGCC%2FLDROM_iap%2FLDROM_iap.bin\",\"scope\":\"required\",\"supplier\":{\"name\":\"Nuvoton Technology Corp.\",\"url\":[\"https://www.nuvoton.com\"]},\"type\":\"file\",\"version\":\"V3.07.000-71-g4dc3d5af\"}"
+    },
+    {
+      "SPDXID": "SPDXRef-6786482733347c715a6d0d60c75327ff2447bf2e208c5efb12e631aa95ec65b1",
+      "fileName": "SampleCode/RegBased/FMC_IAP/IAR/Release/Exe/fmc_ld_iap.bin",
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "33dfa206319d0da55862a21e7c8e1c5f5e58cbe949071e3a1f3e84cf34313cc4"
+        },
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "acce0818ef4cd219d90280716716d7d485326fcd"
+        }
+      ],
+      "licenseConcluded": "NOASSERTION",
+      "licenseInfoInFiles": [
+        "NOASSERTION"
+      ],
+      "copyrightText": "NOASSERTION",
+      "comment": "Original CycloneDX component (JSON): {\"bom-ref\":\"artifact:33dfa206319d0da55862a21e7c8e1c5f5e58cbe949071e3a1f3e84cf34313cc4:6dd0d472170e5ddc\",\"description\":\"Binary artifact distributed in the M031BSP test-sample scope.\",\"evidence\":{\"occurrences\":[{\"location\":\"SampleCode/RegBased/FMC_IAP/IAR/Release/Exe/fmc_ld_iap.bin\"}]},\"hashes\":[{\"alg\":\"SHA-256\",\"content\":\"33dfa206319d0da55862a21e7c8e1c5f5e58cbe949071e3a1f3e84cf34313cc4\"}],\"licenses\":[{\"expression\":\"LicenseRef-Nuvoton-Proprietary\"}],\"name\":\"SampleCode/RegBased/FMC_IAP/IAR/Release/Exe/fmc_ld_iap.bin\",\"properties\":[{\"name\":\"bsp:sbom-category\",\"value\":\"test-sample\"},{\"name\":\"bsp:component-origin\",\"value\":\"first-party\"},{\"name\":\"bsp:identity-basis\",\"value\":\"exact distributed file path, SHA-256, and BSP release\"},{\"name\":\"bsp:path\",\"value\":\"SampleCode/RegBased/FMC_IAP/IAR/Release/Exe/fmc_ld_iap.bin\"},{\"name\":\"bsp:component-granularity\",\"value\":\"file\"},{\"name\":\"bsp:license-status\",\"value\":\"unresolved\"},{\"name\":\"bsp:license-evidence\",\"value\":\"Document/SBOM/evidence/binary-license-database.json\"},{\"name\":\"bsp:license-evidence-record\",\"value\":\"artifact:33dfa206319d0da55862a21e7c8e1c5f5e58cbe949071e3a1f3e84cf34313cc4:6dd0d472170e5ddc\"},{\"name\":\"bsp:artifact-binding\",\"value\":\"SHA-256: 33dfa206319d0da55862a21e7c8e1c5f5e58cbe949071e3a1f3e84cf34313cc4\"},{\"name\":\"bsp:release-blocker\",\"value\":\"LIC-01\"},{\"name\":\"bsp:license-evidence-sha256\",\"value\":\"3f243a71cdfc76fc86b96f9d042ca3d99b243280452f62a69b5a0c3725d7809c\"},{\"name\":\"bsp:build-evidence\",\"value\":\"Document/SBOM/evidence/fmc-iap-rebuild-evidence.json\"},{\"name\":\"bsp:build-evidence-sha256\",\"value\":\"13cafbe5d2ccc07255c29208fdedffad960b0a38ac6adbfe698f1a6d12196b85\"},{\"name\":\"bsp:baseline-artifact-sha256\",\"value\":\"fa4361f326707722d8f8053a7d8aedf6063b800864635ed0201ef0160593d921\"},{\"name\":\"bsp:hardware-test-status\",\"value\":\"hash-match-test-coverage-unconfirmed\"},{\"name\":\"bsp:hardware-evidence\",\"value\":\"Document/SBOM/evidence/fmc-iap-hardware-test-report.json\"},{\"name\":\"bsp:hardware-evidence-sha256\",\"value\":\"8afd8800604eb6af2bd5046e6f4c6c8914df888de317228b629511768a083884\"},{\"name\":\"bsp:license-investigation\",\"value\":\"Document/SBOM/evidence/fmc-iap-license-investigation.md\"},{\"name\":\"bsp:license-investigation-sha256\",\"value\":\"d227bd0639cdc5d80a065f3aae3b7f12691e6111428c877922697d7f55f10702\"},{\"name\":\"bsp:license-name-status\",\"value\":\"proposed-pending-review\"},{\"name\":\"bsp:license-name\",\"value\":\"Nuvoton Proprietary\"}],\"purl\":\"pkg:generic/nuvoton/m031bsp-binary@V3.07.000-71-g4dc3d5af?file_path=SampleCode%2FRegBased%2FFMC_IAP%2FIAR%2FRelease%2FExe%2Ffmc_ld_iap.bin\",\"scope\":\"required\",\"supplier\":{\"name\":\"Nuvoton Technology Corp.\",\"url\":[\"https://www.nuvoton.com\"]},\"type\":\"file\",\"version\":\"V3.07.000-71-g4dc3d5af\"}"
+    },
+    {
+      "SPDXID": "SPDXRef-36506c9afe39e0cd75217f1a906bbb85373bdde327e47c073c5cab41a1461d94",
+      "fileName": "SampleCode/RegBased/FMC_IAP/KEIL/Obj/fmc_ld_iap.bin",
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "84d9ee72a1e9899724d2dfbc4940b29fd587e38219ec44b4eb35333b653fcae9"
+        },
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "b7578e14d4c3df5a429d7ca31e52d762225886b7"
+        }
+      ],
+      "licenseConcluded": "NOASSERTION",
+      "licenseInfoInFiles": [
+        "NOASSERTION"
+      ],
+      "copyrightText": "NOASSERTION",
+      "comment": "Original CycloneDX component (JSON): {\"bom-ref\":\"artifact:84d9ee72a1e9899724d2dfbc4940b29fd587e38219ec44b4eb35333b653fcae9:cf7b4ae79b3290df\",\"description\":\"Binary artifact distributed in the M031BSP test-sample scope.\",\"evidence\":{\"occurrences\":[{\"location\":\"SampleCode/RegBased/FMC_IAP/KEIL/Obj/fmc_ld_iap.bin\"}]},\"hashes\":[{\"alg\":\"SHA-256\",\"content\":\"84d9ee72a1e9899724d2dfbc4940b29fd587e38219ec44b4eb35333b653fcae9\"}],\"licenses\":[{\"expression\":\"LicenseRef-Nuvoton-Proprietary\"}],\"name\":\"SampleCode/RegBased/FMC_IAP/KEIL/Obj/fmc_ld_iap.bin\",\"properties\":[{\"name\":\"bsp:sbom-category\",\"value\":\"test-sample\"},{\"name\":\"bsp:component-origin\",\"value\":\"first-party\"},{\"name\":\"bsp:identity-basis\",\"value\":\"exact distributed file path, SHA-256, and BSP release\"},{\"name\":\"bsp:path\",\"value\":\"SampleCode/RegBased/FMC_IAP/KEIL/Obj/fmc_ld_iap.bin\"},{\"name\":\"bsp:component-granularity\",\"value\":\"file\"},{\"name\":\"bsp:license-status\",\"value\":\"unresolved\"},{\"name\":\"bsp:license-evidence\",\"value\":\"Document/SBOM/evidence/binary-license-database.json\"},{\"name\":\"bsp:license-evidence-record\",\"value\":\"artifact:84d9ee72a1e9899724d2dfbc4940b29fd587e38219ec44b4eb35333b653fcae9:cf7b4ae79b3290df\"},{\"name\":\"bsp:artifact-binding\",\"value\":\"SHA-256: 84d9ee72a1e9899724d2dfbc4940b29fd587e38219ec44b4eb35333b653fcae9\"},{\"name\":\"bsp:release-blocker\",\"value\":\"LIC-01\"},{\"name\":\"bsp:license-evidence-sha256\",\"value\":\"3f243a71cdfc76fc86b96f9d042ca3d99b243280452f62a69b5a0c3725d7809c\"},{\"name\":\"bsp:build-evidence\",\"value\":\"Document/SBOM/evidence/fmc-iap-size-optimization-evidence.json\"},{\"name\":\"bsp:build-evidence-sha256\",\"value\":\"b3561c4c3d1c808d38621d27ed8ce82fd7d471c73ec583daa605c919111a9ca4\"},{\"name\":\"bsp:baseline-artifact-sha256\",\"value\":\"46c736165ed4d4fd8ed429e4a61434e7d3a87b517746e33c070894a210010680\"},{\"name\":\"bsp:hardware-test-status\",\"value\":\"user-reported-pass-hash-match\"},{\"name\":\"bsp:hardware-evidence\",\"value\":\"Document/SBOM/evidence/fmc-iap-hardware-test-report.json\"},{\"name\":\"bsp:hardware-evidence-sha256\",\"value\":\"8afd8800604eb6af2bd5046e6f4c6c8914df888de317228b629511768a083884\"},{\"name\":\"bsp:license-investigation\",\"value\":\"Document/SBOM/evidence/fmc-iap-license-investigation.md\"},{\"name\":\"bsp:license-investigation-sha256\",\"value\":\"d227bd0639cdc5d80a065f3aae3b7f12691e6111428c877922697d7f55f10702\"},{\"name\":\"bsp:license-name-status\",\"value\":\"proposed-pending-review\"},{\"name\":\"bsp:license-name\",\"value\":\"Nuvoton Proprietary\"}],\"purl\":\"pkg:generic/nuvoton/m031bsp-binary@V3.07.000-71-g4dc3d5af?file_path=SampleCode%2FRegBased%2FFMC_IAP%2FKEIL%2FObj%2Ffmc_ld_iap.bin\",\"scope\":\"required\",\"supplier\":{\"name\":\"Nuvoton Technology Corp.\",\"url\":[\"https://www.nuvoton.com\"]},\"type\":\"file\",\"version\":\"V3.07.000-71-g4dc3d5af\"}"
+    },
+    {
+      "SPDXID": "SPDXRef-654cbc1143e7e12aec46b7a7e919bced2cb5100e416fdac7afafddb1473a97e1",
+      "fileName": "SampleCode/RegBased/FMC_IAP/VSCode/bin/fmc_ld_iap.bin",
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "29c0b2e2c74bb4ab27bd450364e09ae06dcd6194d59bd77e7153904ad47c1880"
+        },
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "702a76845c1d64abb68af832a023b00204b3f5d0"
+        }
+      ],
+      "licenseConcluded": "NOASSERTION",
+      "licenseInfoInFiles": [
+        "NOASSERTION"
+      ],
+      "copyrightText": "NOASSERTION",
+      "comment": "Original CycloneDX component (JSON): {\"bom-ref\":\"artifact:29c0b2e2c74bb4ab27bd450364e09ae06dcd6194d59bd77e7153904ad47c1880:01998727f43c6508\",\"description\":\"Binary artifact distributed in the M031BSP test-sample scope.\",\"evidence\":{\"occurrences\":[{\"location\":\"SampleCode/RegBased/FMC_IAP/VSCode/bin/fmc_ld_iap.bin\"}]},\"hashes\":[{\"alg\":\"SHA-256\",\"content\":\"29c0b2e2c74bb4ab27bd450364e09ae06dcd6194d59bd77e7153904ad47c1880\"}],\"licenses\":[{\"expression\":\"LicenseRef-Nuvoton-Proprietary\"}],\"name\":\"SampleCode/RegBased/FMC_IAP/VSCode/bin/fmc_ld_iap.bin\",\"properties\":[{\"name\":\"bsp:sbom-category\",\"value\":\"test-sample\"},{\"name\":\"bsp:component-origin\",\"value\":\"first-party\"},{\"name\":\"bsp:identity-basis\",\"value\":\"exact distributed file path, SHA-256, and BSP release\"},{\"name\":\"bsp:path\",\"value\":\"SampleCode/RegBased/FMC_IAP/VSCode/bin/fmc_ld_iap.bin\"},{\"name\":\"bsp:component-granularity\",\"value\":\"file\"},{\"name\":\"bsp:license-status\",\"value\":\"unresolved\"},{\"name\":\"bsp:license-evidence\",\"value\":\"Document/SBOM/evidence/binary-license-database.json\"},{\"name\":\"bsp:license-evidence-record\",\"value\":\"artifact:29c0b2e2c74bb4ab27bd450364e09ae06dcd6194d59bd77e7153904ad47c1880:01998727f43c6508\"},{\"name\":\"bsp:artifact-binding\",\"value\":\"SHA-256: 29c0b2e2c74bb4ab27bd450364e09ae06dcd6194d59bd77e7153904ad47c1880\"},{\"name\":\"bsp:release-blocker\",\"value\":\"LIC-01\"},{\"name\":\"bsp:license-evidence-sha256\",\"value\":\"3f243a71cdfc76fc86b96f9d042ca3d99b243280452f62a69b5a0c3725d7809c\"},{\"name\":\"bsp:build-evidence\",\"value\":\"Document/SBOM/evidence/fmc-iap-rebuild-evidence.json\"},{\"name\":\"bsp:build-evidence-sha256\",\"value\":\"13cafbe5d2ccc07255c29208fdedffad960b0a38ac6adbfe698f1a6d12196b85\"},{\"name\":\"bsp:baseline-artifact-sha256\",\"value\":\"726eaa199f94191253b45a87cb6f8d40ff2584b7d859e54cdcca9d96f2eaabd5\"},{\"name\":\"bsp:hardware-test-status\",\"value\":\"hash-match-test-coverage-unconfirmed\"},{\"name\":\"bsp:hardware-evidence\",\"value\":\"Document/SBOM/evidence/fmc-iap-hardware-test-report.json\"},{\"name\":\"bsp:hardware-evidence-sha256\",\"value\":\"8afd8800604eb6af2bd5046e6f4c6c8914df888de317228b629511768a083884\"},{\"name\":\"bsp:license-investigation\",\"value\":\"Document/SBOM/evidence/fmc-iap-license-investigation.md\"},{\"name\":\"bsp:license-investigation-sha256\",\"value\":\"d227bd0639cdc5d80a065f3aae3b7f12691e6111428c877922697d7f55f10702\"},{\"name\":\"bsp:license-name-status\",\"value\":\"proposed-pending-review\"},{\"name\":\"bsp:license-name\",\"value\":\"Nuvoton Proprietary\"}],\"purl\":\"pkg:generic/nuvoton/m031bsp-binary@V3.07.000-71-g4dc3d5af?file_path=SampleCode%2FRegBased%2FFMC_IAP%2FVSCode%2Fbin%2Ffmc_ld_iap.bin\",\"scope\":\"required\",\"supplier\":{\"name\":\"Nuvoton Technology Corp.\",\"url\":[\"https://www.nuvoton.com\"]},\"type\":\"file\",\"version\":\"V3.07.000-71-g4dc3d5af\"}"
+    },
+    {
+      "SPDXID": "SPDXRef-10e3449f0bf1fbd563d4227e7a26f11bf42b512f7b18d1e55a6cb183482b22ae",
+      "fileName": "SampleCode/StdDriver/FMC_IAP/GCC/LDROM_iap/LDROM_iap.bin",
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "4f2062007e86f79bf1808cdbcf6e6a4a7fb13800cdf9025611a44f7a5b79c087"
+        },
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "d25cbb75f0ce2af90046cd89e69940722ff13b0f"
+        }
+      ],
+      "licenseConcluded": "NOASSERTION",
+      "licenseInfoInFiles": [
+        "NOASSERTION"
+      ],
+      "copyrightText": "NOASSERTION",
+      "comment": "Original CycloneDX component (JSON): {\"bom-ref\":\"artifact:4f2062007e86f79bf1808cdbcf6e6a4a7fb13800cdf9025611a44f7a5b79c087:7ea1a3a7b552965e\",\"description\":\"Binary artifact distributed in the M031BSP test-sample scope.\",\"evidence\":{\"occurrences\":[{\"location\":\"SampleCode/StdDriver/FMC_IAP/GCC/LDROM_iap/LDROM_iap.bin\"}]},\"hashes\":[{\"alg\":\"SHA-256\",\"content\":\"4f2062007e86f79bf1808cdbcf6e6a4a7fb13800cdf9025611a44f7a5b79c087\"}],\"licenses\":[{\"expression\":\"LicenseRef-Nuvoton-Proprietary\"}],\"name\":\"SampleCode/StdDriver/FMC_IAP/GCC/LDROM_iap/LDROM_iap.bin\",\"properties\":[{\"name\":\"bsp:sbom-category\",\"value\":\"test-sample\"},{\"name\":\"bsp:component-origin\",\"value\":\"first-party\"},{\"name\":\"bsp:identity-basis\",\"value\":\"exact distributed file path, SHA-256, and BSP release\"},{\"name\":\"bsp:path\",\"value\":\"SampleCode/StdDriver/FMC_IAP/GCC/LDROM_iap/LDROM_iap.bin\"},{\"name\":\"bsp:component-granularity\",\"value\":\"file\"},{\"name\":\"bsp:license-status\",\"value\":\"unresolved\"},{\"name\":\"bsp:license-evidence\",\"value\":\"Document/SBOM/evidence/binary-license-database.json\"},{\"name\":\"bsp:license-evidence-record\",\"value\":\"artifact:4f2062007e86f79bf1808cdbcf6e6a4a7fb13800cdf9025611a44f7a5b79c087:7ea1a3a7b552965e\"},{\"name\":\"bsp:artifact-binding\",\"value\":\"SHA-256: 4f2062007e86f79bf1808cdbcf6e6a4a7fb13800cdf9025611a44f7a5b79c087\"},{\"name\":\"bsp:release-blocker\",\"value\":\"LIC-01\"},{\"name\":\"bsp:license-evidence-sha256\",\"value\":\"3f243a71cdfc76fc86b96f9d042ca3d99b243280452f62a69b5a0c3725d7809c\"},{\"name\":\"bsp:build-evidence\",\"value\":\"Document/SBOM/evidence/fmc-iap-rebuild-evidence.json\"},{\"name\":\"bsp:build-evidence-sha256\",\"value\":\"13cafbe5d2ccc07255c29208fdedffad960b0a38ac6adbfe698f1a6d12196b85\"},{\"name\":\"bsp:baseline-artifact-sha256\",\"value\":\"bb056b9cee85710524e8ba420b7ad468343404fca0e918f76c7108321d237dff\"},{\"name\":\"bsp:hardware-test-status\",\"value\":\"hash-match-test-coverage-unconfirmed\"},{\"name\":\"bsp:hardware-evidence\",\"value\":\"Document/SBOM/evidence/fmc-iap-hardware-test-report.json\"},{\"name\":\"bsp:hardware-evidence-sha256\",\"value\":\"8afd8800604eb6af2bd5046e6f4c6c8914df888de317228b629511768a083884\"},{\"name\":\"bsp:license-investigation\",\"value\":\"Document/SBOM/evidence/fmc-iap-license-investigation.md\"},{\"name\":\"bsp:license-investigation-sha256\",\"value\":\"d227bd0639cdc5d80a065f3aae3b7f12691e6111428c877922697d7f55f10702\"},{\"name\":\"bsp:license-name-status\",\"value\":\"proposed-pending-review\"},{\"name\":\"bsp:license-name\",\"value\":\"Nuvoton Proprietary\"}],\"purl\":\"pkg:generic/nuvoton/m031bsp-binary@V3.07.000-71-g4dc3d5af?file_path=SampleCode%2FStdDriver%2FFMC_IAP%2FGCC%2FLDROM_iap%2FLDROM_iap.bin\",\"scope\":\"required\",\"supplier\":{\"name\":\"Nuvoton Technology Corp.\",\"url\":[\"https://www.nuvoton.com\"]},\"type\":\"file\",\"version\":\"V3.07.000-71-g4dc3d5af\"}"
+    },
+    {
+      "SPDXID": "SPDXRef-42bbae14d5564f3bc69bf82e826ff97b5a07a5e7cfa8288b3cc4d721fbda033e",
+      "fileName": "SampleCode/StdDriver/FMC_IAP/IAR/Release/Exe/fmc_ld_iap.bin",
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "538ca33feacb989637a1fe6b4cbce51331d85a63d9196ff4c199441d68bf971b"
+        },
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "669b930a124c82cd20d3bc3c7b63d041fd40740c"
+        }
+      ],
+      "licenseConcluded": "NOASSERTION",
+      "licenseInfoInFiles": [
+        "NOASSERTION"
+      ],
+      "copyrightText": "NOASSERTION",
+      "comment": "Original CycloneDX component (JSON): {\"bom-ref\":\"artifact:538ca33feacb989637a1fe6b4cbce51331d85a63d9196ff4c199441d68bf971b:0e0a1c77a5b88463\",\"description\":\"Binary artifact distributed in the M031BSP test-sample scope.\",\"evidence\":{\"occurrences\":[{\"location\":\"SampleCode/StdDriver/FMC_IAP/IAR/Release/Exe/fmc_ld_iap.bin\"}]},\"hashes\":[{\"alg\":\"SHA-256\",\"content\":\"538ca33feacb989637a1fe6b4cbce51331d85a63d9196ff4c199441d68bf971b\"}],\"licenses\":[{\"expression\":\"LicenseRef-Nuvoton-Proprietary\"}],\"name\":\"SampleCode/StdDriver/FMC_IAP/IAR/Release/Exe/fmc_ld_iap.bin\",\"properties\":[{\"name\":\"bsp:sbom-category\",\"value\":\"test-sample\"},{\"name\":\"bsp:component-origin\",\"value\":\"first-party\"},{\"name\":\"bsp:identity-basis\",\"value\":\"exact distributed file path, SHA-256, and BSP release\"},{\"name\":\"bsp:path\",\"value\":\"SampleCode/StdDriver/FMC_IAP/IAR/Release/Exe/fmc_ld_iap.bin\"},{\"name\":\"bsp:component-granularity\",\"value\":\"file\"},{\"name\":\"bsp:license-status\",\"value\":\"unresolved\"},{\"name\":\"bsp:license-evidence\",\"value\":\"Document/SBOM/evidence/binary-license-database.json\"},{\"name\":\"bsp:license-evidence-record\",\"value\":\"artifact:538ca33feacb989637a1fe6b4cbce51331d85a63d9196ff4c199441d68bf971b:0e0a1c77a5b88463\"},{\"name\":\"bsp:artifact-binding\",\"value\":\"SHA-256: 538ca33feacb989637a1fe6b4cbce51331d85a63d9196ff4c199441d68bf971b\"},{\"name\":\"bsp:release-blocker\",\"value\":\"LIC-01\"},{\"name\":\"bsp:license-evidence-sha256\",\"value\":\"3f243a71cdfc76fc86b96f9d042ca3d99b243280452f62a69b5a0c3725d7809c\"},{\"name\":\"bsp:build-evidence\",\"value\":\"Document/SBOM/evidence/fmc-iap-rebuild-evidence.json\"},{\"name\":\"bsp:build-evidence-sha256\",\"value\":\"13cafbe5d2ccc07255c29208fdedffad960b0a38ac6adbfe698f1a6d12196b85\"},{\"name\":\"bsp:baseline-artifact-sha256\",\"value\":\"2f751d0c83e8df2ae043469adc5846a7019ce04fae2ad62f162a7c1eac1b5143\"},{\"name\":\"bsp:hardware-test-status\",\"value\":\"hash-match-test-coverage-unconfirmed\"},{\"name\":\"bsp:hardware-evidence\",\"value\":\"Document/SBOM/evidence/fmc-iap-hardware-test-report.json\"},{\"name\":\"bsp:hardware-evidence-sha256\",\"value\":\"8afd8800604eb6af2bd5046e6f4c6c8914df888de317228b629511768a083884\"},{\"name\":\"bsp:license-investigation\",\"value\":\"Document/SBOM/evidence/fmc-iap-license-investigation.md\"},{\"name\":\"bsp:license-investigation-sha256\",\"value\":\"d227bd0639cdc5d80a065f3aae3b7f12691e6111428c877922697d7f55f10702\"},{\"name\":\"bsp:license-name-status\",\"value\":\"proposed-pending-review\"},{\"name\":\"bsp:license-name\",\"value\":\"Nuvoton Proprietary\"}],\"purl\":\"pkg:generic/nuvoton/m031bsp-binary@V3.07.000-71-g4dc3d5af?file_path=SampleCode%2FStdDriver%2FFMC_IAP%2FIAR%2FRelease%2FExe%2Ffmc_ld_iap.bin\",\"scope\":\"required\",\"supplier\":{\"name\":\"Nuvoton Technology Corp.\",\"url\":[\"https://www.nuvoton.com\"]},\"type\":\"file\",\"version\":\"V3.07.000-71-g4dc3d5af\"}"
+    },
+    {
+      "SPDXID": "SPDXRef-33440419dd6c3ac11e5d930c841c62db2a1a0468ddb32523fcd62ab10c0801ae",
+      "fileName": "SampleCode/StdDriver/FMC_IAP/KEIL/Obj/fmc_ld_iap.bin",
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "56f06ee8e6fcf27df8315f7e9bc79809df108333b05c9ca8a5db7556110adb21"
+        },
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "5158b45f59729afbcae1ff9e0a45c642b78ef11f"
+        }
+      ],
+      "licenseConcluded": "NOASSERTION",
+      "licenseInfoInFiles": [
+        "NOASSERTION"
+      ],
+      "copyrightText": "NOASSERTION",
+      "comment": "Original CycloneDX component (JSON): {\"bom-ref\":\"artifact:56f06ee8e6fcf27df8315f7e9bc79809df108333b05c9ca8a5db7556110adb21:225fdbd165d55663\",\"description\":\"Binary artifact distributed in the M031BSP test-sample scope.\",\"evidence\":{\"occurrences\":[{\"location\":\"SampleCode/StdDriver/FMC_IAP/KEIL/Obj/fmc_ld_iap.bin\"}]},\"hashes\":[{\"alg\":\"SHA-256\",\"content\":\"56f06ee8e6fcf27df8315f7e9bc79809df108333b05c9ca8a5db7556110adb21\"}],\"licenses\":[{\"expression\":\"LicenseRef-Nuvoton-Proprietary\"}],\"name\":\"SampleCode/StdDriver/FMC_IAP/KEIL/Obj/fmc_ld_iap.bin\",\"properties\":[{\"name\":\"bsp:sbom-category\",\"value\":\"test-sample\"},{\"name\":\"bsp:component-origin\",\"value\":\"first-party\"},{\"name\":\"bsp:identity-basis\",\"value\":\"exact distributed file path, SHA-256, and BSP release\"},{\"name\":\"bsp:path\",\"value\":\"SampleCode/StdDriver/FMC_IAP/KEIL/Obj/fmc_ld_iap.bin\"},{\"name\":\"bsp:component-granularity\",\"value\":\"file\"},{\"name\":\"bsp:license-status\",\"value\":\"unresolved\"},{\"name\":\"bsp:license-evidence\",\"value\":\"Document/SBOM/evidence/binary-license-database.json\"},{\"name\":\"bsp:license-evidence-record\",\"value\":\"artifact:56f06ee8e6fcf27df8315f7e9bc79809df108333b05c9ca8a5db7556110adb21:225fdbd165d55663\"},{\"name\":\"bsp:artifact-binding\",\"value\":\"SHA-256: 56f06ee8e6fcf27df8315f7e9bc79809df108333b05c9ca8a5db7556110adb21\"},{\"name\":\"bsp:release-blocker\",\"value\":\"LIC-01\"},{\"name\":\"bsp:license-evidence-sha256\",\"value\":\"3f243a71cdfc76fc86b96f9d042ca3d99b243280452f62a69b5a0c3725d7809c\"},{\"name\":\"bsp:build-evidence\",\"value\":\"Document/SBOM/evidence/fmc-iap-size-optimization-evidence.json\"},{\"name\":\"bsp:build-evidence-sha256\",\"value\":\"b3561c4c3d1c808d38621d27ed8ce82fd7d471c73ec583daa605c919111a9ca4\"},{\"name\":\"bsp:baseline-artifact-sha256\",\"value\":\"4a9413d733072411dfb2ba6912b21ae7a915953b5efff0232a4931f8b1f01378\"},{\"name\":\"bsp:hardware-test-status\",\"value\":\"user-reported-pass-hash-match\"},{\"name\":\"bsp:hardware-evidence\",\"value\":\"Document/SBOM/evidence/fmc-iap-hardware-test-report.json\"},{\"name\":\"bsp:hardware-evidence-sha256\",\"value\":\"8afd8800604eb6af2bd5046e6f4c6c8914df888de317228b629511768a083884\"},{\"name\":\"bsp:license-investigation\",\"value\":\"Document/SBOM/evidence/fmc-iap-license-investigation.md\"},{\"name\":\"bsp:license-investigation-sha256\",\"value\":\"d227bd0639cdc5d80a065f3aae3b7f12691e6111428c877922697d7f55f10702\"},{\"name\":\"bsp:license-name-status\",\"value\":\"proposed-pending-review\"},{\"name\":\"bsp:license-name\",\"value\":\"Nuvoton Proprietary\"}],\"purl\":\"pkg:generic/nuvoton/m031bsp-binary@V3.07.000-71-g4dc3d5af?file_path=SampleCode%2FStdDriver%2FFMC_IAP%2FKEIL%2FObj%2Ffmc_ld_iap.bin\",\"scope\":\"required\",\"supplier\":{\"name\":\"Nuvoton Technology Corp.\",\"url\":[\"https://www.nuvoton.com\"]},\"type\":\"file\",\"version\":\"V3.07.000-71-g4dc3d5af\"}"
+    },
+    {
+      "SPDXID": "SPDXRef-3e585129f5a3905c8601ad44a5014584d4da56a95ba9a7bfb06189e9982fe8b0",
+      "fileName": "SampleCode/StdDriver/FMC_IAP/VSCode/bin/fmc_ld_iap.bin",
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "4f2062007e86f79bf1808cdbcf6e6a4a7fb13800cdf9025611a44f7a5b79c087"
+        },
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "d25cbb75f0ce2af90046cd89e69940722ff13b0f"
+        }
+      ],
+      "licenseConcluded": "NOASSERTION",
+      "licenseInfoInFiles": [
+        "NOASSERTION"
+      ],
+      "copyrightText": "NOASSERTION",
+      "comment": "Original CycloneDX component (JSON): {\"bom-ref\":\"artifact:4f2062007e86f79bf1808cdbcf6e6a4a7fb13800cdf9025611a44f7a5b79c087:336273ad62227882\",\"description\":\"Binary artifact distributed in the M031BSP test-sample scope.\",\"evidence\":{\"occurrences\":[{\"location\":\"SampleCode/StdDriver/FMC_IAP/VSCode/bin/fmc_ld_iap.bin\"}]},\"hashes\":[{\"alg\":\"SHA-256\",\"content\":\"4f2062007e86f79bf1808cdbcf6e6a4a7fb13800cdf9025611a44f7a5b79c087\"}],\"licenses\":[{\"expression\":\"LicenseRef-Nuvoton-Proprietary\"}],\"name\":\"SampleCode/StdDriver/FMC_IAP/VSCode/bin/fmc_ld_iap.bin\",\"properties\":[{\"name\":\"bsp:sbom-category\",\"value\":\"test-sample\"},{\"name\":\"bsp:component-origin\",\"value\":\"first-party\"},{\"name\":\"bsp:identity-basis\",\"value\":\"exact distributed file path, SHA-256, and BSP release\"},{\"name\":\"bsp:path\",\"value\":\"SampleCode/StdDriver/FMC_IAP/VSCode/bin/fmc_ld_iap.bin\"},{\"name\":\"bsp:component-granularity\",\"value\":\"file\"},{\"name\":\"bsp:license-status\",\"value\":\"unresolved\"},{\"name\":\"bsp:license-evidence\",\"value\":\"Document/SBOM/evidence/binary-license-database.json\"},{\"name\":\"bsp:license-evidence-record\",\"value\":\"artifact:4f2062007e86f79bf1808cdbcf6e6a4a7fb13800cdf9025611a44f7a5b79c087:336273ad62227882\"},{\"name\":\"bsp:artifact-binding\",\"value\":\"SHA-256: 4f2062007e86f79bf1808cdbcf6e6a4a7fb13800cdf9025611a44f7a5b79c087\"},{\"name\":\"bsp:release-blocker\",\"value\":\"LIC-01\"},{\"name\":\"bsp:license-evidence-sha256\",\"value\":\"3f243a71cdfc76fc86b96f9d042ca3d99b243280452f62a69b5a0c3725d7809c\"},{\"name\":\"bsp:build-evidence\",\"value\":\"Document/SBOM/evidence/fmc-iap-size-optimization-evidence.json\"},{\"name\":\"bsp:build-evidence-sha256\",\"value\":\"b3561c4c3d1c808d38621d27ed8ce82fd7d471c73ec583daa605c919111a9ca4\"},{\"name\":\"bsp:baseline-artifact-sha256\",\"value\":\"d9ff54c942c27dfbb19f5a0e0397dc5071001384c86487dd218d363774df2209\"},{\"name\":\"bsp:hardware-test-status\",\"value\":\"user-reported-pass-hash-match\"},{\"name\":\"bsp:hardware-evidence\",\"value\":\"Document/SBOM/evidence/fmc-iap-hardware-test-report.json\"},{\"name\":\"bsp:hardware-evidence-sha256\",\"value\":\"8afd8800604eb6af2bd5046e6f4c6c8914df888de317228b629511768a083884\"},{\"name\":\"bsp:license-investigation\",\"value\":\"Document/SBOM/evidence/fmc-iap-license-investigation.md\"},{\"name\":\"bsp:license-investigation-sha256\",\"value\":\"d227bd0639cdc5d80a065f3aae3b7f12691e6111428c877922697d7f55f10702\"},{\"name\":\"bsp:license-name-status\",\"value\":\"proposed-pending-review\"},{\"name\":\"bsp:license-name\",\"value\":\"Nuvoton Proprietary\"}],\"purl\":\"pkg:generic/nuvoton/m031bsp-binary@V3.07.000-71-g4dc3d5af?file_path=SampleCode%2FStdDriver%2FFMC_IAP%2FVSCode%2Fbin%2Ffmc_ld_iap.bin\",\"scope\":\"required\",\"supplier\":{\"name\":\"Nuvoton Technology Corp.\",\"url\":[\"https://www.nuvoton.com\"]},\"type\":\"file\",\"version\":\"V3.07.000-71-g4dc3d5af\"}"
+    },
+    {
+      "SPDXID": "SPDXRef-f5f13290773daa3e92f97af47d72829bb51f306adb1909db7031d18bd442c494",
+      "fileName": "SampleCode/StdDriver/USBD_VCOM_And_HID_Keyboard/Windows Driver/NuvotonCDC.inf",
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "b6cce61a29d169b2ef1549edc4963e5a08e5e5c7386bd4f69ceb8d8e0e98ce68"
+        },
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "6353eef846f8ec4879b31d7cc0e987742fc302ee"
+        }
+      ],
+      "licenseConcluded": "NOASSERTION",
+      "licenseInfoInFiles": [
+        "NOASSERTION"
+      ],
+      "copyrightText": "NOASSERTION",
+      "comment": "Original CycloneDX component (JSON): {\"bom-ref\":\"artifact:b6cce61a29d169b2ef1549edc4963e5a08e5e5c7386bd4f69ceb8d8e0e98ce68:0fa884fae9839441\",\"description\":\"Git-tracked artifact distributed in the M031BSP test-sample scope.\",\"evidence\":{\"occurrences\":[{\"location\":\"SampleCode/StdDriver/USBD_VCOM_And_HID_Keyboard/Windows Driver/NuvotonCDC.inf\"}]},\"hashes\":[{\"alg\":\"SHA-256\",\"content\":\"b6cce61a29d169b2ef1549edc4963e5a08e5e5c7386bd4f69ceb8d8e0e98ce68\"}],\"licenses\":[{\"expression\":\"LicenseRef-Unresolved-Pending-Evidence\"}],\"name\":\"SampleCode/StdDriver/USBD_VCOM_And_HID_Keyboard/Windows Driver/NuvotonCDC.inf\",\"properties\":[{\"name\":\"bsp:path\",\"value\":\"SampleCode/StdDriver/USBD_VCOM_And_HID_Keyboard/Windows Driver/NuvotonCDC.inf\"},{\"name\":\"bsp:component-granularity\",\"value\":\"file\"},{\"name\":\"bsp:license-status\",\"value\":\"unresolved\"},{\"name\":\"bsp:license-evidence\",\"value\":\"Document/SBOM/evidence/binary-license-database.json\"},{\"name\":\"bsp:license-evidence-record\",\"value\":\"artifact:b6cce61a29d169b2ef1549edc4963e5a08e5e5c7386bd4f69ceb8d8e0e98ce68:0fa884fae9839441\"},{\"name\":\"bsp:artifact-binding\",\"value\":\"SHA-256: b6cce61a29d169b2ef1549edc4963e5a08e5e5c7386bd4f69ceb8d8e0e98ce68\"},{\"name\":\"bsp:release-blocker\",\"value\":\"LIC-01\"},{\"name\":\"bsp:license-evidence-sha256\",\"value\":\"3f243a71cdfc76fc86b96f9d042ca3d99b243280452f62a69b5a0c3725d7809c\"},{\"name\":\"bsp:producer-attribution-status\",\"value\":\"pending-review\"},{\"name\":\"bsp:producer-attribution-evidence\",\"value\":\"INF Provider and COMPANY declarations: SampleCode/StdDriver/USBD_VCOM_And_HID_Keyboard/Windows Driver/NuvotonCDC.inf\"},{\"name\":\"bsp:source-git-blob-sha256\",\"value\":\"c52ff1835d5fe3d7912212ba1fa6910e4a5cf382a9f2f8a9054d0976e33f4fda\"},{\"name\":\"bsp:artifact-hash-basis\",\"value\":\"CRLF checkout and git archive bytes at 019fc99a4bd0ac7cb42793fd76f8e24d99345a17; verify against final distribution package.\"}],\"purl\":\"pkg:generic/nuvoton/m031bsp-artifact@V3.07.000-71-g4dc3d5af?file_path=SampleCode%2FStdDriver%2FUSBD_VCOM_And_HID_Keyboard%2FWindows%20Driver%2FNuvotonCDC.inf\",\"scope\":\"required\",\"supplier\":{\"name\":\"Nuvoton Co., Ltd.\"},\"type\":\"file\",\"version\":\"V3.07.000-71-g4dc3d5af\"}"
+    },
+    {
+      "SPDXID": "SPDXRef-8429f0f9b484cec8233b341ccb8e1a0d909429ece7dad490e2255d39c504cf35",
+      "fileName": "SampleCode/StdDriver/USBD_VCOM_And_HID_Transfer/Windows Driver/NuvotonCDC.inf",
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "bd9de867084d3c382e04778583d78d752584307eaf9532d02a8f3eb66f74bd6c"
+        },
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "5936f62fc793a88c6ac369fb2e5a37e6b30279af"
+        }
+      ],
+      "licenseConcluded": "NOASSERTION",
+      "licenseInfoInFiles": [
+        "NOASSERTION"
+      ],
+      "copyrightText": "NOASSERTION",
+      "comment": "Original CycloneDX component (JSON): {\"bom-ref\":\"artifact:bd9de867084d3c382e04778583d78d752584307eaf9532d02a8f3eb66f74bd6c:771e010d269de26b\",\"description\":\"Git-tracked artifact distributed in the M031BSP test-sample scope.\",\"evidence\":{\"occurrences\":[{\"location\":\"SampleCode/StdDriver/USBD_VCOM_And_HID_Transfer/Windows Driver/NuvotonCDC.inf\"}]},\"hashes\":[{\"alg\":\"SHA-256\",\"content\":\"bd9de867084d3c382e04778583d78d752584307eaf9532d02a8f3eb66f74bd6c\"}],\"licenses\":[{\"expression\":\"LicenseRef-Unresolved-Pending-Evidence\"}],\"name\":\"SampleCode/StdDriver/USBD_VCOM_And_HID_Transfer/Windows Driver/NuvotonCDC.inf\",\"properties\":[{\"name\":\"bsp:path\",\"value\":\"SampleCode/StdDriver/USBD_VCOM_And_HID_Transfer/Windows Driver/NuvotonCDC.inf\"},{\"name\":\"bsp:component-granularity\",\"value\":\"file\"},{\"name\":\"bsp:license-status\",\"value\":\"unresolved\"},{\"name\":\"bsp:license-evidence\",\"value\":\"Document/SBOM/evidence/binary-license-database.json\"},{\"name\":\"bsp:license-evidence-record\",\"value\":\"artifact:bd9de867084d3c382e04778583d78d752584307eaf9532d02a8f3eb66f74bd6c:771e010d269de26b\"},{\"name\":\"bsp:artifact-binding\",\"value\":\"SHA-256: bd9de867084d3c382e04778583d78d752584307eaf9532d02a8f3eb66f74bd6c\"},{\"name\":\"bsp:release-blocker\",\"value\":\"LIC-01\"},{\"name\":\"bsp:license-evidence-sha256\",\"value\":\"3f243a71cdfc76fc86b96f9d042ca3d99b243280452f62a69b5a0c3725d7809c\"},{\"name\":\"bsp:producer-attribution-status\",\"value\":\"pending-review\"},{\"name\":\"bsp:producer-attribution-evidence\",\"value\":\"INF Provider and COMPANY declarations: SampleCode/StdDriver/USBD_VCOM_And_HID_Transfer/Windows Driver/NuvotonCDC.inf\"},{\"name\":\"bsp:source-git-blob-sha256\",\"value\":\"9302b17c38a256538eab064a898a6a8dd862f15c8ab7dae022a6426ba1741f88\"},{\"name\":\"bsp:artifact-hash-basis\",\"value\":\"CRLF checkout and git archive bytes at 019fc99a4bd0ac7cb42793fd76f8e24d99345a17; verify against final distribution package.\"}],\"purl\":\"pkg:generic/nuvoton/m031bsp-artifact@V3.07.000-71-g4dc3d5af?file_path=SampleCode%2FStdDriver%2FUSBD_VCOM_And_HID_Transfer%2FWindows%20Driver%2FNuvotonCDC.inf\",\"scope\":\"required\",\"supplier\":{\"name\":\"Nuvoton Co., Ltd.\"},\"type\":\"file\",\"version\":\"V3.07.000-71-g4dc3d5af\"}"
+    },
+    {
+      "SPDXID": "SPDXRef-ae7a7966625892117d6daf82d6b0b205834d89ea34e302b68802c13c55456cdb",
+      "fileName": "SampleCode/StdDriver/USBD_VCOM_And_Mass_Storage/Windows Driver/nuvotoncdc.cat",
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "86b4607a15ac351ad12fbce4c4e5a0776e747b3c299b7bfaaf2f7e122ca32a9a"
+        },
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "259e48e59410093259822945be4235db41daefeb"
+        }
+      ],
+      "licenseConcluded": "NOASSERTION",
+      "licenseInfoInFiles": [
+        "NOASSERTION"
+      ],
+      "copyrightText": "NOASSERTION",
+      "comment": "Original CycloneDX component (JSON): {\"bom-ref\":\"artifact:86b4607a15ac351ad12fbce4c4e5a0776e747b3c299b7bfaaf2f7e122ca32a9a:f11bd164cd5c1aff\",\"description\":\"Git-tracked artifact distributed in the M031BSP test-sample scope.\",\"evidence\":{\"occurrences\":[{\"location\":\"SampleCode/StdDriver/USBD_VCOM_And_Mass_Storage/Windows Driver/nuvotoncdc.cat\"}]},\"hashes\":[{\"alg\":\"SHA-256\",\"content\":\"86b4607a15ac351ad12fbce4c4e5a0776e747b3c299b7bfaaf2f7e122ca32a9a\"}],\"licenses\":[{\"expression\":\"LicenseRef-Unresolved-Pending-Evidence\"}],\"name\":\"SampleCode/StdDriver/USBD_VCOM_And_Mass_Storage/Windows Driver/nuvotoncdc.cat\",\"properties\":[{\"name\":\"bsp:path\",\"value\":\"SampleCode/StdDriver/USBD_VCOM_And_Mass_Storage/Windows Driver/nuvotoncdc.cat\"},{\"name\":\"bsp:component-granularity\",\"value\":\"file\"},{\"name\":\"bsp:license-status\",\"value\":\"unresolved\"},{\"name\":\"bsp:license-evidence\",\"value\":\"Document/SBOM/evidence/binary-license-database.json\"},{\"name\":\"bsp:license-evidence-record\",\"value\":\"artifact:86b4607a15ac351ad12fbce4c4e5a0776e747b3c299b7bfaaf2f7e122ca32a9a:f11bd164cd5c1aff\"},{\"name\":\"bsp:artifact-binding\",\"value\":\"SHA-256: 86b4607a15ac351ad12fbce4c4e5a0776e747b3c299b7bfaaf2f7e122ca32a9a\"},{\"name\":\"bsp:release-blocker\",\"value\":\"LIC-01\"},{\"name\":\"bsp:license-evidence-sha256\",\"value\":\"3f243a71cdfc76fc86b96f9d042ca3d99b243280452f62a69b5a0c3725d7809c\"},{\"name\":\"bsp:producer-attribution-status\",\"value\":\"pending-review\"},{\"name\":\"bsp:producer-attribution-evidence\",\"value\":\"Valid Authenticode catalog signer observed: SampleCode/StdDriver/USBD_VCOM_And_Mass_Storage/Windows Driver/nuvotoncdc.cat\"}],\"purl\":\"pkg:generic/nuvoton/m031bsp-artifact@V3.07.000-71-g4dc3d5af?file_path=SampleCode%2FStdDriver%2FUSBD_VCOM_And_Mass_Storage%2FWindows%20Driver%2Fnuvotoncdc.cat\",\"scope\":\"required\",\"supplier\":{\"name\":\"Nuvoton Technology Corporation\"},\"type\":\"file\",\"version\":\"V3.07.000-71-g4dc3d5af\"}"
+    },
+    {
+      "SPDXID": "SPDXRef-327c76a2dde2c19ac99912079da596b23282c7ab451692d8c9c1679c261a29e8",
+      "fileName": "SampleCode/StdDriver/USBD_VCOM_And_Mass_Storage/Windows Driver/NuvotonCDC.inf",
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "9bb5fbfb3a36bd9e012b60535a5438f2473567ace6613be7af6e9806cad6df25"
+        },
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "58a298b9a98e6add2e3abebd9c62eb1d60fba58a"
+        }
+      ],
+      "licenseConcluded": "NOASSERTION",
+      "licenseInfoInFiles": [
+        "NOASSERTION"
+      ],
+      "copyrightText": "NOASSERTION",
+      "comment": "Original CycloneDX component (JSON): {\"bom-ref\":\"artifact:9bb5fbfb3a36bd9e012b60535a5438f2473567ace6613be7af6e9806cad6df25:6dac6fea35a98ebd\",\"description\":\"Git-tracked artifact distributed in the M031BSP test-sample scope.\",\"evidence\":{\"occurrences\":[{\"location\":\"SampleCode/StdDriver/USBD_VCOM_And_Mass_Storage/Windows Driver/NuvotonCDC.inf\"}]},\"hashes\":[{\"alg\":\"SHA-256\",\"content\":\"9bb5fbfb3a36bd9e012b60535a5438f2473567ace6613be7af6e9806cad6df25\"}],\"licenses\":[{\"expression\":\"LicenseRef-Unresolved-Pending-Evidence\"}],\"name\":\"SampleCode/StdDriver/USBD_VCOM_And_Mass_Storage/Windows Driver/NuvotonCDC.inf\",\"properties\":[{\"name\":\"bsp:path\",\"value\":\"SampleCode/StdDriver/USBD_VCOM_And_Mass_Storage/Windows Driver/NuvotonCDC.inf\"},{\"name\":\"bsp:component-granularity\",\"value\":\"file\"},{\"name\":\"bsp:license-status\",\"value\":\"unresolved\"},{\"name\":\"bsp:license-evidence\",\"value\":\"Document/SBOM/evidence/binary-license-database.json\"},{\"name\":\"bsp:license-evidence-record\",\"value\":\"artifact:9bb5fbfb3a36bd9e012b60535a5438f2473567ace6613be7af6e9806cad6df25:6dac6fea35a98ebd\"},{\"name\":\"bsp:artifact-binding\",\"value\":\"SHA-256: 9bb5fbfb3a36bd9e012b60535a5438f2473567ace6613be7af6e9806cad6df25\"},{\"name\":\"bsp:release-blocker\",\"value\":\"LIC-01\"},{\"name\":\"bsp:license-evidence-sha256\",\"value\":\"3f243a71cdfc76fc86b96f9d042ca3d99b243280452f62a69b5a0c3725d7809c\"},{\"name\":\"bsp:producer-attribution-status\",\"value\":\"pending-review\"},{\"name\":\"bsp:producer-attribution-evidence\",\"value\":\"INF Provider and COMPANY declarations: SampleCode/StdDriver/USBD_VCOM_And_Mass_Storage/Windows Driver/NuvotonCDC.inf\"},{\"name\":\"bsp:source-git-blob-sha256\",\"value\":\"e24005a5831b442af34eb82caed6a141707a9a307c7f54317389ff97d24e34fb\"},{\"name\":\"bsp:artifact-hash-basis\",\"value\":\"CRLF checkout and git archive bytes at 019fc99a4bd0ac7cb42793fd76f8e24d99345a17; verify against final distribution package.\"}],\"purl\":\"pkg:generic/nuvoton/m031bsp-artifact@V3.07.000-71-g4dc3d5af?file_path=SampleCode%2FStdDriver%2FUSBD_VCOM_And_Mass_Storage%2FWindows%20Driver%2FNuvotonCDC.inf\",\"scope\":\"required\",\"supplier\":{\"name\":\"Nuvoton Co., Ltd.\"},\"type\":\"file\",\"version\":\"V3.07.000-71-g4dc3d5af\"}"
+    },
+    {
+      "SPDXID": "SPDXRef-4c62fda839a70dd9bf62487f3f11d67b97429e1b18c858e31f305a8b956dc3ff",
+      "fileName": "SampleCode/StdDriver/USBD_VCOM_DualPort/Windows Driver/nuvoton_daul_cdc0.cat",
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "e95072664412099f5a2e3a9947590a151ad3859ab61d30ad25615e9ea00049ba"
+        },
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "583aabb0e33c06555b7f926675f021fa29ccdc8c"
+        }
+      ],
+      "licenseConcluded": "NOASSERTION",
+      "licenseInfoInFiles": [
+        "NOASSERTION"
+      ],
+      "copyrightText": "NOASSERTION",
+      "comment": "Original CycloneDX component (JSON): {\"bom-ref\":\"artifact:e95072664412099f5a2e3a9947590a151ad3859ab61d30ad25615e9ea00049ba:fa21ae18bde8ddf5\",\"description\":\"Git-tracked artifact distributed in the M031BSP test-sample scope.\",\"evidence\":{\"occurrences\":[{\"location\":\"SampleCode/StdDriver/USBD_VCOM_DualPort/Windows Driver/nuvoton_daul_cdc0.cat\"}]},\"hashes\":[{\"alg\":\"SHA-256\",\"content\":\"e95072664412099f5a2e3a9947590a151ad3859ab61d30ad25615e9ea00049ba\"}],\"licenses\":[{\"expression\":\"LicenseRef-Unresolved-Pending-Evidence\"}],\"name\":\"SampleCode/StdDriver/USBD_VCOM_DualPort/Windows Driver/nuvoton_daul_cdc0.cat\",\"properties\":[{\"name\":\"bsp:path\",\"value\":\"SampleCode/StdDriver/USBD_VCOM_DualPort/Windows Driver/nuvoton_daul_cdc0.cat\"},{\"name\":\"bsp:component-granularity\",\"value\":\"file\"},{\"name\":\"bsp:license-status\",\"value\":\"unresolved\"},{\"name\":\"bsp:license-evidence\",\"value\":\"Document/SBOM/evidence/binary-license-database.json\"},{\"name\":\"bsp:license-evidence-record\",\"value\":\"artifact:e95072664412099f5a2e3a9947590a151ad3859ab61d30ad25615e9ea00049ba:fa21ae18bde8ddf5\"},{\"name\":\"bsp:artifact-binding\",\"value\":\"SHA-256: e95072664412099f5a2e3a9947590a151ad3859ab61d30ad25615e9ea00049ba\"},{\"name\":\"bsp:release-blocker\",\"value\":\"LIC-01\"},{\"name\":\"bsp:license-evidence-sha256\",\"value\":\"3f243a71cdfc76fc86b96f9d042ca3d99b243280452f62a69b5a0c3725d7809c\"},{\"name\":\"bsp:producer-attribution-status\",\"value\":\"pending-review\"},{\"name\":\"bsp:producer-attribution-evidence\",\"value\":\"Valid Authenticode catalog signer observed: SampleCode/StdDriver/USBD_VCOM_DualPort/Windows Driver/nuvoton_daul_cdc0.cat\"}],\"purl\":\"pkg:generic/nuvoton/m031bsp-artifact@V3.07.000-71-g4dc3d5af?file_path=SampleCode%2FStdDriver%2FUSBD_VCOM_DualPort%2FWindows%20Driver%2Fnuvoton_daul_cdc0.cat\",\"scope\":\"required\",\"supplier\":{\"name\":\"Nuvoton Technology Corporation\"},\"type\":\"file\",\"version\":\"V3.07.000-71-g4dc3d5af\"}"
+    },
+    {
+      "SPDXID": "SPDXRef-ff2765252584fc5f9a5d3daea8f15625b9b44314fe303404a1c1bab9c4e0e5a3",
+      "fileName": "SampleCode/StdDriver/USBD_VCOM_DualPort/Windows Driver/nuvoton_daul_cdc1.cat",
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "50e4d1c80e74127bd753d45e2ac2c75e2a4cb7661ac3a2fdd98b6fc97ed97915"
+        },
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "d9447fb32cb724185b1f023421c3875e05e00382"
+        }
+      ],
+      "licenseConcluded": "NOASSERTION",
+      "licenseInfoInFiles": [
+        "NOASSERTION"
+      ],
+      "copyrightText": "NOASSERTION",
+      "comment": "Original CycloneDX component (JSON): {\"bom-ref\":\"artifact:50e4d1c80e74127bd753d45e2ac2c75e2a4cb7661ac3a2fdd98b6fc97ed97915:6bef28defcd839f9\",\"description\":\"Git-tracked artifact distributed in the M031BSP test-sample scope.\",\"evidence\":{\"occurrences\":[{\"location\":\"SampleCode/StdDriver/USBD_VCOM_DualPort/Windows Driver/nuvoton_daul_cdc1.cat\"}]},\"hashes\":[{\"alg\":\"SHA-256\",\"content\":\"50e4d1c80e74127bd753d45e2ac2c75e2a4cb7661ac3a2fdd98b6fc97ed97915\"}],\"licenses\":[{\"expression\":\"LicenseRef-Unresolved-Pending-Evidence\"}],\"name\":\"SampleCode/StdDriver/USBD_VCOM_DualPort/Windows Driver/nuvoton_daul_cdc1.cat\",\"properties\":[{\"name\":\"bsp:path\",\"value\":\"SampleCode/StdDriver/USBD_VCOM_DualPort/Windows Driver/nuvoton_daul_cdc1.cat\"},{\"name\":\"bsp:component-granularity\",\"value\":\"file\"},{\"name\":\"bsp:license-status\",\"value\":\"unresolved\"},{\"name\":\"bsp:license-evidence\",\"value\":\"Document/SBOM/evidence/binary-license-database.json\"},{\"name\":\"bsp:license-evidence-record\",\"value\":\"artifact:50e4d1c80e74127bd753d45e2ac2c75e2a4cb7661ac3a2fdd98b6fc97ed97915:6bef28defcd839f9\"},{\"name\":\"bsp:artifact-binding\",\"value\":\"SHA-256: 50e4d1c80e74127bd753d45e2ac2c75e2a4cb7661ac3a2fdd98b6fc97ed97915\"},{\"name\":\"bsp:release-blocker\",\"value\":\"LIC-01\"},{\"name\":\"bsp:license-evidence-sha256\",\"value\":\"3f243a71cdfc76fc86b96f9d042ca3d99b243280452f62a69b5a0c3725d7809c\"},{\"name\":\"bsp:producer-attribution-status\",\"value\":\"pending-review\"},{\"name\":\"bsp:producer-attribution-evidence\",\"value\":\"Valid Authenticode catalog signer observed: SampleCode/StdDriver/USBD_VCOM_DualPort/Windows Driver/nuvoton_daul_cdc1.cat\"}],\"purl\":\"pkg:generic/nuvoton/m031bsp-artifact@V3.07.000-71-g4dc3d5af?file_path=SampleCode%2FStdDriver%2FUSBD_VCOM_DualPort%2FWindows%20Driver%2Fnuvoton_daul_cdc1.cat\",\"scope\":\"required\",\"supplier\":{\"name\":\"Nuvoton Technology Corporation\"},\"type\":\"file\",\"version\":\"V3.07.000-71-g4dc3d5af\"}"
+    },
+    {
+      "SPDXID": "SPDXRef-daacffaa05495f249a8941aca00c53ad470e78854c3ac3d3724fc9b1edc57464",
+      "fileName": "SampleCode/StdDriver/USBD_VCOM_DualPort/Windows Driver/Nuvoton_DUAL_CDC0.inf",
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "7f8f1004c4ff8a18eddf70c8cc2bcd36185dddea968be833006e513a68d72d13"
+        },
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "0249785f10199ac28fb47c974b6297e4751b6371"
+        }
+      ],
+      "licenseConcluded": "NOASSERTION",
+      "licenseInfoInFiles": [
+        "NOASSERTION"
+      ],
+      "copyrightText": "NOASSERTION",
+      "comment": "Original CycloneDX component (JSON): {\"bom-ref\":\"artifact:7f8f1004c4ff8a18eddf70c8cc2bcd36185dddea968be833006e513a68d72d13:d48f6c8ef0e968f5\",\"description\":\"Git-tracked artifact distributed in the M031BSP test-sample scope.\",\"evidence\":{\"occurrences\":[{\"location\":\"SampleCode/StdDriver/USBD_VCOM_DualPort/Windows Driver/Nuvoton_DUAL_CDC0.inf\"}]},\"hashes\":[{\"alg\":\"SHA-256\",\"content\":\"7f8f1004c4ff8a18eddf70c8cc2bcd36185dddea968be833006e513a68d72d13\"}],\"licenses\":[{\"expression\":\"LicenseRef-Unresolved-Pending-Evidence\"}],\"name\":\"SampleCode/StdDriver/USBD_VCOM_DualPort/Windows Driver/Nuvoton_DUAL_CDC0.inf\",\"properties\":[{\"name\":\"bsp:path\",\"value\":\"SampleCode/StdDriver/USBD_VCOM_DualPort/Windows Driver/Nuvoton_DUAL_CDC0.inf\"},{\"name\":\"bsp:component-granularity\",\"value\":\"file\"},{\"name\":\"bsp:license-status\",\"value\":\"unresolved\"},{\"name\":\"bsp:license-evidence\",\"value\":\"Document/SBOM/evidence/binary-license-database.json\"},{\"name\":\"bsp:license-evidence-record\",\"value\":\"artifact:7f8f1004c4ff8a18eddf70c8cc2bcd36185dddea968be833006e513a68d72d13:d48f6c8ef0e968f5\"},{\"name\":\"bsp:artifact-binding\",\"value\":\"SHA-256: 7f8f1004c4ff8a18eddf70c8cc2bcd36185dddea968be833006e513a68d72d13\"},{\"name\":\"bsp:release-blocker\",\"value\":\"LIC-01\"},{\"name\":\"bsp:license-evidence-sha256\",\"value\":\"3f243a71cdfc76fc86b96f9d042ca3d99b243280452f62a69b5a0c3725d7809c\"},{\"name\":\"bsp:producer-attribution-status\",\"value\":\"pending-review\"},{\"name\":\"bsp:producer-attribution-evidence\",\"value\":\"INF Provider and COMPANY declarations: SampleCode/StdDriver/USBD_VCOM_DualPort/Windows Driver/Nuvoton_DUAL_CDC0.inf\"},{\"name\":\"bsp:source-git-blob-sha256\",\"value\":\"764d66cb75baccfab34a85783cd00d81fb82683a23268c4c62f269dd02db1927\"},{\"name\":\"bsp:artifact-hash-basis\",\"value\":\"CRLF checkout and git archive bytes at 019fc99a4bd0ac7cb42793fd76f8e24d99345a17; verify against final distribution package.\"}],\"purl\":\"pkg:generic/nuvoton/m031bsp-artifact@V3.07.000-71-g4dc3d5af?file_path=SampleCode%2FStdDriver%2FUSBD_VCOM_DualPort%2FWindows%20Driver%2FNuvoton_DUAL_CDC0.inf\",\"scope\":\"required\",\"supplier\":{\"name\":\"Nuvoton Co., Ltd.\"},\"type\":\"file\",\"version\":\"V3.07.000-71-g4dc3d5af\"}"
+    },
+    {
+      "SPDXID": "SPDXRef-691cd407f97b73bc64fee59560cccd5861e8c976ca64ee31f2241b92affee9a3",
+      "fileName": "SampleCode/StdDriver/USBD_VCOM_DualPort/Windows Driver/Nuvoton_DUAL_CDC1.inf",
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "13b95a7812ad24ee9f66a559aa449e4e640096a9f6838ed1f6c359a36bf8049c"
+        },
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "3c959c55c22cd4fb3bfd77625cb67ca2b4637997"
+        }
+      ],
+      "licenseConcluded": "NOASSERTION",
+      "licenseInfoInFiles": [
+        "NOASSERTION"
+      ],
+      "copyrightText": "NOASSERTION",
+      "comment": "Original CycloneDX component (JSON): {\"bom-ref\":\"artifact:13b95a7812ad24ee9f66a559aa449e4e640096a9f6838ed1f6c359a36bf8049c:ff9e5b938c467588\",\"description\":\"Git-tracked artifact distributed in the M031BSP test-sample scope.\",\"evidence\":{\"occurrences\":[{\"location\":\"SampleCode/StdDriver/USBD_VCOM_DualPort/Windows Driver/Nuvoton_DUAL_CDC1.inf\"}]},\"hashes\":[{\"alg\":\"SHA-256\",\"content\":\"13b95a7812ad24ee9f66a559aa449e4e640096a9f6838ed1f6c359a36bf8049c\"}],\"licenses\":[{\"expression\":\"LicenseRef-Unresolved-Pending-Evidence\"}],\"name\":\"SampleCode/StdDriver/USBD_VCOM_DualPort/Windows Driver/Nuvoton_DUAL_CDC1.inf\",\"properties\":[{\"name\":\"bsp:path\",\"value\":\"SampleCode/StdDriver/USBD_VCOM_DualPort/Windows Driver/Nuvoton_DUAL_CDC1.inf\"},{\"name\":\"bsp:component-granularity\",\"value\":\"file\"},{\"name\":\"bsp:license-status\",\"value\":\"unresolved\"},{\"name\":\"bsp:license-evidence\",\"value\":\"Document/SBOM/evidence/binary-license-database.json\"},{\"name\":\"bsp:license-evidence-record\",\"value\":\"artifact:13b95a7812ad24ee9f66a559aa449e4e640096a9f6838ed1f6c359a36bf8049c:ff9e5b938c467588\"},{\"name\":\"bsp:artifact-binding\",\"value\":\"SHA-256: 13b95a7812ad24ee9f66a559aa449e4e640096a9f6838ed1f6c359a36bf8049c\"},{\"name\":\"bsp:release-blocker\",\"value\":\"LIC-01\"},{\"name\":\"bsp:license-evidence-sha256\",\"value\":\"3f243a71cdfc76fc86b96f9d042ca3d99b243280452f62a69b5a0c3725d7809c\"},{\"name\":\"bsp:producer-attribution-status\",\"value\":\"pending-review\"},{\"name\":\"bsp:producer-attribution-evidence\",\"value\":\"INF Provider and COMPANY declarations: SampleCode/StdDriver/USBD_VCOM_DualPort/Windows Driver/Nuvoton_DUAL_CDC1.inf\"},{\"name\":\"bsp:source-git-blob-sha256\",\"value\":\"7b81c10c81dead4c1e2b1226f6ab378887aea5e58a56f33941008a0ee693371b\"},{\"name\":\"bsp:artifact-hash-basis\",\"value\":\"CRLF checkout and git archive bytes at 019fc99a4bd0ac7cb42793fd76f8e24d99345a17; verify against final distribution package.\"}],\"purl\":\"pkg:generic/nuvoton/m031bsp-artifact@V3.07.000-71-g4dc3d5af?file_path=SampleCode%2FStdDriver%2FUSBD_VCOM_DualPort%2FWindows%20Driver%2FNuvoton_DUAL_CDC1.inf\",\"scope\":\"required\",\"supplier\":{\"name\":\"Nuvoton Co., Ltd.\"},\"type\":\"file\",\"version\":\"V3.07.000-71-g4dc3d5af\"}"
+    },
+    {
+      "SPDXID": "SPDXRef-7f1ac11b55859f957bbb2266349c7cab2938925eebe474755a18310fceec1017",
+      "fileName": "SampleCode/StdDriver/USBD_VCOM_SerialEmulator/Windows Driver/nuvotoncdc.cat",
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "bac75c972b9aaa66b7b7b54a8894eeadaa32812c6db9c66fbfbcaac160b075ad"
+        },
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "fa155eeaa69bbf52fd2146cfec1f45eb475b6b0b"
+        }
+      ],
+      "licenseConcluded": "NOASSERTION",
+      "licenseInfoInFiles": [
+        "NOASSERTION"
+      ],
+      "copyrightText": "NOASSERTION",
+      "comment": "Original CycloneDX component (JSON): {\"bom-ref\":\"artifact:bac75c972b9aaa66b7b7b54a8894eeadaa32812c6db9c66fbfbcaac160b075ad:0e1f8b1e33a3d7b0\",\"description\":\"Git-tracked artifact distributed in the M031BSP test-sample scope.\",\"evidence\":{\"occurrences\":[{\"location\":\"SampleCode/StdDriver/USBD_VCOM_SerialEmulator/Windows Driver/nuvotoncdc.cat\"}]},\"hashes\":[{\"alg\":\"SHA-256\",\"content\":\"bac75c972b9aaa66b7b7b54a8894eeadaa32812c6db9c66fbfbcaac160b075ad\"}],\"licenses\":[{\"expression\":\"LicenseRef-Unresolved-Pending-Evidence\"}],\"name\":\"SampleCode/StdDriver/USBD_VCOM_SerialEmulator/Windows Driver/nuvotoncdc.cat\",\"properties\":[{\"name\":\"bsp:path\",\"value\":\"SampleCode/StdDriver/USBD_VCOM_SerialEmulator/Windows Driver/nuvotoncdc.cat\"},{\"name\":\"bsp:component-granularity\",\"value\":\"file\"},{\"name\":\"bsp:license-status\",\"value\":\"unresolved\"},{\"name\":\"bsp:license-evidence\",\"value\":\"Document/SBOM/evidence/binary-license-database.json\"},{\"name\":\"bsp:license-evidence-record\",\"value\":\"artifact:bac75c972b9aaa66b7b7b54a8894eeadaa32812c6db9c66fbfbcaac160b075ad:0e1f8b1e33a3d7b0\"},{\"name\":\"bsp:artifact-binding\",\"value\":\"SHA-256: bac75c972b9aaa66b7b7b54a8894eeadaa32812c6db9c66fbfbcaac160b075ad\"},{\"name\":\"bsp:release-blocker\",\"value\":\"LIC-01\"},{\"name\":\"bsp:license-evidence-sha256\",\"value\":\"3f243a71cdfc76fc86b96f9d042ca3d99b243280452f62a69b5a0c3725d7809c\"},{\"name\":\"bsp:producer-attribution-status\",\"value\":\"pending-review\"},{\"name\":\"bsp:producer-attribution-evidence\",\"value\":\"Valid Authenticode catalog signer observed: SampleCode/StdDriver/USBD_VCOM_SerialEmulator/Windows Driver/nuvotoncdc.cat\"}],\"purl\":\"pkg:generic/nuvoton/m031bsp-artifact@V3.07.000-71-g4dc3d5af?file_path=SampleCode%2FStdDriver%2FUSBD_VCOM_SerialEmulator%2FWindows%20Driver%2Fnuvotoncdc.cat\",\"scope\":\"required\",\"supplier\":{\"name\":\"Nuvoton Technology Corporation\"},\"type\":\"file\",\"version\":\"V3.07.000-71-g4dc3d5af\"}"
+    },
+    {
+      "SPDXID": "SPDXRef-23ab5f5e31a096e91f23ae32f1ed29f4b54bed0b97f1db2950632c2e86875ca6",
+      "fileName": "SampleCode/StdDriver/USBD_VCOM_SerialEmulator/Windows Driver/NuvotonCDC.inf",
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "cda4cea4c922c19d5d9429fe3802efd5b5f8491b75b662a909c476defa72049d"
+        },
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "5b5157df97d432ebacfda34c722f7d3482cc7d22"
+        }
+      ],
+      "licenseConcluded": "NOASSERTION",
+      "licenseInfoInFiles": [
+        "NOASSERTION"
+      ],
+      "copyrightText": "NOASSERTION",
+      "comment": "Original CycloneDX component (JSON): {\"bom-ref\":\"artifact:cda4cea4c922c19d5d9429fe3802efd5b5f8491b75b662a909c476defa72049d:9e592c992b33fd33\",\"description\":\"Git-tracked artifact distributed in the M031BSP test-sample scope.\",\"evidence\":{\"occurrences\":[{\"location\":\"SampleCode/StdDriver/USBD_VCOM_SerialEmulator/Windows Driver/NuvotonCDC.inf\"}]},\"hashes\":[{\"alg\":\"SHA-256\",\"content\":\"cda4cea4c922c19d5d9429fe3802efd5b5f8491b75b662a909c476defa72049d\"}],\"licenses\":[{\"expression\":\"LicenseRef-Unresolved-Pending-Evidence\"}],\"name\":\"SampleCode/StdDriver/USBD_VCOM_SerialEmulator/Windows Driver/NuvotonCDC.inf\",\"properties\":[{\"name\":\"bsp:path\",\"value\":\"SampleCode/StdDriver/USBD_VCOM_SerialEmulator/Windows Driver/NuvotonCDC.inf\"},{\"name\":\"bsp:component-granularity\",\"value\":\"file\"},{\"name\":\"bsp:license-status\",\"value\":\"unresolved\"},{\"name\":\"bsp:license-evidence\",\"value\":\"Document/SBOM/evidence/binary-license-database.json\"},{\"name\":\"bsp:license-evidence-record\",\"value\":\"artifact:cda4cea4c922c19d5d9429fe3802efd5b5f8491b75b662a909c476defa72049d:9e592c992b33fd33\"},{\"name\":\"bsp:artifact-binding\",\"value\":\"SHA-256: cda4cea4c922c19d5d9429fe3802efd5b5f8491b75b662a909c476defa72049d\"},{\"name\":\"bsp:release-blocker\",\"value\":\"LIC-01\"},{\"name\":\"bsp:license-evidence-sha256\",\"value\":\"3f243a71cdfc76fc86b96f9d042ca3d99b243280452f62a69b5a0c3725d7809c\"},{\"name\":\"bsp:producer-attribution-status\",\"value\":\"pending-review\"},{\"name\":\"bsp:producer-attribution-evidence\",\"value\":\"INF Provider and COMPANY declarations: SampleCode/StdDriver/USBD_VCOM_SerialEmulator/Windows Driver/NuvotonCDC.inf\"},{\"name\":\"bsp:source-git-blob-sha256\",\"value\":\"9039ff5dc29a10ce09c78a33a994f3fb499ae8890b6d8d930e25905982608628\"},{\"name\":\"bsp:artifact-hash-basis\",\"value\":\"CRLF checkout and git archive bytes at 019fc99a4bd0ac7cb42793fd76f8e24d99345a17; verify against final distribution package.\"}],\"purl\":\"pkg:generic/nuvoton/m031bsp-artifact@V3.07.000-71-g4dc3d5af?file_path=SampleCode%2FStdDriver%2FUSBD_VCOM_SerialEmulator%2FWindows%20Driver%2FNuvotonCDC.inf\",\"scope\":\"required\",\"supplier\":{\"name\":\"Nuvoton Co., Ltd.\"},\"type\":\"file\",\"version\":\"V3.07.000-71-g4dc3d5af\"}"
+    },
+    {
+      "SPDXID": "SPDXRef-2b5e06b48e632f45f5e18dd590909203d2d074be59650495e710d03d0af97c1b",
+      "fileName": "Tool/HIDCtrlTransferTest/HIDCtrlTransferTest/hid.lib",
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "3f80f3213b65a99268cc19e38b1378cf381e8cb92730290ed4fce9c3e55dc756"
+        },
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "d99d6a59424544f4ab316020618820792ce3f75d"
+        }
+      ],
+      "licenseConcluded": "NOASSERTION",
+      "licenseInfoInFiles": [
+        "NOASSERTION"
+      ],
+      "copyrightText": "NOASSERTION",
+      "comment": "Original CycloneDX component (JSON): {\"bom-ref\":\"artifact:3f80f3213b65a99268cc19e38b1378cf381e8cb92730290ed4fce9c3e55dc756:d82c4a2c407f62ac\",\"description\":\"Binary artifact distributed in the M031BSP test-sample scope.\",\"evidence\":{\"occurrences\":[{\"location\":\"Tool/HIDCtrlTransferTest/HIDCtrlTransferTest/hid.lib\"}]},\"hashes\":[{\"alg\":\"SHA-256\",\"content\":\"3f80f3213b65a99268cc19e38b1378cf381e8cb92730290ed4fce9c3e55dc756\"}],\"licenses\":[{\"expression\":\"LicenseRef-Unresolved-Pending-Evidence\"}],\"name\":\"Tool/HIDCtrlTransferTest/HIDCtrlTransferTest/hid.lib\",\"properties\":[{\"name\":\"bsp:sbom-category\",\"value\":\"test-sample\"},{\"name\":\"bsp:component-origin\",\"value\":\"first-party\"},{\"name\":\"bsp:identity-basis\",\"value\":\"exact distributed file path, SHA-256, and BSP release\"},{\"name\":\"bsp:path\",\"value\":\"Tool/HIDCtrlTransferTest/HIDCtrlTransferTest/hid.lib\"},{\"name\":\"bsp:component-granularity\",\"value\":\"file\"},{\"name\":\"bsp:license-status\",\"value\":\"unresolved\"},{\"name\":\"bsp:license-evidence\",\"value\":\"Document/SBOM/evidence/binary-license-database.json\"},{\"name\":\"bsp:license-evidence-record\",\"value\":\"artifact:3f80f3213b65a99268cc19e38b1378cf381e8cb92730290ed4fce9c3e55dc756:d82c4a2c407f62ac\"},{\"name\":\"bsp:artifact-binding\",\"value\":\"SHA-256: 3f80f3213b65a99268cc19e38b1378cf381e8cb92730290ed4fce9c3e55dc756\"},{\"name\":\"bsp:release-blocker\",\"value\":\"LIC-02\"},{\"name\":\"bsp:license-evidence-sha256\",\"value\":\"3f243a71cdfc76fc86b96f9d042ca3d99b243280452f62a69b5a0c3725d7809c\"},{\"name\":\"bsp:producer-attribution-status\",\"value\":\"pending-review\"},{\"name\":\"bsp:producer-attribution-evidence\",\"value\":\"Historical M031 Test Sample SBOM V3.07.000-71-g4dc3d5af: matching path and SHA-256; supplier provenance remains under review\"}],\"purl\":\"pkg:generic/nuvoton/m031bsp-binary@V3.07.000-71-g4dc3d5af?file_path=Tool%2FHIDCtrlTransferTest%2FHIDCtrlTransferTest%2Fhid.lib\",\"scope\":\"required\",\"supplier\":{\"name\":\"Nuvoton Technology Corp.\",\"url\":[\"https://www.nuvoton.com\"]},\"type\":\"file\",\"version\":\"V3.07.000-71-g4dc3d5af\"}"
+    },
+    {
+      "SPDXID": "SPDXRef-1107be483658744ad687e4ff1d01e9535c82cdff88272f40e01864100cad8498",
+      "fileName": "Tool/HIDCtrlTransferTest/HIDCtrlTransferTest/hidclass.lib",
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "8b8721bf4e19b875082e5c0bbcdd191fc00442ca755f66947e5b21a8862ad3d4"
+        },
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "022878dd2b558da6a32071b080ed3ef10464dc51"
+        }
+      ],
+      "licenseConcluded": "NOASSERTION",
+      "licenseInfoInFiles": [
+        "NOASSERTION"
+      ],
+      "copyrightText": "NOASSERTION",
+      "comment": "Original CycloneDX component (JSON): {\"bom-ref\":\"artifact:8b8721bf4e19b875082e5c0bbcdd191fc00442ca755f66947e5b21a8862ad3d4:275f308d9b6e7762\",\"description\":\"Binary artifact distributed in the M031BSP test-sample scope.\",\"evidence\":{\"occurrences\":[{\"location\":\"Tool/HIDCtrlTransferTest/HIDCtrlTransferTest/hidclass.lib\"}]},\"hashes\":[{\"alg\":\"SHA-256\",\"content\":\"8b8721bf4e19b875082e5c0bbcdd191fc00442ca755f66947e5b21a8862ad3d4\"}],\"licenses\":[{\"expression\":\"LicenseRef-Unresolved-Pending-Evidence\"}],\"name\":\"Tool/HIDCtrlTransferTest/HIDCtrlTransferTest/hidclass.lib\",\"properties\":[{\"name\":\"bsp:sbom-category\",\"value\":\"test-sample\"},{\"name\":\"bsp:component-origin\",\"value\":\"first-party\"},{\"name\":\"bsp:identity-basis\",\"value\":\"exact distributed file path, SHA-256, and BSP release\"},{\"name\":\"bsp:path\",\"value\":\"Tool/HIDCtrlTransferTest/HIDCtrlTransferTest/hidclass.lib\"},{\"name\":\"bsp:component-granularity\",\"value\":\"file\"},{\"name\":\"bsp:license-status\",\"value\":\"unresolved\"},{\"name\":\"bsp:license-evidence\",\"value\":\"Document/SBOM/evidence/binary-license-database.json\"},{\"name\":\"bsp:license-evidence-record\",\"value\":\"artifact:8b8721bf4e19b875082e5c0bbcdd191fc00442ca755f66947e5b21a8862ad3d4:275f308d9b6e7762\"},{\"name\":\"bsp:artifact-binding\",\"value\":\"SHA-256: 8b8721bf4e19b875082e5c0bbcdd191fc00442ca755f66947e5b21a8862ad3d4\"},{\"name\":\"bsp:release-blocker\",\"value\":\"LIC-02\"},{\"name\":\"bsp:license-evidence-sha256\",\"value\":\"3f243a71cdfc76fc86b96f9d042ca3d99b243280452f62a69b5a0c3725d7809c\"},{\"name\":\"bsp:producer-attribution-status\",\"value\":\"pending-review\"},{\"name\":\"bsp:producer-attribution-evidence\",\"value\":\"Historical M031 Test Sample SBOM V3.07.000-71-g4dc3d5af: matching path and SHA-256; supplier provenance remains under review\"}],\"purl\":\"pkg:generic/nuvoton/m031bsp-binary@V3.07.000-71-g4dc3d5af?file_path=Tool%2FHIDCtrlTransferTest%2FHIDCtrlTransferTest%2Fhidclass.lib\",\"scope\":\"required\",\"supplier\":{\"name\":\"Nuvoton Technology Corp.\",\"url\":[\"https://www.nuvoton.com\"]},\"type\":\"file\",\"version\":\"V3.07.000-71-g4dc3d5af\"}"
+    },
+    {
+      "SPDXID": "SPDXRef-c08d6a3f447dc42ea2546c25d01dc680f3d4073c28ddaa384594642ede6d961e",
+      "fileName": "Tool/HIDCtrlTransferTest/HIDCtrlTransferTest/hidparse.lib",
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "00912ceec31d6c7ae453f0323068ef29919fe2677d9d94bae20e2d6562dc82fb"
+        },
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "d78a17059d837e3c2ce2f2820d758f89655d370e"
+        }
+      ],
+      "licenseConcluded": "NOASSERTION",
+      "licenseInfoInFiles": [
+        "NOASSERTION"
+      ],
+      "copyrightText": "NOASSERTION",
+      "comment": "Original CycloneDX component (JSON): {\"bom-ref\":\"artifact:00912ceec31d6c7ae453f0323068ef29919fe2677d9d94bae20e2d6562dc82fb:4c7e6d49554252f4\",\"description\":\"Binary artifact distributed in the M031BSP test-sample scope.\",\"evidence\":{\"occurrences\":[{\"location\":\"Tool/HIDCtrlTransferTest/HIDCtrlTransferTest/hidparse.lib\"}]},\"hashes\":[{\"alg\":\"SHA-256\",\"content\":\"00912ceec31d6c7ae453f0323068ef29919fe2677d9d94bae20e2d6562dc82fb\"}],\"licenses\":[{\"expression\":\"LicenseRef-Unresolved-Pending-Evidence\"}],\"name\":\"Tool/HIDCtrlTransferTest/HIDCtrlTransferTest/hidparse.lib\",\"properties\":[{\"name\":\"bsp:sbom-category\",\"value\":\"test-sample\"},{\"name\":\"bsp:component-origin\",\"value\":\"first-party\"},{\"name\":\"bsp:identity-basis\",\"value\":\"exact distributed file path, SHA-256, and BSP release\"},{\"name\":\"bsp:path\",\"value\":\"Tool/HIDCtrlTransferTest/HIDCtrlTransferTest/hidparse.lib\"},{\"name\":\"bsp:component-granularity\",\"value\":\"file\"},{\"name\":\"bsp:license-status\",\"value\":\"unresolved\"},{\"name\":\"bsp:license-evidence\",\"value\":\"Document/SBOM/evidence/binary-license-database.json\"},{\"name\":\"bsp:license-evidence-record\",\"value\":\"artifact:00912ceec31d6c7ae453f0323068ef29919fe2677d9d94bae20e2d6562dc82fb:4c7e6d49554252f4\"},{\"name\":\"bsp:artifact-binding\",\"value\":\"SHA-256: 00912ceec31d6c7ae453f0323068ef29919fe2677d9d94bae20e2d6562dc82fb\"},{\"name\":\"bsp:release-blocker\",\"value\":\"LIC-02\"},{\"name\":\"bsp:license-evidence-sha256\",\"value\":\"3f243a71cdfc76fc86b96f9d042ca3d99b243280452f62a69b5a0c3725d7809c\"},{\"name\":\"bsp:producer-attribution-status\",\"value\":\"pending-review\"},{\"name\":\"bsp:producer-attribution-evidence\",\"value\":\"Historical M031 Test Sample SBOM V3.07.000-71-g4dc3d5af: matching path and SHA-256; supplier provenance remains under review\"}],\"purl\":\"pkg:generic/nuvoton/m031bsp-binary@V3.07.000-71-g4dc3d5af?file_path=Tool%2FHIDCtrlTransferTest%2FHIDCtrlTransferTest%2Fhidparse.lib\",\"scope\":\"required\",\"supplier\":{\"name\":\"Nuvoton Technology Corp.\",\"url\":[\"https://www.nuvoton.com\"]},\"type\":\"file\",\"version\":\"V3.07.000-71-g4dc3d5af\"}"
+    },
+    {
+      "SPDXID": "SPDXRef-603cb0c4edf602355f5bfb6337d3b6580c82b03d4075654238970e367688b302",
+      "fileName": "Tool/HIDCtrlTransferTest/HIDCtrlTransferTest/setupapi.lib",
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "7bf22e0bc1a833e598e6f9874fd0296e69100467451fe1519a88ab3f358d031a"
+        },
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "bce34b68ac776c8c1a470ef42d6abfcaa092aff4"
+        }
+      ],
+      "licenseConcluded": "NOASSERTION",
+      "licenseInfoInFiles": [
+        "NOASSERTION"
+      ],
+      "copyrightText": "NOASSERTION",
+      "comment": "Original CycloneDX component (JSON): {\"bom-ref\":\"artifact:7bf22e0bc1a833e598e6f9874fd0296e69100467451fe1519a88ab3f358d031a:4a677cf779241274\",\"description\":\"Binary artifact distributed in the M031BSP test-sample scope.\",\"evidence\":{\"occurrences\":[{\"location\":\"Tool/HIDCtrlTransferTest/HIDCtrlTransferTest/setupapi.lib\"}]},\"hashes\":[{\"alg\":\"SHA-256\",\"content\":\"7bf22e0bc1a833e598e6f9874fd0296e69100467451fe1519a88ab3f358d031a\"}],\"licenses\":[{\"expression\":\"LicenseRef-Unresolved-Pending-Evidence\"}],\"name\":\"Tool/HIDCtrlTransferTest/HIDCtrlTransferTest/setupapi.lib\",\"properties\":[{\"name\":\"bsp:sbom-category\",\"value\":\"test-sample\"},{\"name\":\"bsp:component-origin\",\"value\":\"first-party\"},{\"name\":\"bsp:identity-basis\",\"value\":\"exact distributed file path, SHA-256, and BSP release\"},{\"name\":\"bsp:path\",\"value\":\"Tool/HIDCtrlTransferTest/HIDCtrlTransferTest/setupapi.lib\"},{\"name\":\"bsp:component-granularity\",\"value\":\"file\"},{\"name\":\"bsp:license-status\",\"value\":\"unresolved\"},{\"name\":\"bsp:license-evidence\",\"value\":\"Document/SBOM/evidence/binary-license-database.json\"},{\"name\":\"bsp:license-evidence-record\",\"value\":\"artifact:7bf22e0bc1a833e598e6f9874fd0296e69100467451fe1519a88ab3f358d031a:4a677cf779241274\"},{\"name\":\"bsp:artifact-binding\",\"value\":\"SHA-256: 7bf22e0bc1a833e598e6f9874fd0296e69100467451fe1519a88ab3f358d031a\"},{\"name\":\"bsp:release-blocker\",\"value\":\"LIC-02\"},{\"name\":\"bsp:license-evidence-sha256\",\"value\":\"3f243a71cdfc76fc86b96f9d042ca3d99b243280452f62a69b5a0c3725d7809c\"},{\"name\":\"bsp:producer-attribution-status\",\"value\":\"pending-review\"},{\"name\":\"bsp:producer-attribution-evidence\",\"value\":\"Historical M031 Test Sample SBOM V3.07.000-71-g4dc3d5af: matching path and SHA-256; supplier provenance remains under review\"}],\"purl\":\"pkg:generic/nuvoton/m031bsp-binary@V3.07.000-71-g4dc3d5af?file_path=Tool%2FHIDCtrlTransferTest%2FHIDCtrlTransferTest%2Fsetupapi.lib\",\"scope\":\"required\",\"supplier\":{\"name\":\"Nuvoton Technology Corp.\",\"url\":[\"https://www.nuvoton.com\"]},\"type\":\"file\",\"version\":\"V3.07.000-71-g4dc3d5af\"}"
+    },
+    {
+      "SPDXID": "SPDXRef-0c20eac834c3f9d1d88df0888a5f1edf8765d8c8923e7843c5f46cf225af8e9b",
+      "fileName": "Tool/HIDTransferTest/HIDTransferTest/hid.lib",
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "22bcccaed9b092f4ab2aa12e1471959ed1847296f350bb6d7390b0718fdb5ca4"
+        },
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "cbeea4ea586d614852367469640d8c6687d4fea7"
+        }
+      ],
+      "licenseConcluded": "NOASSERTION",
+      "licenseInfoInFiles": [
+        "NOASSERTION"
+      ],
+      "copyrightText": "NOASSERTION",
+      "comment": "Original CycloneDX component (JSON): {\"bom-ref\":\"artifact:22bcccaed9b092f4ab2aa12e1471959ed1847296f350bb6d7390b0718fdb5ca4:43e8a20b5287d05e\",\"description\":\"Binary artifact distributed in the M031BSP test-sample scope.\",\"evidence\":{\"occurrences\":[{\"location\":\"Tool/HIDTransferTest/HIDTransferTest/hid.lib\"}]},\"hashes\":[{\"alg\":\"SHA-256\",\"content\":\"22bcccaed9b092f4ab2aa12e1471959ed1847296f350bb6d7390b0718fdb5ca4\"}],\"licenses\":[{\"expression\":\"LicenseRef-Unresolved-Pending-Evidence\"}],\"name\":\"Tool/HIDTransferTest/HIDTransferTest/hid.lib\",\"properties\":[{\"name\":\"bsp:sbom-category\",\"value\":\"test-sample\"},{\"name\":\"bsp:component-origin\",\"value\":\"first-party\"},{\"name\":\"bsp:identity-basis\",\"value\":\"exact distributed file path, SHA-256, and BSP release\"},{\"name\":\"bsp:path\",\"value\":\"Tool/HIDTransferTest/HIDTransferTest/hid.lib\"},{\"name\":\"bsp:component-granularity\",\"value\":\"file\"},{\"name\":\"bsp:license-status\",\"value\":\"unresolved\"},{\"name\":\"bsp:license-evidence\",\"value\":\"Document/SBOM/evidence/binary-license-database.json\"},{\"name\":\"bsp:license-evidence-record\",\"value\":\"artifact:22bcccaed9b092f4ab2aa12e1471959ed1847296f350bb6d7390b0718fdb5ca4:43e8a20b5287d05e\"},{\"name\":\"bsp:artifact-binding\",\"value\":\"SHA-256: 22bcccaed9b092f4ab2aa12e1471959ed1847296f350bb6d7390b0718fdb5ca4\"},{\"name\":\"bsp:release-blocker\",\"value\":\"LIC-02\"},{\"name\":\"bsp:license-evidence-sha256\",\"value\":\"3f243a71cdfc76fc86b96f9d042ca3d99b243280452f62a69b5a0c3725d7809c\"},{\"name\":\"bsp:producer-attribution-status\",\"value\":\"pending-review\"},{\"name\":\"bsp:producer-attribution-evidence\",\"value\":\"Historical M031 Test Sample SBOM V3.07.000-71-g4dc3d5af: matching path and SHA-256; supplier provenance remains under review\"}],\"purl\":\"pkg:generic/nuvoton/m031bsp-binary@V3.07.000-71-g4dc3d5af?file_path=Tool%2FHIDTransferTest%2FHIDTransferTest%2Fhid.lib\",\"scope\":\"required\",\"supplier\":{\"name\":\"Nuvoton Technology Corp.\",\"url\":[\"https://www.nuvoton.com\"]},\"type\":\"file\",\"version\":\"V3.07.000-71-g4dc3d5af\"}"
+    }
+  ],
+  "relationships": [
+    {
+      "spdxElementId": "SPDXRef-DOCUMENT",
+      "relationshipType": "DESCRIBES",
+      "relatedSpdxElement": "SPDXRef-b89c1ff4346dfe4903447d2740eb5161007a24200954d5c28d7f1ce562154e2c"
+    },
+    {
+      "spdxElementId": "SPDXRef-b89c1ff4346dfe4903447d2740eb5161007a24200954d5c28d7f1ce562154e2c",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-e0b56810de3672e31d6eaef402eb772d698fac8e07f9806bbd6f8fdd07fde3ce"
+    },
+    {
+      "spdxElementId": "SPDXRef-b89c1ff4346dfe4903447d2740eb5161007a24200954d5c28d7f1ce562154e2c",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-be17c3213c5e3eb92078b3f9b7e42cffb5a99b12c9e101cbe140aa1be3d3c548"
+    },
+    {
+      "spdxElementId": "SPDXRef-b89c1ff4346dfe4903447d2740eb5161007a24200954d5c28d7f1ce562154e2c",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-01a941bd29b5be110c1310cd6c3d491695c5f12db518b34d3a0aecc6f9e01823"
+    },
+    {
+      "spdxElementId": "SPDXRef-b89c1ff4346dfe4903447d2740eb5161007a24200954d5c28d7f1ce562154e2c",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-c03474dcd3b5af340d31ce87885ad8941ff4194a4c8b33bd1e90afe87e4058dc"
+    },
+    {
+      "spdxElementId": "SPDXRef-b89c1ff4346dfe4903447d2740eb5161007a24200954d5c28d7f1ce562154e2c",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-de5cbbb9bad16376791841ee35a07876c134b2221c5667e383bce1d6880ca565"
+    },
+    {
+      "spdxElementId": "SPDXRef-b89c1ff4346dfe4903447d2740eb5161007a24200954d5c28d7f1ce562154e2c",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-ebba8431a4aa48b4fa7d0ccb90bf342cfbb1f9fd86f791518ced57001bcbe541"
+    },
+    {
+      "spdxElementId": "SPDXRef-b89c1ff4346dfe4903447d2740eb5161007a24200954d5c28d7f1ce562154e2c",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-c05ea42a410189a12a9d3209ebad56721f99b395747a3f90bb6fa5887fe6417f"
+    },
+    {
+      "spdxElementId": "SPDXRef-b89c1ff4346dfe4903447d2740eb5161007a24200954d5c28d7f1ce562154e2c",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-eb0170f7b283c6373053339f64fa7374567154986f10be07d0759796d5d1de6d"
+    },
+    {
+      "spdxElementId": "SPDXRef-b89c1ff4346dfe4903447d2740eb5161007a24200954d5c28d7f1ce562154e2c",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-9d8e60d9d2939d75ce37361a7e46ca29d364f1fc45bcf67d85876d15289b4213"
+    },
+    {
+      "spdxElementId": "SPDXRef-b89c1ff4346dfe4903447d2740eb5161007a24200954d5c28d7f1ce562154e2c",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-be1d32bddd4ad3b2c8a2357133c2e11914d9906e9f5b22277f44a732b07246a2"
+    },
+    {
+      "spdxElementId": "SPDXRef-b89c1ff4346dfe4903447d2740eb5161007a24200954d5c28d7f1ce562154e2c",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-6f09b2038d51aedf19e93b5228ddf436db96836742db9db21d369568655232bb"
+    },
+    {
+      "spdxElementId": "SPDXRef-b89c1ff4346dfe4903447d2740eb5161007a24200954d5c28d7f1ce562154e2c",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-a3d1110a2657c7b6eab8c5a1574092ccef3eef8bb4d89ef2b1e07f98fbf9cca2"
+    },
+    {
+      "spdxElementId": "SPDXRef-b89c1ff4346dfe4903447d2740eb5161007a24200954d5c28d7f1ce562154e2c",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-8b4d0015d06f16c2d6fab3b1814cda45842f4b5d0f0e6c6953231b09a6dfb196"
+    },
+    {
+      "spdxElementId": "SPDXRef-b89c1ff4346dfe4903447d2740eb5161007a24200954d5c28d7f1ce562154e2c",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-0e507881ea16547d3c736a299f328ab289861480335c35b8592be5b88b5a388c"
+    },
+    {
+      "spdxElementId": "SPDXRef-b89c1ff4346dfe4903447d2740eb5161007a24200954d5c28d7f1ce562154e2c",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-a1c2b185809b7b99e4fc5662745894f809878ccda6c26071d4e493b92265f4d2"
+    },
+    {
+      "spdxElementId": "SPDXRef-b89c1ff4346dfe4903447d2740eb5161007a24200954d5c28d7f1ce562154e2c",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-cd16f033785cacdf6f9ecc006aeddacb2d79b9c1da26eec652e3ba422297653a"
+    },
+    {
+      "spdxElementId": "SPDXRef-b89c1ff4346dfe4903447d2740eb5161007a24200954d5c28d7f1ce562154e2c",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-801ab9a1a902a6f4afb5e39c98c945e9274273a5ab280700fa913f150aa68d9b"
+    },
+    {
+      "spdxElementId": "SPDXRef-b89c1ff4346dfe4903447d2740eb5161007a24200954d5c28d7f1ce562154e2c",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-ff9b152951e6503f538350eb66cd981175c9959abec932c4baf0f51430d17f98"
+    },
+    {
+      "spdxElementId": "SPDXRef-b89c1ff4346dfe4903447d2740eb5161007a24200954d5c28d7f1ce562154e2c",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-3fcb0370d4165dba98719617ae94396b1ebeb55fd66b9cec5aabf66076c80ebf"
+    },
+    {
+      "spdxElementId": "SPDXRef-b89c1ff4346dfe4903447d2740eb5161007a24200954d5c28d7f1ce562154e2c",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-6786482733347c715a6d0d60c75327ff2447bf2e208c5efb12e631aa95ec65b1"
+    },
+    {
+      "spdxElementId": "SPDXRef-b89c1ff4346dfe4903447d2740eb5161007a24200954d5c28d7f1ce562154e2c",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-36506c9afe39e0cd75217f1a906bbb85373bdde327e47c073c5cab41a1461d94"
+    },
+    {
+      "spdxElementId": "SPDXRef-b89c1ff4346dfe4903447d2740eb5161007a24200954d5c28d7f1ce562154e2c",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-654cbc1143e7e12aec46b7a7e919bced2cb5100e416fdac7afafddb1473a97e1"
+    },
+    {
+      "spdxElementId": "SPDXRef-b89c1ff4346dfe4903447d2740eb5161007a24200954d5c28d7f1ce562154e2c",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-10e3449f0bf1fbd563d4227e7a26f11bf42b512f7b18d1e55a6cb183482b22ae"
+    },
+    {
+      "spdxElementId": "SPDXRef-b89c1ff4346dfe4903447d2740eb5161007a24200954d5c28d7f1ce562154e2c",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-42bbae14d5564f3bc69bf82e826ff97b5a07a5e7cfa8288b3cc4d721fbda033e"
+    },
+    {
+      "spdxElementId": "SPDXRef-b89c1ff4346dfe4903447d2740eb5161007a24200954d5c28d7f1ce562154e2c",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-33440419dd6c3ac11e5d930c841c62db2a1a0468ddb32523fcd62ab10c0801ae"
+    },
+    {
+      "spdxElementId": "SPDXRef-b89c1ff4346dfe4903447d2740eb5161007a24200954d5c28d7f1ce562154e2c",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-3e585129f5a3905c8601ad44a5014584d4da56a95ba9a7bfb06189e9982fe8b0"
+    },
+    {
+      "spdxElementId": "SPDXRef-b89c1ff4346dfe4903447d2740eb5161007a24200954d5c28d7f1ce562154e2c",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-d7a4693857ece39d13adde7daaea8287ded3b680799e5d3f854067e4f9f7f3f8"
+    },
+    {
+      "spdxElementId": "SPDXRef-b89c1ff4346dfe4903447d2740eb5161007a24200954d5c28d7f1ce562154e2c",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-850954c9e7137de354590f6985257f5a437d93457406e6154e6a5bb292b9ce26"
+    },
+    {
+      "spdxElementId": "SPDXRef-b89c1ff4346dfe4903447d2740eb5161007a24200954d5c28d7f1ce562154e2c",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-b2b1fcb3cc36170d2c86e494cfc4655120e3f2a907748f11f1d7bab42d9544b5"
+    },
+    {
+      "spdxElementId": "SPDXRef-b89c1ff4346dfe4903447d2740eb5161007a24200954d5c28d7f1ce562154e2c",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-0d64562b08fda28d4108c7f8f39896cd1c372fb637c98538195dfbe24303b4fe"
+    },
+    {
+      "spdxElementId": "SPDXRef-b89c1ff4346dfe4903447d2740eb5161007a24200954d5c28d7f1ce562154e2c",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-f5f13290773daa3e92f97af47d72829bb51f306adb1909db7031d18bd442c494"
+    },
+    {
+      "spdxElementId": "SPDXRef-b89c1ff4346dfe4903447d2740eb5161007a24200954d5c28d7f1ce562154e2c",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-8429f0f9b484cec8233b341ccb8e1a0d909429ece7dad490e2255d39c504cf35"
+    },
+    {
+      "spdxElementId": "SPDXRef-b89c1ff4346dfe4903447d2740eb5161007a24200954d5c28d7f1ce562154e2c",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-ae7a7966625892117d6daf82d6b0b205834d89ea34e302b68802c13c55456cdb"
+    },
+    {
+      "spdxElementId": "SPDXRef-b89c1ff4346dfe4903447d2740eb5161007a24200954d5c28d7f1ce562154e2c",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-327c76a2dde2c19ac99912079da596b23282c7ab451692d8c9c1679c261a29e8"
+    },
+    {
+      "spdxElementId": "SPDXRef-b89c1ff4346dfe4903447d2740eb5161007a24200954d5c28d7f1ce562154e2c",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-4c62fda839a70dd9bf62487f3f11d67b97429e1b18c858e31f305a8b956dc3ff"
+    },
+    {
+      "spdxElementId": "SPDXRef-b89c1ff4346dfe4903447d2740eb5161007a24200954d5c28d7f1ce562154e2c",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-ff2765252584fc5f9a5d3daea8f15625b9b44314fe303404a1c1bab9c4e0e5a3"
+    },
+    {
+      "spdxElementId": "SPDXRef-b89c1ff4346dfe4903447d2740eb5161007a24200954d5c28d7f1ce562154e2c",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-daacffaa05495f249a8941aca00c53ad470e78854c3ac3d3724fc9b1edc57464"
+    },
+    {
+      "spdxElementId": "SPDXRef-b89c1ff4346dfe4903447d2740eb5161007a24200954d5c28d7f1ce562154e2c",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-691cd407f97b73bc64fee59560cccd5861e8c976ca64ee31f2241b92affee9a3"
+    },
+    {
+      "spdxElementId": "SPDXRef-b89c1ff4346dfe4903447d2740eb5161007a24200954d5c28d7f1ce562154e2c",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-7f1ac11b55859f957bbb2266349c7cab2938925eebe474755a18310fceec1017"
+    },
+    {
+      "spdxElementId": "SPDXRef-b89c1ff4346dfe4903447d2740eb5161007a24200954d5c28d7f1ce562154e2c",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-23ab5f5e31a096e91f23ae32f1ed29f4b54bed0b97f1db2950632c2e86875ca6"
+    },
+    {
+      "spdxElementId": "SPDXRef-b89c1ff4346dfe4903447d2740eb5161007a24200954d5c28d7f1ce562154e2c",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-4c8b494f57fac923e722c39f31e8d444ddd99209a4eaa73b097d4b1c34e9ad1c"
+    },
+    {
+      "spdxElementId": "SPDXRef-b89c1ff4346dfe4903447d2740eb5161007a24200954d5c28d7f1ce562154e2c",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-2b5e06b48e632f45f5e18dd590909203d2d074be59650495e710d03d0af97c1b"
+    },
+    {
+      "spdxElementId": "SPDXRef-b89c1ff4346dfe4903447d2740eb5161007a24200954d5c28d7f1ce562154e2c",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-1107be483658744ad687e4ff1d01e9535c82cdff88272f40e01864100cad8498"
+    },
+    {
+      "spdxElementId": "SPDXRef-b89c1ff4346dfe4903447d2740eb5161007a24200954d5c28d7f1ce562154e2c",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-c08d6a3f447dc42ea2546c25d01dc680f3d4073c28ddaa384594642ede6d961e"
+    },
+    {
+      "spdxElementId": "SPDXRef-b89c1ff4346dfe4903447d2740eb5161007a24200954d5c28d7f1ce562154e2c",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-603cb0c4edf602355f5bfb6337d3b6580c82b03d4075654238970e367688b302"
+    },
+    {
+      "spdxElementId": "SPDXRef-b89c1ff4346dfe4903447d2740eb5161007a24200954d5c28d7f1ce562154e2c",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-10fb64fe0e047d3334aed8bb7b3bf608687f196c882b511d6ae330d665ea33f2"
+    },
+    {
+      "spdxElementId": "SPDXRef-b89c1ff4346dfe4903447d2740eb5161007a24200954d5c28d7f1ce562154e2c",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-0c20eac834c3f9d1d88df0888a5f1edf8765d8c8923e7843c5f46cf225af8e9b"
+    }
+  ]
+}

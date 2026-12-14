@@ -1,0 +1,117 @@
+{
+  "spdxVersion": "SPDX-2.3",
+  "dataLicense": "CC0-1.0",
+  "SPDXID": "SPDXRef-DOCUMENT",
+  "name": "MCU Driver (SPDX conversion candidate)",
+  "documentNamespace": "https://spdx.org/spdxdocs/m031bsp-9e827d97-d780-5259-8cdb-0e2360f81596",
+  "creationInfo": {
+    "created": "2026-12-14T02:59:50Z",
+    "creators": [
+      "Tool: M031BSP-CycloneDX-to-SPDX-1.0"
+    ],
+    "comment": "Derived from M031BSP_Product_SBOM_cdx.json; SHA-256: 8b92cdf7dc3686769f3f6b9d9b6997177e20b1bf420b4de49794e9b891255d50. This document is unsigned and release is blocked. Original CycloneDX component fields are preserved in SPDX comments. NOASSERTION does not mean no license applies."
+  },
+  "packages": [
+    {
+      "SPDXID": "SPDXRef-b904935daf528acf525ca6e523ad4ce5b9e71f0898c4d1738322d185697d99e1",
+      "name": "MCU Driver",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "Apache-2.0",
+      "copyrightText": "NOASSERTION",
+      "comment": "Original CycloneDX component (JSON): {\"bom-ref\":\"6aec29427ee362d1\",\"licenses\":[{\"license\":{\"id\":\"Apache-2.0\"}}],\"name\":\"MCU Driver\",\"properties\":[{\"name\":\"bsp:scope\",\"value\":\"Components included in, linked with, deployed to, or reasonably expected to be integrated into final product firmware/software.\"},{\"name\":\"bsp:scope-policy-file\",\"value\":\"product-scope.yaml\"},{\"name\":\"bsp:runtime-scope\",\"value\":\"true\"},{\"name\":\"bsp:included-in-product-firmware\",\"value\":\"true\"},{\"name\":\"bsp:third-party-components\",\"value\":\"Third-party component status is represented by component-level bsp:component-origin properties and manual SCA evidence.\"},{\"name\":\"bsp:product-scope-include-path\",\"value\":\"Library/CMSIS\"},{\"name\":\"bsp:product-scope-include-path\",\"value\":\"Library/Device\"},{\"name\":\"bsp:product-scope-include-path\",\"value\":\"Library/StdDriver\"},{\"name\":\"bsp:product-scope-exclude-path\",\"value\":\"Document/\"},{\"name\":\"bsp:product-scope-exclude-path\",\"value\":\"SampleCode/\"},{\"name\":\"bsp:product-scope-exclude-path\",\"value\":\"ThirdParty/\"},{\"name\":\"bsp:product-scope-exclude-path\",\"value\":\"Tool/\"},{\"name\":\"bsp:formal-source-commit\",\"value\":\"4dc3d5af62330f8a4366d2392c3b2f773200b3ab\"},{\"name\":\"bsp:sbom-sync-base-commit\",\"value\":\"14039966eeb207be101a34d1de4942fc09864af3\"},{\"name\":\"bsp:release-state\",\"value\":\"pending\"},{\"name\":\"bsp:distribution-state\",\"value\":\"pending\"},{\"name\":\"bsp:scan-status\",\"value\":\"blocked-pending-identity\"},{\"name\":\"bsp:vex-status\",\"value\":\"not_assessed\"},{\"name\":\"bsp:security-approval\",\"value\":\"pending\"},{\"name\":\"bsp:release-gate\",\"value\":\"blocked\"},{\"name\":\"bsp:sbom-category\",\"value\":\"product\"},{\"name\":\"bsp:license-evidence\",\"value\":\"LICENSE\"},{\"name\":\"bsp:license-evidence-sha256\",\"value\":\"49bbe9114e49214df2ccc324cb3ac8d1d1aa1c3a0947f94c286765e86647b32e\"},{\"name\":\"bsp:notice-evidence\",\"value\":\"NOTICE\"},{\"name\":\"bsp:notice-evidence-sha256\",\"value\":\"2e0ea189389b3d07cdf25707d7e49c3938684a904b40d93fe1dbe2a52bf4d642\"}],\"purl\":\"pkg:generic/nuvoton/mcu-driver@V3.07.000-71-g4dc3d5af\",\"supplier\":{\"name\":\"Nuvoton Technology Corp.\",\"url\":[\"https://www.nuvoton.com\"]},\"type\":\"library\",\"version\":\"V3.07.000-71-g4dc3d5af\"}",
+      "versionInfo": "V3.07.000-71-g4dc3d5af",
+      "supplier": "Organization: Nuvoton Technology Corp.",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:generic/nuvoton/mcu-driver@V3.07.000-71-g4dc3d5af"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-a134b5e759af89af652e0a7589495dcd06d95c243f4881af5cdf76964965f854",
+      "name": "M031 Device",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "Apache-2.0",
+      "copyrightText": "NOASSERTION",
+      "comment": "Original CycloneDX component (JSON): {\"bom-ref\":\"m031bsp:product-component:library-device\",\"description\":\"Directory-level first-party BSP product component included from product scope path Library/Device\",\"hashes\":[{\"alg\":\"SHA-256\",\"content\":\"b843d31e3b80e639fd93e8bdeb6e2688baf9757768c7fa6252e7dd214bd4cc4e\"}],\"licenses\":[{\"license\":{\"id\":\"Apache-2.0\"}}],\"name\":\"M031 Device\",\"properties\":[{\"name\":\"bsp:sbom-category\",\"value\":\"product\"},{\"name\":\"bsp:component-origin\",\"value\":\"first-party\"},{\"name\":\"bsp:component-granularity\",\"value\":\"directory\"},{\"name\":\"bsp:scope-policy-file\",\"value\":\"product-scope.yaml\"},{\"name\":\"bsp:runtime-scope\",\"value\":\"true\"},{\"name\":\"bsp:included-in-product-firmware\",\"value\":\"true\"},{\"name\":\"bsp:license-evidence\",\"value\":\"LICENSE\"},{\"name\":\"bsp:license-evidence-sha256\",\"value\":\"49bbe9114e49214df2ccc324cb3ac8d1d1aa1c3a0947f94c286765e86647b32e\"},{\"name\":\"bsp:notice-evidence\",\"value\":\"NOTICE\"},{\"name\":\"bsp:notice-evidence-sha256\",\"value\":\"2e0ea189389b3d07cdf25707d7e49c3938684a904b40d93fe1dbe2a52bf4d642\"},{\"name\":\"bsp:path\",\"value\":\"Library/Device\"},{\"name\":\"bsp:component-hash-algorithm\",\"value\":\"sha256-path-nul-content-nul-v1\"},{\"name\":\"bsp:component-hash-file-count\",\"value\":\"44\"}],\"purl\":\"pkg:generic/nuvoton/library-device@V3.07.000-71-g4dc3d5af\",\"scope\":\"required\",\"supplier\":{\"name\":\"Nuvoton Technology Corp.\",\"url\":[\"https://www.nuvoton.com\"]},\"type\":\"library\",\"version\":\"V3.07.000-71-g4dc3d5af\"}",
+      "versionInfo": "V3.07.000-71-g4dc3d5af",
+      "description": "Directory-level first-party BSP product component included from product scope path Library/Device",
+      "supplier": "Organization: Nuvoton Technology Corp.",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:generic/nuvoton/library-device@V3.07.000-71-g4dc3d5af"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-f1c97b4577bb8d343fed2247f909393b65881bb7335466c455dab76f9cec3e58",
+      "name": "M031 StdDriver",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "Apache-2.0",
+      "copyrightText": "NOASSERTION",
+      "comment": "Original CycloneDX component (JSON): {\"bom-ref\":\"m031bsp:product-component:library-stddriver\",\"description\":\"Directory-level first-party BSP product component included from product scope path Library/StdDriver\",\"hashes\":[{\"alg\":\"SHA-256\",\"content\":\"4963c5edeed2ccc4f12d771c8379037ea62b17dcb7e950bce81bbbe9c4b2371e\"}],\"licenses\":[{\"license\":{\"id\":\"Apache-2.0\"}}],\"name\":\"M031 StdDriver\",\"properties\":[{\"name\":\"bsp:sbom-category\",\"value\":\"product\"},{\"name\":\"bsp:component-origin\",\"value\":\"first-party\"},{\"name\":\"bsp:component-granularity\",\"value\":\"directory\"},{\"name\":\"bsp:scope-policy-file\",\"value\":\"product-scope.yaml\"},{\"name\":\"bsp:runtime-scope\",\"value\":\"true\"},{\"name\":\"bsp:included-in-product-firmware\",\"value\":\"true\"},{\"name\":\"bsp:license-evidence\",\"value\":\"LICENSE\"},{\"name\":\"bsp:license-evidence-sha256\",\"value\":\"49bbe9114e49214df2ccc324cb3ac8d1d1aa1c3a0947f94c286765e86647b32e\"},{\"name\":\"bsp:notice-evidence\",\"value\":\"NOTICE\"},{\"name\":\"bsp:notice-evidence-sha256\",\"value\":\"2e0ea189389b3d07cdf25707d7e49c3938684a904b40d93fe1dbe2a52bf4d642\"},{\"name\":\"bsp:path\",\"value\":\"Library/StdDriver\"},{\"name\":\"bsp:component-hash-algorithm\",\"value\":\"sha256-path-nul-content-nul-v1\"},{\"name\":\"bsp:component-hash-file-count\",\"value\":\"48\"}],\"purl\":\"pkg:generic/nuvoton/library-stddriver@V3.07.000-71-g4dc3d5af\",\"scope\":\"required\",\"supplier\":{\"name\":\"Nuvoton Technology Corp.\",\"url\":[\"https://www.nuvoton.com\"]},\"type\":\"library\",\"version\":\"V3.07.000-71-g4dc3d5af\"}",
+      "versionInfo": "V3.07.000-71-g4dc3d5af",
+      "description": "Directory-level first-party BSP product component included from product scope path Library/StdDriver",
+      "supplier": "Organization: Nuvoton Technology Corp.",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:generic/nuvoton/library-stddriver@V3.07.000-71-g4dc3d5af"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-7dc47ce7b8e1fa7cd9ee0f8c344aedf8628eb5f88b9677ccb66112ec5fbcd020",
+      "name": "CMSIS",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "Apache-2.0",
+      "copyrightText": "NOASSERTION",
+      "comment": "Original CycloneDX component (JSON): {\"author\":\"Arm Ltd.\",\"bom-ref\":\"pkg:generic/cmsis@6.1.0?source=vendored&path=Library/CMSIS\",\"description\":\"Arm Cortex Microcontroller Software Interface Standard (CMSIS) framework used by M031 BSP.\",\"hashes\":[{\"alg\":\"SHA-256\",\"content\":\"3b9195c5373a2a4dbfd968b083b3d7f5f446f9ec2e126f75928ac1ff4356b91e\"}],\"licenses\":[{\"license\":{\"id\":\"Apache-2.0\"}}],\"name\":\"CMSIS\",\"properties\":[{\"name\":\"src_path\",\"value\":\"Library/CMSIS\"},{\"name\":\"integration\",\"value\":\"vendored_source\"},{\"name\":\"bsp:component-origin\",\"value\":\"third-party\"},{\"name\":\"bsp:component-source\",\"value\":\"Arm Ltd.\"},{\"name\":\"bsp:upstream-repository\",\"value\":\"https://github.com/ARM-software/CMSIS_6\"},{\"name\":\"bsp:evidence-file\",\"value\":\"Document/SBOM/components/ProductView/sca_cmsis.json\"},{\"name\":\"bsp:evidence-path\",\"value\":\"Library/CMSIS\"},{\"name\":\"bsp:version-evidence\",\"value\":\"Library/CMSIS/Core/Include/cmsis_version.h\"},{\"name\":\"bsp:license-evidence\",\"value\":\"LICENSE\"},{\"name\":\"bsp:license-evidence-sha256\",\"value\":\"49bbe9114e49214df2ccc324cb3ac8d1d1aa1c3a0947f94c286765e86647b32e\"},{\"name\":\"bsp:notice-evidence\",\"value\":\"NOTICE\"},{\"name\":\"bsp:notice-evidence-sha256\",\"value\":\"2e0ea189389b3d07cdf25707d7e49c3938684a904b40d93fe1dbe2a52bf4d642\"}],\"purl\":\"pkg:generic/cmsis@6.1.0\",\"scope\":\"required\",\"supplier\":{\"name\":\"Arm Ltd.\"},\"type\":\"library\",\"version\":\"6.1.0\"}",
+      "versionInfo": "6.1.0",
+      "description": "Arm Cortex Microcontroller Software Interface Standard (CMSIS) framework used by M031 BSP.",
+      "supplier": "Organization: Arm Ltd.",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:generic/cmsis@6.1.0"
+        }
+      ]
+    }
+  ],
+  "relationships": [
+    {
+      "spdxElementId": "SPDXRef-DOCUMENT",
+      "relationshipType": "DESCRIBES",
+      "relatedSpdxElement": "SPDXRef-b904935daf528acf525ca6e523ad4ce5b9e71f0898c4d1738322d185697d99e1"
+    },
+    {
+      "spdxElementId": "SPDXRef-b904935daf528acf525ca6e523ad4ce5b9e71f0898c4d1738322d185697d99e1",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-a134b5e759af89af652e0a7589495dcd06d95c243f4881af5cdf76964965f854"
+    },
+    {
+      "spdxElementId": "SPDXRef-b904935daf528acf525ca6e523ad4ce5b9e71f0898c4d1738322d185697d99e1",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-f1c97b4577bb8d343fed2247f909393b65881bb7335466c455dab76f9cec3e58"
+    },
+    {
+      "spdxElementId": "SPDXRef-b904935daf528acf525ca6e523ad4ce5b9e71f0898c4d1738322d185697d99e1",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-7dc47ce7b8e1fa7cd9ee0f8c344aedf8628eb5f88b9677ccb66112ec5fbcd020"
+    }
+  ]
+}

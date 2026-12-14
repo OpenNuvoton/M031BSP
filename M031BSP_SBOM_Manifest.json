@@ -2,14 +2,14 @@
   "manifestFormat": "MCU-BSP-SBOM-Manifest",
   "manifestVersion": "1.0",
   "serialNumber": "urn:uuid:76e1f39e-9a1d-4b3b-91d8-6e03f4c8e07b",
-  "createdAt": "2026-09-02T03:58:32.140733Z",
+  "createdAt": "2026-12-14T02:59:37Z",
   "bsp": {
     "name": "M031BSP",
     "version": "V3.07.000-71-g4dc3d5af",
     "releaseIdentifierSource": "git describe --tags --always --long --abbrev=8 --dirty",
     "gitDescribe": "V3.07.000-71-g4dc3d5af",
     "gitCommit": "4dc3d5af62330f8a4366d2392c3b2f773200b3ab",
-    "sourceTreeState": "clean",
+    "sourceTreeState": "derived-with-uncommitted-rebuilt-firmware",
     "formalSourceCommit": "4dc3d5af62330f8a4366d2392c3b2f773200b3ab",
     "sbomSyncBaseCommit": "14039966eeb207be101a34d1de4942fc09864af3",
     "generationCommit": null,
@@ -17,7 +17,7 @@
     "distributionCommit": null,
     "releaseState": "pending",
     "distributionState": "pending",
-    "scanStatus": "blocked-pending-identity"
+    "scanStatus": "pending-final-scan"
   },
   "generationTools": [
     {
@@ -57,8 +57,8 @@
       "bomFormat": "CycloneDX",
       "specVersion": "1.6",
       "serialNumber": "urn:uuid:b01099db-9772-44a3-81e2-abf2c5ebc2f3",
-      "sbomVersion": 1,
-      "generatedTimestamp": "2026-09-02T03:58:32.140733Z",
+      "sbomVersion": 2,
+      "generatedTimestamp": "2026-12-13T22:12:43Z",
       "metadataComponent": {
         "bomRef": "6aec29427ee362d1",
         "type": "library",
@@ -132,7 +132,7 @@
       },
       "hash": {
         "algorithm": "SHA-256",
-        "value": "c9fd09481193ca6a8741cf5b7a8cab30cb014f1beac25490e84f0012bc0729a2"
+        "value": "8b92cdf7dc3686769f3f6b9d9b6997177e20b1bf420b4de49794e9b891255d50"
       }
     },
     {
@@ -141,8 +141,8 @@
       "bomFormat": "CycloneDX",
       "specVersion": "1.6",
       "serialNumber": "urn:uuid:3ca96783-218a-4abe-8191-d5f22700122b",
-      "sbomVersion": 1,
-      "generatedTimestamp": "2026-09-02T03:58:32.140733Z",
+      "sbomVersion": 23,
+      "generatedTimestamp": "2026-12-14T02:59:37Z",
       "metadataComponent": {
         "bomRef": "0c318f422c21e438",
         "type": "application",
@@ -194,32 +194,29 @@
       "scope": "Components used only for examples, demonstrations, validation, host-side utilities, or testing; not included in product runtime unless explicitly integrated by the user.",
       "isProductRuntimeScope": false,
       "componentSummary": {
-        "componentCount": 62,
+        "componentCount": 47,
         "componentCountByType": {
-          "application": 13,
+          "application": 10,
           "device-driver": 3,
-          "file": 37,
+          "file": 25,
           "library": 9
         },
         "applicationNames": [
-          "BLE_DTM_Lab_Test_Tool",
-          "FOTA Tool",
           "HIDCtrlTransferTest",
           "HIDTransferTest",
           "ISP Programming Tool",
           "M031 SampleCode",
           "NUVPOS58",
-          "NuBLE Android",
           "NuvPos58 Driver",
           "WDF Coinstaller",
           "Windows Driver Foundation - User-mode Platform Device Update Co-Installer"
         ],
-        "fileComponentCount": 37,
-        "fileComponentWithHashCount": 37
+        "fileComponentCount": 25,
+        "fileComponentWithHashCount": 25
       },
       "hash": {
         "algorithm": "SHA-256",
-        "value": "c9912ecc269ca57e323df6d7fa6e9c86b455d7eca8a1b8f8d56fb7cbc9ca5055"
+        "value": "d92a978c4da85893a3140236e1ff5ddc79ef6bad2f307d7ccbf43b87354fb6a8"
       },
       "relationshipToProductSbom": {
         "usesProductComponents": true,
@@ -228,6 +225,25 @@
       }
     }
   ],
+  "spdxAlternatives": {
+    "specVersion": "SPDX-2.3",
+    "status": "unsigned-review-candidate",
+    "regenerationCheck": "python Document/SBOM/generate_spdx.py --check",
+    "artifacts": [
+      {
+        "fileName": "M031BSP_Product_SBOM_spdx.json",
+        "sha256": "a96c41b883664d87c1c588279b7ef835234596d9daf7e55830717e0a33bbad1c",
+        "sourceCycloneDX": "M031BSP_Product_SBOM_cdx.json",
+        "sourceSha256": "8b92cdf7dc3686769f3f6b9d9b6997177e20b1bf420b4de49794e9b891255d50"
+      },
+      {
+        "fileName": "M031BSP_TestSample_SBOM_spdx.json",
+        "sha256": "0a9080779d0c435d70f9e32d7a5de0ccf5a2fe23a92cb82b2d719ca872f6834b",
+        "sourceCycloneDX": "M031BSP_TestSample_SBOM_cdx.json",
+        "sourceSha256": "d92a978c4da85893a3140236e1ff5ddc79ef6bad2f307d7ccbf43b87354fb6a8"
+      }
+    ]
+  },
   "scopeRule": {
     "productSbom": "Use as the primary SBOM for product vulnerability assessment and CRA product component transparency.",
     "testSampleSbom": "Use only when sample, demo, validation, or test-only components are reused, executed, distributed, or integrated by the customer.",
@@ -239,7 +255,14 @@
     "Components in the Test Sample SBOM are not considered product firmware/runtime dependencies unless explicitly integrated by the user."
   ],
   "notes": [
-    "This manifest is an index for the SBOM package; it is not a merged CycloneDX BOM."
+    "This manifest is an index for the SBOM package; it is not a merged CycloneDX BOM.",
+    "This index describes a BLE-removed derivative of the original Git baseline SBOM; the recorded formal source commit identifies the original source, not a newly verified release.",
+    "Producer attribution for previously unresolved components is based on observed INF provider declarations, catalog signers, or same-path same-hash historical SBOM supplier claims; provenance and license decisions remain pending review. These SBOMs are not release approved.",
+    "Six VCOM INF artifact hashes use CRLF bytes observed in the clean checkout and git archive of 019fc99a4bd0ac7cb42793fd76f8e24d99345a17; their Git blob SHA-256 values are retained in component properties. The final distribution package must be checked before release.",
+    "The FreeRTOS CPE is mapped to the NVD dictionary using the upstream V10.4.3 source comparison documented in Document/SBOM/components/TestSampleView/sca_freertos.md. Final vulnerability coverage and PSIRT/VEX approval remain pending.",
+    "Eight FMC IAP BINs were rebuilt from the baseline source with retained build evidence and differ from the original release artifacts. Licensing review and final release approval remain pending.",
+    "The user reports all-model hardware tests passed in the context of the three size-optimized FMC IAP candidates and confirmed that all eight displayed workspace hashes match the flashed files. The agent has not independently verified this; individual test coverage for the other five binaries, licensing and release approval remain unconfirmed.",
+    "FMC IAP source, runtime and redistribution evidence is documented in Document/SBOM/evidence/fmc-iap-license-investigation.md; the investigation is not an approval and all eight binary license decisions remain unresolved."
   ],
   "releaseReadiness": {
     "status": "blocked",
@@ -253,26 +276,31 @@
         "reason": "Unresolved exact-artifact license and supplier decisions remain recorded in the durable evidence projection."
       },
       {
-        "category": "freertos-cpe",
-        "status": "pending",
-        "evidence": "Document/SBOM/evidence/freertos-inventory.json",
-        "reason": "FreeRTOS Kernel 10.4.3 has no repository-authoritative CPE mapping."
-      },
-      {
         "category": "vulnerability-coverage",
-        "status": "blocked-pending-identity",
-        "reason": "Coverage cannot be treated as complete until authoritative component identity is available."
+        "status": "pending",
+        "reason": "The final candidate requires vulnerability scanning and coverage assessment, including the distributed FreeRTOS ports."
       },
       {
         "category": "psirt-vex",
         "status": "not_assessed",
         "approval": "pending",
         "reason": "No approved PSIRT assessment or VEX is asserted."
+      },
+      {
+        "category": "fmc-iap-rebuild-validation",
+        "status": "pending-test-evidence",
+        "evidence": "Document/SBOM/evidence/fmc-iap-hardware-test-report.json",
+        "reason": "The user reports passing hardware tests on all models in the context of the three size-optimized candidates and confirmed that all eight workspace hashes match flashed files; the agent did not independently verify this. Test procedures and individual coverage of the other five binaries remain unconfirmed. The GCC Eclipse outputs are manual reconstructions."
       }
     ],
     "evidence": [
       "Document/SBOM/evidence/binary-license-database.json",
-      "Document/SBOM/evidence/freertos-inventory.json"
+      "Document/SBOM/evidence/freertos-inventory.json",
+      "Document/SBOM/components/TestSampleView/sca_freertos.md",
+      "Document/SBOM/evidence/fmc-iap-rebuild-evidence.json",
+      "Document/SBOM/evidence/fmc-iap-size-optimization-evidence.json",
+      "Document/SBOM/evidence/fmc-iap-hardware-test-report.json",
+      "Document/SBOM/evidence/fmc-iap-license-investigation.md"
     ]
   }
 }

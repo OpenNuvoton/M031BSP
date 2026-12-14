@@ -498,311 +498,11 @@
       "evidenceFile": "Document/SBOM/evidence/binary-license-database.json"
     },
     {
-      "id": "artifact:33a3b1f4e86efb81d1a35dcc77cf272ef9bebe8236b09a090cc2e572d9e5d24e:68daff7a084996eb",
-      "path": "SampleCode/NuMaker-M03xBT/BLE/Source/Lib/BLELIB_IAR_C.a",
-      "sha256": "33a3b1f4e86efb81d1a35dcc77cf272ef9bebe8236b09a090cc2e572d9e5d24e",
-      "binding": "SHA-256: 33a3b1f4e86efb81d1a35dcc77cf272ef9bebe8236b09a090cc2e572d9e5d24e",
-      "componentRef": "artifact:33a3b1f4e86efb81d1a35dcc77cf272ef9bebe8236b09a090cc2e572d9e5d24e:68daff7a084996eb",
-      "supplier": {
-        "name": "Nuvoton Technology Corp.",
-        "url": [
-          "https://www.nuvoton.com"
-        ]
-      },
-      "license": "NOASSERTION",
-      "status": "unresolved",
-      "observedLicenseClaims": [
-        "LicenseRef-Nuvoton-Proprietary"
-      ],
-      "formalRecordIds": [],
-      "formalEvidence": [],
-      "blockerIds": [
-        "LIC-01"
-      ],
-      "requiredEvidenceOrDecision": "Authoritative legal confirmation and hash-bound license evidence for the existing proprietary claim at this exact path and SHA-256.",
-      "evidenceFile": "Document/SBOM/evidence/binary-license-database.json"
-    },
-    {
-      "id": "artifact:97e4d9fa81a36946e94b9d8fbb5886cb32c1fda2c2b19eb108106ddbb7c3e2be:421520d4561401ee",
-      "path": "SampleCode/NuMaker-M03xBT/BLE/Source/Lib/BLELIB_IAR_NOCONN.a",
-      "sha256": "97e4d9fa81a36946e94b9d8fbb5886cb32c1fda2c2b19eb108106ddbb7c3e2be",
-      "binding": "SHA-256: 97e4d9fa81a36946e94b9d8fbb5886cb32c1fda2c2b19eb108106ddbb7c3e2be",
-      "componentRef": "artifact:97e4d9fa81a36946e94b9d8fbb5886cb32c1fda2c2b19eb108106ddbb7c3e2be:421520d4561401ee",
-      "supplier": {
-        "name": "Nuvoton Technology Corp.",
-        "url": [
-          "https://www.nuvoton.com"
-        ]
-      },
-      "license": "NOASSERTION",
-      "status": "unresolved",
-      "observedLicenseClaims": [
-        "LicenseRef-Nuvoton-Proprietary"
-      ],
-      "formalRecordIds": [],
-      "formalEvidence": [],
-      "blockerIds": [
-        "LIC-01"
-      ],
-      "requiredEvidenceOrDecision": "Authoritative legal confirmation and hash-bound license evidence for the existing proprietary claim at this exact path and SHA-256.",
-      "evidenceFile": "Document/SBOM/evidence/binary-license-database.json"
-    },
-    {
-      "id": "artifact:0d33530ec5017c0bfebe3fe6390a52c45328b595fbf979be6a15abc04abdf05d:e72e28f209ca554a",
-      "path": "SampleCode/NuMaker-M03xBT/BLE/Source/Lib/BLELIB_IAR_P.a",
-      "sha256": "0d33530ec5017c0bfebe3fe6390a52c45328b595fbf979be6a15abc04abdf05d",
-      "binding": "SHA-256: 0d33530ec5017c0bfebe3fe6390a52c45328b595fbf979be6a15abc04abdf05d",
-      "componentRef": "artifact:0d33530ec5017c0bfebe3fe6390a52c45328b595fbf979be6a15abc04abdf05d:e72e28f209ca554a",
-      "supplier": {
-        "name": "Nuvoton Technology Corp.",
-        "url": [
-          "https://www.nuvoton.com"
-        ]
-      },
-      "license": "NOASSERTION",
-      "status": "unresolved",
-      "observedLicenseClaims": [
-        "LicenseRef-Nuvoton-Proprietary"
-      ],
-      "formalRecordIds": [],
-      "formalEvidence": [],
-      "blockerIds": [
-        "LIC-01"
-      ],
-      "requiredEvidenceOrDecision": "Authoritative legal confirmation and hash-bound license evidence for the existing proprietary claim at this exact path and SHA-256.",
-      "evidenceFile": "Document/SBOM/evidence/binary-license-database.json"
-    },
-    {
-      "id": "artifact:58a70080eec54b63fd3f8a226d24dccf25579cf67fd395ef21c422352b582ff2:8267bdca0012f11f",
-      "path": "SampleCode/NuMaker-M03xBT/BLE/Source/Lib/BLELIB_IAR_PC.a",
-      "sha256": "58a70080eec54b63fd3f8a226d24dccf25579cf67fd395ef21c422352b582ff2",
-      "binding": "SHA-256: 58a70080eec54b63fd3f8a226d24dccf25579cf67fd395ef21c422352b582ff2",
-      "componentRef": "artifact:58a70080eec54b63fd3f8a226d24dccf25579cf67fd395ef21c422352b582ff2:8267bdca0012f11f",
-      "supplier": {
-        "name": "Nuvoton Technology Corp.",
-        "url": [
-          "https://www.nuvoton.com"
-        ]
-      },
-      "license": "NOASSERTION",
-      "status": "unresolved",
-      "observedLicenseClaims": [
-        "LicenseRef-Nuvoton-Proprietary"
-      ],
-      "formalRecordIds": [],
-      "formalEvidence": [],
-      "blockerIds": [
-        "LIC-01"
-      ],
-      "requiredEvidenceOrDecision": "Authoritative legal confirmation and hash-bound license evidence for the existing proprietary claim at this exact path and SHA-256.",
-      "evidenceFile": "Document/SBOM/evidence/binary-license-database.json"
-    },
-    {
-      "id": "artifact:b3e1cd55e2f06c320c685c9c8e3a15b03e997f938a61de2659a2c0d94c351103:4029f756d5aba6ea",
-      "path": "SampleCode/NuMaker-M03xBT/BLE/Source/Lib/BLELIB_Keil_C.lib",
-      "sha256": "b3e1cd55e2f06c320c685c9c8e3a15b03e997f938a61de2659a2c0d94c351103",
-      "binding": "SHA-256: b3e1cd55e2f06c320c685c9c8e3a15b03e997f938a61de2659a2c0d94c351103",
-      "componentRef": "artifact:b3e1cd55e2f06c320c685c9c8e3a15b03e997f938a61de2659a2c0d94c351103:4029f756d5aba6ea",
-      "supplier": {
-        "name": "Nuvoton Technology Corp.",
-        "url": [
-          "https://www.nuvoton.com"
-        ]
-      },
-      "license": "NOASSERTION",
-      "status": "unresolved",
-      "observedLicenseClaims": [
-        "LicenseRef-Nuvoton-Proprietary"
-      ],
-      "formalRecordIds": [],
-      "formalEvidence": [],
-      "blockerIds": [
-        "LIC-01"
-      ],
-      "requiredEvidenceOrDecision": "Authoritative legal confirmation and hash-bound license evidence for the existing proprietary claim at this exact path and SHA-256.",
-      "evidenceFile": "Document/SBOM/evidence/binary-license-database.json"
-    },
-    {
-      "id": "artifact:22732d5f78af439ab83c4c2565c54003fa9f31fb7c017d92dff4e5cf5f534947:516963b5f6d58de4",
-      "path": "SampleCode/NuMaker-M03xBT/BLE/Source/Lib/BLELIB_Keil_NOCONN.lib",
-      "sha256": "22732d5f78af439ab83c4c2565c54003fa9f31fb7c017d92dff4e5cf5f534947",
-      "binding": "SHA-256: 22732d5f78af439ab83c4c2565c54003fa9f31fb7c017d92dff4e5cf5f534947",
-      "componentRef": "artifact:22732d5f78af439ab83c4c2565c54003fa9f31fb7c017d92dff4e5cf5f534947:516963b5f6d58de4",
-      "supplier": {
-        "name": "Nuvoton Technology Corp.",
-        "url": [
-          "https://www.nuvoton.com"
-        ]
-      },
-      "license": "NOASSERTION",
-      "status": "unresolved",
-      "observedLicenseClaims": [
-        "LicenseRef-Nuvoton-Proprietary"
-      ],
-      "formalRecordIds": [],
-      "formalEvidence": [],
-      "blockerIds": [
-        "LIC-01"
-      ],
-      "requiredEvidenceOrDecision": "Authoritative legal confirmation and hash-bound license evidence for the existing proprietary claim at this exact path and SHA-256.",
-      "evidenceFile": "Document/SBOM/evidence/binary-license-database.json"
-    },
-    {
-      "id": "artifact:205f8f4811e14f61364002363b4dec68a6caa98ab6cb05ec6b33f98d3020e8fe:53e4bcc516bd2598",
-      "path": "SampleCode/NuMaker-M03xBT/BLE/Source/Lib/BLELIB_Keil_P.lib",
-      "sha256": "205f8f4811e14f61364002363b4dec68a6caa98ab6cb05ec6b33f98d3020e8fe",
-      "binding": "SHA-256: 205f8f4811e14f61364002363b4dec68a6caa98ab6cb05ec6b33f98d3020e8fe",
-      "componentRef": "artifact:205f8f4811e14f61364002363b4dec68a6caa98ab6cb05ec6b33f98d3020e8fe:53e4bcc516bd2598",
-      "supplier": {
-        "name": "Nuvoton Technology Corp.",
-        "url": [
-          "https://www.nuvoton.com"
-        ]
-      },
-      "license": "NOASSERTION",
-      "status": "unresolved",
-      "observedLicenseClaims": [
-        "LicenseRef-Nuvoton-Proprietary"
-      ],
-      "formalRecordIds": [],
-      "formalEvidence": [],
-      "blockerIds": [
-        "LIC-01"
-      ],
-      "requiredEvidenceOrDecision": "Authoritative legal confirmation and hash-bound license evidence for the existing proprietary claim at this exact path and SHA-256.",
-      "evidenceFile": "Document/SBOM/evidence/binary-license-database.json"
-    },
-    {
-      "id": "artifact:49d5d003705d90871771773f3fedd6105822b214301ee5916234541d890ca4fe:a2cf5bc16c578adc",
-      "path": "SampleCode/NuMaker-M03xBT/BLE/Source/Lib/BLELIB_Keil_PC.lib",
-      "sha256": "49d5d003705d90871771773f3fedd6105822b214301ee5916234541d890ca4fe",
-      "binding": "SHA-256: 49d5d003705d90871771773f3fedd6105822b214301ee5916234541d890ca4fe",
-      "componentRef": "artifact:49d5d003705d90871771773f3fedd6105822b214301ee5916234541d890ca4fe:a2cf5bc16c578adc",
-      "supplier": {
-        "name": "Nuvoton Technology Corp.",
-        "url": [
-          "https://www.nuvoton.com"
-        ]
-      },
-      "license": "NOASSERTION",
-      "status": "unresolved",
-      "observedLicenseClaims": [
-        "LicenseRef-Nuvoton-Proprietary"
-      ],
-      "formalRecordIds": [],
-      "formalEvidence": [],
-      "blockerIds": [
-        "LIC-01"
-      ],
-      "requiredEvidenceOrDecision": "Authoritative legal confirmation and hash-bound license evidence for the existing proprietary claim at this exact path and SHA-256.",
-      "evidenceFile": "Document/SBOM/evidence/binary-license-database.json"
-    },
-    {
-      "id": "artifact:453638963a71ec7ee9fe920b48e5e747cb00a3c616242247df2dc0085dbda7e2:dc36946726e4af10",
-      "path": "SampleCode/NuMaker-M03xBT/BLE/Source/Lib/libBLELIB_GCC_C.a",
-      "sha256": "453638963a71ec7ee9fe920b48e5e747cb00a3c616242247df2dc0085dbda7e2",
-      "binding": "SHA-256: 453638963a71ec7ee9fe920b48e5e747cb00a3c616242247df2dc0085dbda7e2",
-      "componentRef": "artifact:453638963a71ec7ee9fe920b48e5e747cb00a3c616242247df2dc0085dbda7e2:dc36946726e4af10",
-      "supplier": {
-        "name": "Nuvoton Technology Corp.",
-        "url": [
-          "https://www.nuvoton.com"
-        ]
-      },
-      "license": "NOASSERTION",
-      "status": "unresolved",
-      "observedLicenseClaims": [
-        "LicenseRef-Nuvoton-Proprietary"
-      ],
-      "formalRecordIds": [],
-      "formalEvidence": [],
-      "blockerIds": [
-        "LIC-01"
-      ],
-      "requiredEvidenceOrDecision": "Authoritative legal confirmation and hash-bound license evidence for the existing proprietary claim at this exact path and SHA-256.",
-      "evidenceFile": "Document/SBOM/evidence/binary-license-database.json"
-    },
-    {
-      "id": "artifact:9614e3743d25acc0baa4fb209f06685fcbc639ba4a344a5159b3c80388d50b47:395c5cd7d9cae89e",
-      "path": "SampleCode/NuMaker-M03xBT/BLE/Source/Lib/libBLELIB_GCC_NOCONN.a",
-      "sha256": "9614e3743d25acc0baa4fb209f06685fcbc639ba4a344a5159b3c80388d50b47",
-      "binding": "SHA-256: 9614e3743d25acc0baa4fb209f06685fcbc639ba4a344a5159b3c80388d50b47",
-      "componentRef": "artifact:9614e3743d25acc0baa4fb209f06685fcbc639ba4a344a5159b3c80388d50b47:395c5cd7d9cae89e",
-      "supplier": {
-        "name": "Nuvoton Technology Corp.",
-        "url": [
-          "https://www.nuvoton.com"
-        ]
-      },
-      "license": "NOASSERTION",
-      "status": "unresolved",
-      "observedLicenseClaims": [
-        "LicenseRef-Nuvoton-Proprietary"
-      ],
-      "formalRecordIds": [],
-      "formalEvidence": [],
-      "blockerIds": [
-        "LIC-01"
-      ],
-      "requiredEvidenceOrDecision": "Authoritative legal confirmation and hash-bound license evidence for the existing proprietary claim at this exact path and SHA-256.",
-      "evidenceFile": "Document/SBOM/evidence/binary-license-database.json"
-    },
-    {
-      "id": "artifact:655e4f8c1a15742b5e4000d58918933f6a926013b22747334b0b8c43e0ff9f55:0df74fe587430c1c",
-      "path": "SampleCode/NuMaker-M03xBT/BLE/Source/Lib/libBLELIB_GCC_P.a",
-      "sha256": "655e4f8c1a15742b5e4000d58918933f6a926013b22747334b0b8c43e0ff9f55",
-      "binding": "SHA-256: 655e4f8c1a15742b5e4000d58918933f6a926013b22747334b0b8c43e0ff9f55",
-      "componentRef": "artifact:655e4f8c1a15742b5e4000d58918933f6a926013b22747334b0b8c43e0ff9f55:0df74fe587430c1c",
-      "supplier": {
-        "name": "Nuvoton Technology Corp.",
-        "url": [
-          "https://www.nuvoton.com"
-        ]
-      },
-      "license": "NOASSERTION",
-      "status": "unresolved",
-      "observedLicenseClaims": [
-        "LicenseRef-Nuvoton-Proprietary"
-      ],
-      "formalRecordIds": [],
-      "formalEvidence": [],
-      "blockerIds": [
-        "LIC-01"
-      ],
-      "requiredEvidenceOrDecision": "Authoritative legal confirmation and hash-bound license evidence for the existing proprietary claim at this exact path and SHA-256.",
-      "evidenceFile": "Document/SBOM/evidence/binary-license-database.json"
-    },
-    {
-      "id": "artifact:21788eb5a9664184ea9bd9ad268d4b03ffd955bb1c97514ebb93f712c6c6eace:f2410f8bd466f21b",
-      "path": "SampleCode/NuMaker-M03xBT/BLE/Source/Lib/libBLELIB_GCC_PC.a",
-      "sha256": "21788eb5a9664184ea9bd9ad268d4b03ffd955bb1c97514ebb93f712c6c6eace",
-      "binding": "SHA-256: 21788eb5a9664184ea9bd9ad268d4b03ffd955bb1c97514ebb93f712c6c6eace",
-      "componentRef": "artifact:21788eb5a9664184ea9bd9ad268d4b03ffd955bb1c97514ebb93f712c6c6eace:f2410f8bd466f21b",
-      "supplier": {
-        "name": "Nuvoton Technology Corp.",
-        "url": [
-          "https://www.nuvoton.com"
-        ]
-      },
-      "license": "NOASSERTION",
-      "status": "unresolved",
-      "observedLicenseClaims": [
-        "LicenseRef-Nuvoton-Proprietary"
-      ],
-      "formalRecordIds": [],
-      "formalEvidence": [],
-      "blockerIds": [
-        "LIC-01"
-      ],
-      "requiredEvidenceOrDecision": "Authoritative legal confirmation and hash-bound license evidence for the existing proprietary claim at this exact path and SHA-256.",
-      "evidenceFile": "Document/SBOM/evidence/binary-license-database.json"
-    },
-    {
-      "id": "artifact:fff05ae5fc2ca8b59143a8439b68f12913909fb279cc75211b39ec8e8728e51a:319f82be2aceb655",
+      "id": "artifact:107484331c6395c8b5c0a066065b49c3d1c9deb67179b0ed22017a203b12cfe3:319f82be2aceb655",
       "path": "SampleCode/RegBased/FMC_IAP/GCC/LDROM_iap/LDROM_iap.bin",
-      "sha256": "fff05ae5fc2ca8b59143a8439b68f12913909fb279cc75211b39ec8e8728e51a",
-      "binding": "SHA-256: fff05ae5fc2ca8b59143a8439b68f12913909fb279cc75211b39ec8e8728e51a",
-      "componentRef": "artifact:fff05ae5fc2ca8b59143a8439b68f12913909fb279cc75211b39ec8e8728e51a:319f82be2aceb655",
+      "sha256": "107484331c6395c8b5c0a066065b49c3d1c9deb67179b0ed22017a203b12cfe3",
+      "binding": "SHA-256: 107484331c6395c8b5c0a066065b49c3d1c9deb67179b0ed22017a203b12cfe3",
+      "componentRef": "artifact:107484331c6395c8b5c0a066065b49c3d1c9deb67179b0ed22017a203b12cfe3:319f82be2aceb655",
       "supplier": {
         "name": "Nuvoton Technology Corp.",
         "url": [
@@ -811,23 +511,40 @@
       },
       "license": "NOASSERTION",
       "status": "unresolved",
-      "observedLicenseClaims": [
-        "LicenseRef-Nuvoton-Proprietary"
-      ],
+      "observedLicenseClaims": [],
       "formalRecordIds": [],
       "formalEvidence": [],
       "blockerIds": [
         "LIC-01"
       ],
-      "requiredEvidenceOrDecision": "Authoritative legal confirmation and hash-bound license evidence for the existing proprietary claim at this exact path and SHA-256.",
-      "evidenceFile": "Document/SBOM/evidence/binary-license-database.json"
+      "requiredEvidenceOrDecision": "Review source, linked runtime components and redistribution terms; the user confirmed the flashed file hash, but individual test coverage was not established.",
+      "evidenceFile": "Document/SBOM/evidence/binary-license-database.json",
+      "historicalBaselineLicenseClaims": {
+        "sha256": "fff05ae5fc2ca8b59143a8439b68f12913909fb279cc75211b39ec8e8728e51a",
+        "claims": [
+          "LicenseRef-Nuvoton-Proprietary"
+        ]
+      },
+      "buildEvidence": {
+        "path": "Document/SBOM/evidence/fmc-iap-rebuild-evidence.json",
+        "sha256": "13cafbe5d2ccc07255c29208fdedffad960b0a38ac6adbfe698f1a6d12196b85"
+      },
+      "hardwareEvidence": {
+        "path": "Document/SBOM/evidence/fmc-iap-hardware-test-report.json",
+        "sha256": "8afd8800604eb6af2bd5046e6f4c6c8914df888de317228b629511768a083884"
+      },
+      "licenseInvestigation": {
+        "path": "Document/SBOM/evidence/fmc-iap-license-investigation.md",
+        "sha256": "d227bd0639cdc5d80a065f3aae3b7f12691e6111428c877922697d7f55f10702"
+      },
+      "proposedLicenseName": "Nuvoton Proprietary"
     },
     {
-      "id": "artifact:fa4361f326707722d8f8053a7d8aedf6063b800864635ed0201ef0160593d921:6dd0d472170e5ddc",
+      "id": "artifact:33dfa206319d0da55862a21e7c8e1c5f5e58cbe949071e3a1f3e84cf34313cc4:6dd0d472170e5ddc",
       "path": "SampleCode/RegBased/FMC_IAP/IAR/Release/Exe/fmc_ld_iap.bin",
-      "sha256": "fa4361f326707722d8f8053a7d8aedf6063b800864635ed0201ef0160593d921",
-      "binding": "SHA-256: fa4361f326707722d8f8053a7d8aedf6063b800864635ed0201ef0160593d921",
-      "componentRef": "artifact:fa4361f326707722d8f8053a7d8aedf6063b800864635ed0201ef0160593d921:6dd0d472170e5ddc",
+      "sha256": "33dfa206319d0da55862a21e7c8e1c5f5e58cbe949071e3a1f3e84cf34313cc4",
+      "binding": "SHA-256: 33dfa206319d0da55862a21e7c8e1c5f5e58cbe949071e3a1f3e84cf34313cc4",
+      "componentRef": "artifact:33dfa206319d0da55862a21e7c8e1c5f5e58cbe949071e3a1f3e84cf34313cc4:6dd0d472170e5ddc",
       "supplier": {
         "name": "Nuvoton Technology Corp.",
         "url": [
@@ -836,23 +553,40 @@
       },
       "license": "NOASSERTION",
       "status": "unresolved",
-      "observedLicenseClaims": [
-        "LicenseRef-Nuvoton-Proprietary"
-      ],
+      "observedLicenseClaims": [],
       "formalRecordIds": [],
       "formalEvidence": [],
       "blockerIds": [
         "LIC-01"
       ],
-      "requiredEvidenceOrDecision": "Authoritative legal confirmation and hash-bound license evidence for the existing proprietary claim at this exact path and SHA-256.",
-      "evidenceFile": "Document/SBOM/evidence/binary-license-database.json"
+      "requiredEvidenceOrDecision": "Review source, linked runtime components and redistribution terms; the user confirmed the flashed file hash, but individual test coverage was not established.",
+      "evidenceFile": "Document/SBOM/evidence/binary-license-database.json",
+      "historicalBaselineLicenseClaims": {
+        "sha256": "fa4361f326707722d8f8053a7d8aedf6063b800864635ed0201ef0160593d921",
+        "claims": [
+          "LicenseRef-Nuvoton-Proprietary"
+        ]
+      },
+      "buildEvidence": {
+        "path": "Document/SBOM/evidence/fmc-iap-rebuild-evidence.json",
+        "sha256": "13cafbe5d2ccc07255c29208fdedffad960b0a38ac6adbfe698f1a6d12196b85"
+      },
+      "hardwareEvidence": {
+        "path": "Document/SBOM/evidence/fmc-iap-hardware-test-report.json",
+        "sha256": "8afd8800604eb6af2bd5046e6f4c6c8914df888de317228b629511768a083884"
+      },
+      "licenseInvestigation": {
+        "path": "Document/SBOM/evidence/fmc-iap-license-investigation.md",
+        "sha256": "d227bd0639cdc5d80a065f3aae3b7f12691e6111428c877922697d7f55f10702"
+      },
+      "proposedLicenseName": "Nuvoton Proprietary"
     },
     {
-      "id": "artifact:46c736165ed4d4fd8ed429e4a61434e7d3a87b517746e33c070894a210010680:cf7b4ae79b3290df",
+      "id": "artifact:84d9ee72a1e9899724d2dfbc4940b29fd587e38219ec44b4eb35333b653fcae9:cf7b4ae79b3290df",
       "path": "SampleCode/RegBased/FMC_IAP/KEIL/Obj/fmc_ld_iap.bin",
-      "sha256": "46c736165ed4d4fd8ed429e4a61434e7d3a87b517746e33c070894a210010680",
-      "binding": "SHA-256: 46c736165ed4d4fd8ed429e4a61434e7d3a87b517746e33c070894a210010680",
-      "componentRef": "artifact:46c736165ed4d4fd8ed429e4a61434e7d3a87b517746e33c070894a210010680:cf7b4ae79b3290df",
+      "sha256": "84d9ee72a1e9899724d2dfbc4940b29fd587e38219ec44b4eb35333b653fcae9",
+      "binding": "SHA-256: 84d9ee72a1e9899724d2dfbc4940b29fd587e38219ec44b4eb35333b653fcae9",
+      "componentRef": "artifact:84d9ee72a1e9899724d2dfbc4940b29fd587e38219ec44b4eb35333b653fcae9:cf7b4ae79b3290df",
       "supplier": {
         "name": "Nuvoton Technology Corp.",
         "url": [
@@ -861,23 +595,40 @@
       },
       "license": "NOASSERTION",
       "status": "unresolved",
-      "observedLicenseClaims": [
-        "LicenseRef-Nuvoton-Proprietary"
-      ],
+      "observedLicenseClaims": [],
       "formalRecordIds": [],
       "formalEvidence": [],
       "blockerIds": [
         "LIC-01"
       ],
-      "requiredEvidenceOrDecision": "Authoritative legal confirmation and hash-bound license evidence for the existing proprietary claim at this exact path and SHA-256.",
-      "evidenceFile": "Document/SBOM/evidence/binary-license-database.json"
+      "requiredEvidenceOrDecision": "Review source, linked runtime components and redistribution terms; the user reports all-model hardware tests passed and confirmed the flashed file hash. Test procedures and individual per-artifact results were not supplied.",
+      "evidenceFile": "Document/SBOM/evidence/binary-license-database.json",
+      "historicalBaselineLicenseClaims": {
+        "sha256": "46c736165ed4d4fd8ed429e4a61434e7d3a87b517746e33c070894a210010680",
+        "claims": [
+          "LicenseRef-Nuvoton-Proprietary"
+        ]
+      },
+      "buildEvidence": {
+        "path": "Document/SBOM/evidence/fmc-iap-size-optimization-evidence.json",
+        "sha256": "b3561c4c3d1c808d38621d27ed8ce82fd7d471c73ec583daa605c919111a9ca4"
+      },
+      "hardwareEvidence": {
+        "path": "Document/SBOM/evidence/fmc-iap-hardware-test-report.json",
+        "sha256": "8afd8800604eb6af2bd5046e6f4c6c8914df888de317228b629511768a083884"
+      },
+      "licenseInvestigation": {
+        "path": "Document/SBOM/evidence/fmc-iap-license-investigation.md",
+        "sha256": "d227bd0639cdc5d80a065f3aae3b7f12691e6111428c877922697d7f55f10702"
+      },
+      "proposedLicenseName": "Nuvoton Proprietary"
     },
     {
-      "id": "artifact:726eaa199f94191253b45a87cb6f8d40ff2584b7d859e54cdcca9d96f2eaabd5:01998727f43c6508",
+      "id": "artifact:29c0b2e2c74bb4ab27bd450364e09ae06dcd6194d59bd77e7153904ad47c1880:01998727f43c6508",
       "path": "SampleCode/RegBased/FMC_IAP/VSCode/bin/fmc_ld_iap.bin",
-      "sha256": "726eaa199f94191253b45a87cb6f8d40ff2584b7d859e54cdcca9d96f2eaabd5",
-      "binding": "SHA-256: 726eaa199f94191253b45a87cb6f8d40ff2584b7d859e54cdcca9d96f2eaabd5",
-      "componentRef": "artifact:726eaa199f94191253b45a87cb6f8d40ff2584b7d859e54cdcca9d96f2eaabd5:01998727f43c6508",
+      "sha256": "29c0b2e2c74bb4ab27bd450364e09ae06dcd6194d59bd77e7153904ad47c1880",
+      "binding": "SHA-256: 29c0b2e2c74bb4ab27bd450364e09ae06dcd6194d59bd77e7153904ad47c1880",
+      "componentRef": "artifact:29c0b2e2c74bb4ab27bd450364e09ae06dcd6194d59bd77e7153904ad47c1880:01998727f43c6508",
       "supplier": {
         "name": "Nuvoton Technology Corp.",
         "url": [
@@ -886,23 +637,40 @@
       },
       "license": "NOASSERTION",
       "status": "unresolved",
-      "observedLicenseClaims": [
-        "LicenseRef-Nuvoton-Proprietary"
-      ],
+      "observedLicenseClaims": [],
       "formalRecordIds": [],
       "formalEvidence": [],
       "blockerIds": [
         "LIC-01"
       ],
-      "requiredEvidenceOrDecision": "Authoritative legal confirmation and hash-bound license evidence for the existing proprietary claim at this exact path and SHA-256.",
-      "evidenceFile": "Document/SBOM/evidence/binary-license-database.json"
+      "requiredEvidenceOrDecision": "Review source, linked runtime components and redistribution terms; the user confirmed the flashed file hash, but individual test coverage was not established.",
+      "evidenceFile": "Document/SBOM/evidence/binary-license-database.json",
+      "historicalBaselineLicenseClaims": {
+        "sha256": "726eaa199f94191253b45a87cb6f8d40ff2584b7d859e54cdcca9d96f2eaabd5",
+        "claims": [
+          "LicenseRef-Nuvoton-Proprietary"
+        ]
+      },
+      "buildEvidence": {
+        "path": "Document/SBOM/evidence/fmc-iap-rebuild-evidence.json",
+        "sha256": "13cafbe5d2ccc07255c29208fdedffad960b0a38ac6adbfe698f1a6d12196b85"
+      },
+      "hardwareEvidence": {
+        "path": "Document/SBOM/evidence/fmc-iap-hardware-test-report.json",
+        "sha256": "8afd8800604eb6af2bd5046e6f4c6c8914df888de317228b629511768a083884"
+      },
+      "licenseInvestigation": {
+        "path": "Document/SBOM/evidence/fmc-iap-license-investigation.md",
+        "sha256": "d227bd0639cdc5d80a065f3aae3b7f12691e6111428c877922697d7f55f10702"
+      },
+      "proposedLicenseName": "Nuvoton Proprietary"
     },
     {
-      "id": "artifact:bb056b9cee85710524e8ba420b7ad468343404fca0e918f76c7108321d237dff:7ea1a3a7b552965e",
+      "id": "artifact:4f2062007e86f79bf1808cdbcf6e6a4a7fb13800cdf9025611a44f7a5b79c087:7ea1a3a7b552965e",
       "path": "SampleCode/StdDriver/FMC_IAP/GCC/LDROM_iap/LDROM_iap.bin",
-      "sha256": "bb056b9cee85710524e8ba420b7ad468343404fca0e918f76c7108321d237dff",
-      "binding": "SHA-256: bb056b9cee85710524e8ba420b7ad468343404fca0e918f76c7108321d237dff",
-      "componentRef": "artifact:bb056b9cee85710524e8ba420b7ad468343404fca0e918f76c7108321d237dff:7ea1a3a7b552965e",
+      "sha256": "4f2062007e86f79bf1808cdbcf6e6a4a7fb13800cdf9025611a44f7a5b79c087",
+      "binding": "SHA-256: 4f2062007e86f79bf1808cdbcf6e6a4a7fb13800cdf9025611a44f7a5b79c087",
+      "componentRef": "artifact:4f2062007e86f79bf1808cdbcf6e6a4a7fb13800cdf9025611a44f7a5b79c087:7ea1a3a7b552965e",
       "supplier": {
         "name": "Nuvoton Technology Corp.",
         "url": [
@@ -911,23 +679,40 @@
       },
       "license": "NOASSERTION",
       "status": "unresolved",
-      "observedLicenseClaims": [
-        "LicenseRef-Nuvoton-Proprietary"
-      ],
+      "observedLicenseClaims": [],
       "formalRecordIds": [],
       "formalEvidence": [],
       "blockerIds": [
         "LIC-01"
       ],
-      "requiredEvidenceOrDecision": "Authoritative legal confirmation and hash-bound license evidence for the existing proprietary claim at this exact path and SHA-256.",
-      "evidenceFile": "Document/SBOM/evidence/binary-license-database.json"
+      "requiredEvidenceOrDecision": "Review source, linked runtime components and redistribution terms; the user confirmed the flashed file hash, but individual test coverage was not established.",
+      "evidenceFile": "Document/SBOM/evidence/binary-license-database.json",
+      "historicalBaselineLicenseClaims": {
+        "sha256": "bb056b9cee85710524e8ba420b7ad468343404fca0e918f76c7108321d237dff",
+        "claims": [
+          "LicenseRef-Nuvoton-Proprietary"
+        ]
+      },
+      "buildEvidence": {
+        "path": "Document/SBOM/evidence/fmc-iap-rebuild-evidence.json",
+        "sha256": "13cafbe5d2ccc07255c29208fdedffad960b0a38ac6adbfe698f1a6d12196b85"
+      },
+      "hardwareEvidence": {
+        "path": "Document/SBOM/evidence/fmc-iap-hardware-test-report.json",
+        "sha256": "8afd8800604eb6af2bd5046e6f4c6c8914df888de317228b629511768a083884"
+      },
+      "licenseInvestigation": {
+        "path": "Document/SBOM/evidence/fmc-iap-license-investigation.md",
+        "sha256": "d227bd0639cdc5d80a065f3aae3b7f12691e6111428c877922697d7f55f10702"
+      },
+      "proposedLicenseName": "Nuvoton Proprietary"
     },
     {
-      "id": "artifact:2f751d0c83e8df2ae043469adc5846a7019ce04fae2ad62f162a7c1eac1b5143:0e0a1c77a5b88463",
+      "id": "artifact:538ca33feacb989637a1fe6b4cbce51331d85a63d9196ff4c199441d68bf971b:0e0a1c77a5b88463",
       "path": "SampleCode/StdDriver/FMC_IAP/IAR/Release/Exe/fmc_ld_iap.bin",
-      "sha256": "2f751d0c83e8df2ae043469adc5846a7019ce04fae2ad62f162a7c1eac1b5143",
-      "binding": "SHA-256: 2f751d0c83e8df2ae043469adc5846a7019ce04fae2ad62f162a7c1eac1b5143",
-      "componentRef": "artifact:2f751d0c83e8df2ae043469adc5846a7019ce04fae2ad62f162a7c1eac1b5143:0e0a1c77a5b88463",
+      "sha256": "538ca33feacb989637a1fe6b4cbce51331d85a63d9196ff4c199441d68bf971b",
+      "binding": "SHA-256: 538ca33feacb989637a1fe6b4cbce51331d85a63d9196ff4c199441d68bf971b",
+      "componentRef": "artifact:538ca33feacb989637a1fe6b4cbce51331d85a63d9196ff4c199441d68bf971b:0e0a1c77a5b88463",
       "supplier": {
         "name": "Nuvoton Technology Corp.",
         "url": [
@@ -936,23 +721,40 @@
       },
       "license": "NOASSERTION",
       "status": "unresolved",
-      "observedLicenseClaims": [
-        "LicenseRef-Nuvoton-Proprietary"
-      ],
+      "observedLicenseClaims": [],
       "formalRecordIds": [],
       "formalEvidence": [],
       "blockerIds": [
         "LIC-01"
       ],
-      "requiredEvidenceOrDecision": "Authoritative legal confirmation and hash-bound license evidence for the existing proprietary claim at this exact path and SHA-256.",
-      "evidenceFile": "Document/SBOM/evidence/binary-license-database.json"
+      "requiredEvidenceOrDecision": "Review source, linked runtime components and redistribution terms; the user confirmed the flashed file hash, but individual test coverage was not established.",
+      "evidenceFile": "Document/SBOM/evidence/binary-license-database.json",
+      "historicalBaselineLicenseClaims": {
+        "sha256": "2f751d0c83e8df2ae043469adc5846a7019ce04fae2ad62f162a7c1eac1b5143",
+        "claims": [
+          "LicenseRef-Nuvoton-Proprietary"
+        ]
+      },
+      "buildEvidence": {
+        "path": "Document/SBOM/evidence/fmc-iap-rebuild-evidence.json",
+        "sha256": "13cafbe5d2ccc07255c29208fdedffad960b0a38ac6adbfe698f1a6d12196b85"
+      },
+      "hardwareEvidence": {
+        "path": "Document/SBOM/evidence/fmc-iap-hardware-test-report.json",
+        "sha256": "8afd8800604eb6af2bd5046e6f4c6c8914df888de317228b629511768a083884"
+      },
+      "licenseInvestigation": {
+        "path": "Document/SBOM/evidence/fmc-iap-license-investigation.md",
+        "sha256": "d227bd0639cdc5d80a065f3aae3b7f12691e6111428c877922697d7f55f10702"
+      },
+      "proposedLicenseName": "Nuvoton Proprietary"
     },
     {
-      "id": "artifact:4a9413d733072411dfb2ba6912b21ae7a915953b5efff0232a4931f8b1f01378:225fdbd165d55663",
+      "id": "artifact:56f06ee8e6fcf27df8315f7e9bc79809df108333b05c9ca8a5db7556110adb21:225fdbd165d55663",
       "path": "SampleCode/StdDriver/FMC_IAP/KEIL/Obj/fmc_ld_iap.bin",
-      "sha256": "4a9413d733072411dfb2ba6912b21ae7a915953b5efff0232a4931f8b1f01378",
-      "binding": "SHA-256: 4a9413d733072411dfb2ba6912b21ae7a915953b5efff0232a4931f8b1f01378",
-      "componentRef": "artifact:4a9413d733072411dfb2ba6912b21ae7a915953b5efff0232a4931f8b1f01378:225fdbd165d55663",
+      "sha256": "56f06ee8e6fcf27df8315f7e9bc79809df108333b05c9ca8a5db7556110adb21",
+      "binding": "SHA-256: 56f06ee8e6fcf27df8315f7e9bc79809df108333b05c9ca8a5db7556110adb21",
+      "componentRef": "artifact:56f06ee8e6fcf27df8315f7e9bc79809df108333b05c9ca8a5db7556110adb21:225fdbd165d55663",
       "supplier": {
         "name": "Nuvoton Technology Corp.",
         "url": [
@@ -961,23 +763,40 @@
       },
       "license": "NOASSERTION",
       "status": "unresolved",
-      "observedLicenseClaims": [
-        "LicenseRef-Nuvoton-Proprietary"
-      ],
+      "observedLicenseClaims": [],
       "formalRecordIds": [],
       "formalEvidence": [],
       "blockerIds": [
         "LIC-01"
       ],
-      "requiredEvidenceOrDecision": "Authoritative legal confirmation and hash-bound license evidence for the existing proprietary claim at this exact path and SHA-256.",
-      "evidenceFile": "Document/SBOM/evidence/binary-license-database.json"
+      "requiredEvidenceOrDecision": "Review source, linked runtime components and redistribution terms; the user reports all-model hardware tests passed and confirmed the flashed file hash. Test procedures and individual per-artifact results were not supplied.",
+      "evidenceFile": "Document/SBOM/evidence/binary-license-database.json",
+      "historicalBaselineLicenseClaims": {
+        "sha256": "4a9413d733072411dfb2ba6912b21ae7a915953b5efff0232a4931f8b1f01378",
+        "claims": [
+          "LicenseRef-Nuvoton-Proprietary"
+        ]
+      },
+      "buildEvidence": {
+        "path": "Document/SBOM/evidence/fmc-iap-size-optimization-evidence.json",
+        "sha256": "b3561c4c3d1c808d38621d27ed8ce82fd7d471c73ec583daa605c919111a9ca4"
+      },
+      "hardwareEvidence": {
+        "path": "Document/SBOM/evidence/fmc-iap-hardware-test-report.json",
+        "sha256": "8afd8800604eb6af2bd5046e6f4c6c8914df888de317228b629511768a083884"
+      },
+      "licenseInvestigation": {
+        "path": "Document/SBOM/evidence/fmc-iap-license-investigation.md",
+        "sha256": "d227bd0639cdc5d80a065f3aae3b7f12691e6111428c877922697d7f55f10702"
+      },
+      "proposedLicenseName": "Nuvoton Proprietary"
     },
     {
-      "id": "artifact:d9ff54c942c27dfbb19f5a0e0397dc5071001384c86487dd218d363774df2209:336273ad62227882",
+      "id": "artifact:4f2062007e86f79bf1808cdbcf6e6a4a7fb13800cdf9025611a44f7a5b79c087:336273ad62227882",
       "path": "SampleCode/StdDriver/FMC_IAP/VSCode/bin/fmc_ld_iap.bin",
-      "sha256": "d9ff54c942c27dfbb19f5a0e0397dc5071001384c86487dd218d363774df2209",
-      "binding": "SHA-256: d9ff54c942c27dfbb19f5a0e0397dc5071001384c86487dd218d363774df2209",
-      "componentRef": "artifact:d9ff54c942c27dfbb19f5a0e0397dc5071001384c86487dd218d363774df2209:336273ad62227882",
+      "sha256": "4f2062007e86f79bf1808cdbcf6e6a4a7fb13800cdf9025611a44f7a5b79c087",
+      "binding": "SHA-256: 4f2062007e86f79bf1808cdbcf6e6a4a7fb13800cdf9025611a44f7a5b79c087",
+      "componentRef": "artifact:4f2062007e86f79bf1808cdbcf6e6a4a7fb13800cdf9025611a44f7a5b79c087:336273ad62227882",
       "supplier": {
         "name": "Nuvoton Technology Corp.",
         "url": [
@@ -986,16 +805,33 @@
       },
       "license": "NOASSERTION",
       "status": "unresolved",
-      "observedLicenseClaims": [
-        "LicenseRef-Nuvoton-Proprietary"
-      ],
+      "observedLicenseClaims": [],
       "formalRecordIds": [],
       "formalEvidence": [],
       "blockerIds": [
         "LIC-01"
       ],
-      "requiredEvidenceOrDecision": "Authoritative legal confirmation and hash-bound license evidence for the existing proprietary claim at this exact path and SHA-256.",
-      "evidenceFile": "Document/SBOM/evidence/binary-license-database.json"
+      "requiredEvidenceOrDecision": "Review source, linked runtime components and redistribution terms; the user reports all-model hardware tests passed and confirmed the flashed file hash. Test procedures and individual per-artifact results were not supplied.",
+      "evidenceFile": "Document/SBOM/evidence/binary-license-database.json",
+      "historicalBaselineLicenseClaims": {
+        "sha256": "d9ff54c942c27dfbb19f5a0e0397dc5071001384c86487dd218d363774df2209",
+        "claims": [
+          "LicenseRef-Nuvoton-Proprietary"
+        ]
+      },
+      "buildEvidence": {
+        "path": "Document/SBOM/evidence/fmc-iap-size-optimization-evidence.json",
+        "sha256": "b3561c4c3d1c808d38621d27ed8ce82fd7d471c73ec583daa605c919111a9ca4"
+      },
+      "hardwareEvidence": {
+        "path": "Document/SBOM/evidence/fmc-iap-hardware-test-report.json",
+        "sha256": "8afd8800604eb6af2bd5046e6f4c6c8914df888de317228b629511768a083884"
+      },
+      "licenseInvestigation": {
+        "path": "Document/SBOM/evidence/fmc-iap-license-investigation.md",
+        "sha256": "d227bd0639cdc5d80a065f3aae3b7f12691e6111428c877922697d7f55f10702"
+      },
+      "proposedLicenseName": "Nuvoton Proprietary"
     },
     {
       "id": "artifact:7a1f198b1d9799e16cd28a6954624520227c057485708b9638ac6bc43bf41eca:15f3b042f35ad381",
@@ -1123,11 +959,11 @@
       "evidenceFile": "Document/SBOM/evidence/binary-license-database.json"
     },
     {
-      "id": "artifact:c52ff1835d5fe3d7912212ba1fa6910e4a5cf382a9f2f8a9054d0976e33f4fda:0fa884fae9839441",
+      "id": "artifact:b6cce61a29d169b2ef1549edc4963e5a08e5e5c7386bd4f69ceb8d8e0e98ce68:0fa884fae9839441",
       "path": "SampleCode/StdDriver/USBD_VCOM_And_HID_Keyboard/Windows Driver/NuvotonCDC.inf",
-      "sha256": "c52ff1835d5fe3d7912212ba1fa6910e4a5cf382a9f2f8a9054d0976e33f4fda",
-      "binding": "SHA-256: c52ff1835d5fe3d7912212ba1fa6910e4a5cf382a9f2f8a9054d0976e33f4fda",
-      "componentRef": "artifact:c52ff1835d5fe3d7912212ba1fa6910e4a5cf382a9f2f8a9054d0976e33f4fda:0fa884fae9839441",
+      "sha256": "b6cce61a29d169b2ef1549edc4963e5a08e5e5c7386bd4f69ceb8d8e0e98ce68",
+      "binding": "SHA-256: b6cce61a29d169b2ef1549edc4963e5a08e5e5c7386bd4f69ceb8d8e0e98ce68",
+      "componentRef": "artifact:b6cce61a29d169b2ef1549edc4963e5a08e5e5c7386bd4f69ceb8d8e0e98ce68:0fa884fae9839441",
       "supplier": null,
       "license": "NOASSERTION",
       "status": "unresolved",
@@ -1141,11 +977,11 @@
       "evidenceFile": "Document/SBOM/evidence/binary-license-database.json"
     },
     {
-      "id": "artifact:9302b17c38a256538eab064a898a6a8dd862f15c8ab7dae022a6426ba1741f88:771e010d269de26b",
+      "id": "artifact:bd9de867084d3c382e04778583d78d752584307eaf9532d02a8f3eb66f74bd6c:771e010d269de26b",
       "path": "SampleCode/StdDriver/USBD_VCOM_And_HID_Transfer/Windows Driver/NuvotonCDC.inf",
-      "sha256": "9302b17c38a256538eab064a898a6a8dd862f15c8ab7dae022a6426ba1741f88",
-      "binding": "SHA-256: 9302b17c38a256538eab064a898a6a8dd862f15c8ab7dae022a6426ba1741f88",
-      "componentRef": "artifact:9302b17c38a256538eab064a898a6a8dd862f15c8ab7dae022a6426ba1741f88:771e010d269de26b",
+      "sha256": "bd9de867084d3c382e04778583d78d752584307eaf9532d02a8f3eb66f74bd6c",
+      "binding": "SHA-256: bd9de867084d3c382e04778583d78d752584307eaf9532d02a8f3eb66f74bd6c",
+      "componentRef": "artifact:bd9de867084d3c382e04778583d78d752584307eaf9532d02a8f3eb66f74bd6c:771e010d269de26b",
       "supplier": null,
       "license": "NOASSERTION",
       "status": "unresolved",
@@ -1177,11 +1013,11 @@
       "evidenceFile": "Document/SBOM/evidence/binary-license-database.json"
     },
     {
-      "id": "artifact:e24005a5831b442af34eb82caed6a141707a9a307c7f54317389ff97d24e34fb:6dac6fea35a98ebd",
+      "id": "artifact:9bb5fbfb3a36bd9e012b60535a5438f2473567ace6613be7af6e9806cad6df25:6dac6fea35a98ebd",
       "path": "SampleCode/StdDriver/USBD_VCOM_And_Mass_Storage/Windows Driver/NuvotonCDC.inf",
-      "sha256": "e24005a5831b442af34eb82caed6a141707a9a307c7f54317389ff97d24e34fb",
-      "binding": "SHA-256: e24005a5831b442af34eb82caed6a141707a9a307c7f54317389ff97d24e34fb",
-      "componentRef": "artifact:e24005a5831b442af34eb82caed6a141707a9a307c7f54317389ff97d24e34fb:6dac6fea35a98ebd",
+      "sha256": "9bb5fbfb3a36bd9e012b60535a5438f2473567ace6613be7af6e9806cad6df25",
+      "binding": "SHA-256: 9bb5fbfb3a36bd9e012b60535a5438f2473567ace6613be7af6e9806cad6df25",
+      "componentRef": "artifact:9bb5fbfb3a36bd9e012b60535a5438f2473567ace6613be7af6e9806cad6df25:6dac6fea35a98ebd",
       "supplier": null,
       "license": "NOASSERTION",
       "status": "unresolved",
@@ -1231,11 +1067,11 @@
       "evidenceFile": "Document/SBOM/evidence/binary-license-database.json"
     },
     {
-      "id": "artifact:764d66cb75baccfab34a85783cd00d81fb82683a23268c4c62f269dd02db1927:d48f6c8ef0e968f5",
+      "id": "artifact:7f8f1004c4ff8a18eddf70c8cc2bcd36185dddea968be833006e513a68d72d13:d48f6c8ef0e968f5",
       "path": "SampleCode/StdDriver/USBD_VCOM_DualPort/Windows Driver/Nuvoton_DUAL_CDC0.inf",
-      "sha256": "764d66cb75baccfab34a85783cd00d81fb82683a23268c4c62f269dd02db1927",
-      "binding": "SHA-256: 764d66cb75baccfab34a85783cd00d81fb82683a23268c4c62f269dd02db1927",
-      "componentRef": "artifact:764d66cb75baccfab34a85783cd00d81fb82683a23268c4c62f269dd02db1927:d48f6c8ef0e968f5",
+      "sha256": "7f8f1004c4ff8a18eddf70c8cc2bcd36185dddea968be833006e513a68d72d13",
+      "binding": "SHA-256: 7f8f1004c4ff8a18eddf70c8cc2bcd36185dddea968be833006e513a68d72d13",
+      "componentRef": "artifact:7f8f1004c4ff8a18eddf70c8cc2bcd36185dddea968be833006e513a68d72d13:d48f6c8ef0e968f5",
       "supplier": null,
       "license": "NOASSERTION",
       "status": "unresolved",
@@ -1249,11 +1085,11 @@
       "evidenceFile": "Document/SBOM/evidence/binary-license-database.json"
     },
     {
-      "id": "artifact:7b81c10c81dead4c1e2b1226f6ab378887aea5e58a56f33941008a0ee693371b:ff9e5b938c467588",
+      "id": "artifact:13b95a7812ad24ee9f66a559aa449e4e640096a9f6838ed1f6c359a36bf8049c:ff9e5b938c467588",
       "path": "SampleCode/StdDriver/USBD_VCOM_DualPort/Windows Driver/Nuvoton_DUAL_CDC1.inf",
-      "sha256": "7b81c10c81dead4c1e2b1226f6ab378887aea5e58a56f33941008a0ee693371b",
-      "binding": "SHA-256: 7b81c10c81dead4c1e2b1226f6ab378887aea5e58a56f33941008a0ee693371b",
-      "componentRef": "artifact:7b81c10c81dead4c1e2b1226f6ab378887aea5e58a56f33941008a0ee693371b:ff9e5b938c467588",
+      "sha256": "13b95a7812ad24ee9f66a559aa449e4e640096a9f6838ed1f6c359a36bf8049c",
+      "binding": "SHA-256: 13b95a7812ad24ee9f66a559aa449e4e640096a9f6838ed1f6c359a36bf8049c",
+      "componentRef": "artifact:13b95a7812ad24ee9f66a559aa449e4e640096a9f6838ed1f6c359a36bf8049c:ff9e5b938c467588",
       "supplier": null,
       "license": "NOASSERTION",
       "status": "unresolved",
@@ -1285,11 +1121,11 @@
       "evidenceFile": "Document/SBOM/evidence/binary-license-database.json"
     },
     {
-      "id": "artifact:9039ff5dc29a10ce09c78a33a994f3fb499ae8890b6d8d930e25905982608628:9e592c992b33fd33",
+      "id": "artifact:cda4cea4c922c19d5d9429fe3802efd5b5f8491b75b662a909c476defa72049d:9e592c992b33fd33",
       "path": "SampleCode/StdDriver/USBD_VCOM_SerialEmulator/Windows Driver/NuvotonCDC.inf",
-      "sha256": "9039ff5dc29a10ce09c78a33a994f3fb499ae8890b6d8d930e25905982608628",
-      "binding": "SHA-256: 9039ff5dc29a10ce09c78a33a994f3fb499ae8890b6d8d930e25905982608628",
-      "componentRef": "artifact:9039ff5dc29a10ce09c78a33a994f3fb499ae8890b6d8d930e25905982608628:9e592c992b33fd33",
+      "sha256": "cda4cea4c922c19d5d9429fe3802efd5b5f8491b75b662a909c476defa72049d",
+      "binding": "SHA-256: cda4cea4c922c19d5d9429fe3802efd5b5f8491b75b662a909c476defa72049d",
+      "componentRef": "artifact:cda4cea4c922c19d5d9429fe3802efd5b5f8491b75b662a909c476defa72049d:9e592c992b33fd33",
       "supplier": null,
       "license": "NOASSERTION",
       "status": "unresolved",
@@ -1300,92 +1136,6 @@
         "LIC-01"
       ],
       "requiredEvidenceOrDecision": "Hash-bound license and supplier decision for this driver package artifact; embedded copyright or a generic LGPL notice is not sufficient to select exact terms.",
-      "evidenceFile": "Document/SBOM/evidence/binary-license-database.json"
-    },
-    {
-      "id": "artifact:261a4b82b19e68ae7e2bed31b191ce016aa3219a4fdda2a3b2c63e220421987a:903ea295e7f25a4d",
-      "path": "Tool/BLE/Android/NuBLE_v2.2.13-210728.apk",
-      "sha256": "261a4b82b19e68ae7e2bed31b191ce016aa3219a4fdda2a3b2c63e220421987a",
-      "binding": "SHA-256: 261a4b82b19e68ae7e2bed31b191ce016aa3219a4fdda2a3b2c63e220421987a",
-      "componentRef": "artifact:261a4b82b19e68ae7e2bed31b191ce016aa3219a4fdda2a3b2c63e220421987a:903ea295e7f25a4d",
-      "supplier": {
-        "name": "Nuvoton Technology Corporation"
-      },
-      "license": "NOASSERTION",
-      "status": "unresolved",
-      "observedLicenseClaims": [
-        "LicenseRef-Nuvoton-Proprietary"
-      ],
-      "formalRecordIds": [],
-      "formalEvidence": [],
-      "blockerIds": [
-        "EVID-01"
-      ],
-      "requiredEvidenceOrDecision": "Resolvable hash-bound Nuvoton license evidence for the exact APK.",
-      "evidenceFile": "Document/SBOM/evidence/binary-license-database.json"
-    },
-    {
-      "id": "artifact:d00ad71a871c4e0838761f0ba4b976a7bba1ff7f7d006e513a62e74f17dadd44:df658793e1d20e85",
-      "path": "Tool/BLE/BLE_DTM_Lab_Test_Tool_v1.6B.exe",
-      "sha256": "d00ad71a871c4e0838761f0ba4b976a7bba1ff7f7d006e513a62e74f17dadd44",
-      "binding": "SHA-256: d00ad71a871c4e0838761f0ba4b976a7bba1ff7f7d006e513a62e74f17dadd44",
-      "componentRef": "artifact:d00ad71a871c4e0838761f0ba4b976a7bba1ff7f7d006e513a62e74f17dadd44:df658793e1d20e85",
-      "supplier": {
-        "name": "Nuvoton Technology Corp."
-      },
-      "license": "Apache-2.0",
-      "status": "identified-from-formal-hash-bound-evidence",
-      "observedLicenseClaims": [
-        "Apache-2.0",
-        "LicenseRef-Nuvoton-Proprietary"
-      ],
-      "formalRecordIds": [
-        "tool-ble-dtm-lab-test-tool-exe-sha256-d00ad71a"
-      ],
-      "formalEvidence": [
-        {
-          "formalRecordId": "tool-ble-dtm-lab-test-tool-exe-sha256-d00ad71a",
-          "sourceEvidencePath": "license-evidence/tool-ble-dtm-lab-test-tool-exe.md",
-          "sourceEvidenceSha256": "1549b1d1c219ed88aafa45e848a16c4cf45aa2e8e314eec446ac4bca40245893",
-          "reviewedBy": "Product Security",
-          "reviewDate": "2026-08-28",
-          "confidence": "medium"
-        }
-      ],
-      "blockerIds": [],
-      "requiredEvidenceOrDecision": null,
-      "evidenceFile": "Document/SBOM/evidence/binary-license-database.json"
-    },
-    {
-      "id": "artifact:51a18e92a4e8cc77624fd917bddca59bdebb8b6aa369e73482d6376b4935b0c4:8a410d2341ad85c4",
-      "path": "Tool/BLE/FOTA_Tool_v0.0.3_210423.exe",
-      "sha256": "51a18e92a4e8cc77624fd917bddca59bdebb8b6aa369e73482d6376b4935b0c4",
-      "binding": "SHA-256: 51a18e92a4e8cc77624fd917bddca59bdebb8b6aa369e73482d6376b4935b0c4",
-      "componentRef": "artifact:51a18e92a4e8cc77624fd917bddca59bdebb8b6aa369e73482d6376b4935b0c4:8a410d2341ad85c4",
-      "supplier": {
-        "name": "Nuvoton Technology Corp."
-      },
-      "license": "Apache-2.0",
-      "status": "identified-from-formal-hash-bound-evidence",
-      "observedLicenseClaims": [
-        "Apache-2.0",
-        "LicenseRef-Nuvoton-Proprietary"
-      ],
-      "formalRecordIds": [
-        "tool-ble-fota-tool-exe-sha256-51a18e92"
-      ],
-      "formalEvidence": [
-        {
-          "formalRecordId": "tool-ble-fota-tool-exe-sha256-51a18e92",
-          "sourceEvidencePath": "license-evidence/tool-ble-fota-tool-exe.md",
-          "sourceEvidenceSha256": "b7d4bac335770f8266abfe409c0826130ed987a8d18c68768b531de3fd0b693f",
-          "reviewedBy": "Product Security",
-          "reviewDate": "2026-08-28",
-          "confidence": "medium"
-        }
-      ],
-      "blockerIds": [],
-      "requiredEvidenceOrDecision": null,
       "evidenceFile": "Document/SBOM/evidence/binary-license-database.json"
     },
     {
@@ -2221,443 +1971,11 @@
       }
     },
     {
-      "id": "artifact:33a3b1f4e86efb81d1a35dcc77cf272ef9bebe8236b09a090cc2e572d9e5d24e:68daff7a084996eb",
-      "path": "SampleCode/NuMaker-M03xBT/BLE/Source/Lib/BLELIB_IAR_C.a",
-      "sha256": "33a3b1f4e86efb81d1a35dcc77cf272ef9bebe8236b09a090cc2e572d9e5d24e",
-      "binding": "SHA-256: 33a3b1f4e86efb81d1a35dcc77cf272ef9bebe8236b09a090cc2e572d9e5d24e",
-      "componentRef": "artifact:33a3b1f4e86efb81d1a35dcc77cf272ef9bebe8236b09a090cc2e572d9e5d24e:68daff7a084996eb",
-      "supplier": {
-        "name": "Nuvoton Technology Corp.",
-        "url": [
-          "https://www.nuvoton.com"
-        ]
-      },
-      "license": "NOASSERTION",
-      "status": "unresolved",
-      "observedLicenseClaims": [
-        "LicenseRef-Nuvoton-Proprietary"
-      ],
-      "formalRecordIds": [],
-      "formalEvidence": [],
-      "blockerIds": [
-        "LIC-01"
-      ],
-      "requiredEvidenceOrDecision": "Authoritative legal confirmation and hash-bound license evidence for the existing proprietary claim at this exact path and SHA-256.",
-      "evidenceFile": "Document/SBOM/evidence/binary-license-database.json",
-      "projection": {
-        "bsps": [
-          "M031BSP"
-        ],
-        "releases": [
-          "V3.07.000-71-g4dc3d5af"
-        ]
-      },
-      "evidence": {
-        "evidenceFile": "Document/SBOM/evidence/binary-license-database.json"
-      }
-    },
-    {
-      "id": "artifact:97e4d9fa81a36946e94b9d8fbb5886cb32c1fda2c2b19eb108106ddbb7c3e2be:421520d4561401ee",
-      "path": "SampleCode/NuMaker-M03xBT/BLE/Source/Lib/BLELIB_IAR_NOCONN.a",
-      "sha256": "97e4d9fa81a36946e94b9d8fbb5886cb32c1fda2c2b19eb108106ddbb7c3e2be",
-      "binding": "SHA-256: 97e4d9fa81a36946e94b9d8fbb5886cb32c1fda2c2b19eb108106ddbb7c3e2be",
-      "componentRef": "artifact:97e4d9fa81a36946e94b9d8fbb5886cb32c1fda2c2b19eb108106ddbb7c3e2be:421520d4561401ee",
-      "supplier": {
-        "name": "Nuvoton Technology Corp.",
-        "url": [
-          "https://www.nuvoton.com"
-        ]
-      },
-      "license": "NOASSERTION",
-      "status": "unresolved",
-      "observedLicenseClaims": [
-        "LicenseRef-Nuvoton-Proprietary"
-      ],
-      "formalRecordIds": [],
-      "formalEvidence": [],
-      "blockerIds": [
-        "LIC-01"
-      ],
-      "requiredEvidenceOrDecision": "Authoritative legal confirmation and hash-bound license evidence for the existing proprietary claim at this exact path and SHA-256.",
-      "evidenceFile": "Document/SBOM/evidence/binary-license-database.json",
-      "projection": {
-        "bsps": [
-          "M031BSP"
-        ],
-        "releases": [
-          "V3.07.000-71-g4dc3d5af"
-        ]
-      },
-      "evidence": {
-        "evidenceFile": "Document/SBOM/evidence/binary-license-database.json"
-      }
-    },
-    {
-      "id": "artifact:0d33530ec5017c0bfebe3fe6390a52c45328b595fbf979be6a15abc04abdf05d:e72e28f209ca554a",
-      "path": "SampleCode/NuMaker-M03xBT/BLE/Source/Lib/BLELIB_IAR_P.a",
-      "sha256": "0d33530ec5017c0bfebe3fe6390a52c45328b595fbf979be6a15abc04abdf05d",
-      "binding": "SHA-256: 0d33530ec5017c0bfebe3fe6390a52c45328b595fbf979be6a15abc04abdf05d",
-      "componentRef": "artifact:0d33530ec5017c0bfebe3fe6390a52c45328b595fbf979be6a15abc04abdf05d:e72e28f209ca554a",
-      "supplier": {
-        "name": "Nuvoton Technology Corp.",
-        "url": [
-          "https://www.nuvoton.com"
-        ]
-      },
-      "license": "NOASSERTION",
-      "status": "unresolved",
-      "observedLicenseClaims": [
-        "LicenseRef-Nuvoton-Proprietary"
-      ],
-      "formalRecordIds": [],
-      "formalEvidence": [],
-      "blockerIds": [
-        "LIC-01"
-      ],
-      "requiredEvidenceOrDecision": "Authoritative legal confirmation and hash-bound license evidence for the existing proprietary claim at this exact path and SHA-256.",
-      "evidenceFile": "Document/SBOM/evidence/binary-license-database.json",
-      "projection": {
-        "bsps": [
-          "M031BSP"
-        ],
-        "releases": [
-          "V3.07.000-71-g4dc3d5af"
-        ]
-      },
-      "evidence": {
-        "evidenceFile": "Document/SBOM/evidence/binary-license-database.json"
-      }
-    },
-    {
-      "id": "artifact:58a70080eec54b63fd3f8a226d24dccf25579cf67fd395ef21c422352b582ff2:8267bdca0012f11f",
-      "path": "SampleCode/NuMaker-M03xBT/BLE/Source/Lib/BLELIB_IAR_PC.a",
-      "sha256": "58a70080eec54b63fd3f8a226d24dccf25579cf67fd395ef21c422352b582ff2",
-      "binding": "SHA-256: 58a70080eec54b63fd3f8a226d24dccf25579cf67fd395ef21c422352b582ff2",
-      "componentRef": "artifact:58a70080eec54b63fd3f8a226d24dccf25579cf67fd395ef21c422352b582ff2:8267bdca0012f11f",
-      "supplier": {
-        "name": "Nuvoton Technology Corp.",
-        "url": [
-          "https://www.nuvoton.com"
-        ]
-      },
-      "license": "NOASSERTION",
-      "status": "unresolved",
-      "observedLicenseClaims": [
-        "LicenseRef-Nuvoton-Proprietary"
-      ],
-      "formalRecordIds": [],
-      "formalEvidence": [],
-      "blockerIds": [
-        "LIC-01"
-      ],
-      "requiredEvidenceOrDecision": "Authoritative legal confirmation and hash-bound license evidence for the existing proprietary claim at this exact path and SHA-256.",
-      "evidenceFile": "Document/SBOM/evidence/binary-license-database.json",
-      "projection": {
-        "bsps": [
-          "M031BSP"
-        ],
-        "releases": [
-          "V3.07.000-71-g4dc3d5af"
-        ]
-      },
-      "evidence": {
-        "evidenceFile": "Document/SBOM/evidence/binary-license-database.json"
-      }
-    },
-    {
-      "id": "artifact:b3e1cd55e2f06c320c685c9c8e3a15b03e997f938a61de2659a2c0d94c351103:4029f756d5aba6ea",
-      "path": "SampleCode/NuMaker-M03xBT/BLE/Source/Lib/BLELIB_Keil_C.lib",
-      "sha256": "b3e1cd55e2f06c320c685c9c8e3a15b03e997f938a61de2659a2c0d94c351103",
-      "binding": "SHA-256: b3e1cd55e2f06c320c685c9c8e3a15b03e997f938a61de2659a2c0d94c351103",
-      "componentRef": "artifact:b3e1cd55e2f06c320c685c9c8e3a15b03e997f938a61de2659a2c0d94c351103:4029f756d5aba6ea",
-      "supplier": {
-        "name": "Nuvoton Technology Corp.",
-        "url": [
-          "https://www.nuvoton.com"
-        ]
-      },
-      "license": "NOASSERTION",
-      "status": "unresolved",
-      "observedLicenseClaims": [
-        "LicenseRef-Nuvoton-Proprietary"
-      ],
-      "formalRecordIds": [],
-      "formalEvidence": [],
-      "blockerIds": [
-        "LIC-01"
-      ],
-      "requiredEvidenceOrDecision": "Authoritative legal confirmation and hash-bound license evidence for the existing proprietary claim at this exact path and SHA-256.",
-      "evidenceFile": "Document/SBOM/evidence/binary-license-database.json",
-      "projection": {
-        "bsps": [
-          "M031BSP"
-        ],
-        "releases": [
-          "V3.07.000-71-g4dc3d5af"
-        ]
-      },
-      "evidence": {
-        "evidenceFile": "Document/SBOM/evidence/binary-license-database.json"
-      }
-    },
-    {
-      "id": "artifact:22732d5f78af439ab83c4c2565c54003fa9f31fb7c017d92dff4e5cf5f534947:516963b5f6d58de4",
-      "path": "SampleCode/NuMaker-M03xBT/BLE/Source/Lib/BLELIB_Keil_NOCONN.lib",
-      "sha256": "22732d5f78af439ab83c4c2565c54003fa9f31fb7c017d92dff4e5cf5f534947",
-      "binding": "SHA-256: 22732d5f78af439ab83c4c2565c54003fa9f31fb7c017d92dff4e5cf5f534947",
-      "componentRef": "artifact:22732d5f78af439ab83c4c2565c54003fa9f31fb7c017d92dff4e5cf5f534947:516963b5f6d58de4",
-      "supplier": {
-        "name": "Nuvoton Technology Corp.",
-        "url": [
-          "https://www.nuvoton.com"
-        ]
-      },
-      "license": "NOASSERTION",
-      "status": "unresolved",
-      "observedLicenseClaims": [
-        "LicenseRef-Nuvoton-Proprietary"
-      ],
-      "formalRecordIds": [],
-      "formalEvidence": [],
-      "blockerIds": [
-        "LIC-01"
-      ],
-      "requiredEvidenceOrDecision": "Authoritative legal confirmation and hash-bound license evidence for the existing proprietary claim at this exact path and SHA-256.",
-      "evidenceFile": "Document/SBOM/evidence/binary-license-database.json",
-      "projection": {
-        "bsps": [
-          "M031BSP"
-        ],
-        "releases": [
-          "V3.07.000-71-g4dc3d5af"
-        ]
-      },
-      "evidence": {
-        "evidenceFile": "Document/SBOM/evidence/binary-license-database.json"
-      }
-    },
-    {
-      "id": "artifact:205f8f4811e14f61364002363b4dec68a6caa98ab6cb05ec6b33f98d3020e8fe:53e4bcc516bd2598",
-      "path": "SampleCode/NuMaker-M03xBT/BLE/Source/Lib/BLELIB_Keil_P.lib",
-      "sha256": "205f8f4811e14f61364002363b4dec68a6caa98ab6cb05ec6b33f98d3020e8fe",
-      "binding": "SHA-256: 205f8f4811e14f61364002363b4dec68a6caa98ab6cb05ec6b33f98d3020e8fe",
-      "componentRef": "artifact:205f8f4811e14f61364002363b4dec68a6caa98ab6cb05ec6b33f98d3020e8fe:53e4bcc516bd2598",
-      "supplier": {
-        "name": "Nuvoton Technology Corp.",
-        "url": [
-          "https://www.nuvoton.com"
-        ]
-      },
-      "license": "NOASSERTION",
-      "status": "unresolved",
-      "observedLicenseClaims": [
-        "LicenseRef-Nuvoton-Proprietary"
-      ],
-      "formalRecordIds": [],
-      "formalEvidence": [],
-      "blockerIds": [
-        "LIC-01"
-      ],
-      "requiredEvidenceOrDecision": "Authoritative legal confirmation and hash-bound license evidence for the existing proprietary claim at this exact path and SHA-256.",
-      "evidenceFile": "Document/SBOM/evidence/binary-license-database.json",
-      "projection": {
-        "bsps": [
-          "M031BSP"
-        ],
-        "releases": [
-          "V3.07.000-71-g4dc3d5af"
-        ]
-      },
-      "evidence": {
-        "evidenceFile": "Document/SBOM/evidence/binary-license-database.json"
-      }
-    },
-    {
-      "id": "artifact:49d5d003705d90871771773f3fedd6105822b214301ee5916234541d890ca4fe:a2cf5bc16c578adc",
-      "path": "SampleCode/NuMaker-M03xBT/BLE/Source/Lib/BLELIB_Keil_PC.lib",
-      "sha256": "49d5d003705d90871771773f3fedd6105822b214301ee5916234541d890ca4fe",
-      "binding": "SHA-256: 49d5d003705d90871771773f3fedd6105822b214301ee5916234541d890ca4fe",
-      "componentRef": "artifact:49d5d003705d90871771773f3fedd6105822b214301ee5916234541d890ca4fe:a2cf5bc16c578adc",
-      "supplier": {
-        "name": "Nuvoton Technology Corp.",
-        "url": [
-          "https://www.nuvoton.com"
-        ]
-      },
-      "license": "NOASSERTION",
-      "status": "unresolved",
-      "observedLicenseClaims": [
-        "LicenseRef-Nuvoton-Proprietary"
-      ],
-      "formalRecordIds": [],
-      "formalEvidence": [],
-      "blockerIds": [
-        "LIC-01"
-      ],
-      "requiredEvidenceOrDecision": "Authoritative legal confirmation and hash-bound license evidence for the existing proprietary claim at this exact path and SHA-256.",
-      "evidenceFile": "Document/SBOM/evidence/binary-license-database.json",
-      "projection": {
-        "bsps": [
-          "M031BSP"
-        ],
-        "releases": [
-          "V3.07.000-71-g4dc3d5af"
-        ]
-      },
-      "evidence": {
-        "evidenceFile": "Document/SBOM/evidence/binary-license-database.json"
-      }
-    },
-    {
-      "id": "artifact:453638963a71ec7ee9fe920b48e5e747cb00a3c616242247df2dc0085dbda7e2:dc36946726e4af10",
-      "path": "SampleCode/NuMaker-M03xBT/BLE/Source/Lib/libBLELIB_GCC_C.a",
-      "sha256": "453638963a71ec7ee9fe920b48e5e747cb00a3c616242247df2dc0085dbda7e2",
-      "binding": "SHA-256: 453638963a71ec7ee9fe920b48e5e747cb00a3c616242247df2dc0085dbda7e2",
-      "componentRef": "artifact:453638963a71ec7ee9fe920b48e5e747cb00a3c616242247df2dc0085dbda7e2:dc36946726e4af10",
-      "supplier": {
-        "name": "Nuvoton Technology Corp.",
-        "url": [
-          "https://www.nuvoton.com"
-        ]
-      },
-      "license": "NOASSERTION",
-      "status": "unresolved",
-      "observedLicenseClaims": [
-        "LicenseRef-Nuvoton-Proprietary"
-      ],
-      "formalRecordIds": [],
-      "formalEvidence": [],
-      "blockerIds": [
-        "LIC-01"
-      ],
-      "requiredEvidenceOrDecision": "Authoritative legal confirmation and hash-bound license evidence for the existing proprietary claim at this exact path and SHA-256.",
-      "evidenceFile": "Document/SBOM/evidence/binary-license-database.json",
-      "projection": {
-        "bsps": [
-          "M031BSP"
-        ],
-        "releases": [
-          "V3.07.000-71-g4dc3d5af"
-        ]
-      },
-      "evidence": {
-        "evidenceFile": "Document/SBOM/evidence/binary-license-database.json"
-      }
-    },
-    {
-      "id": "artifact:9614e3743d25acc0baa4fb209f06685fcbc639ba4a344a5159b3c80388d50b47:395c5cd7d9cae89e",
-      "path": "SampleCode/NuMaker-M03xBT/BLE/Source/Lib/libBLELIB_GCC_NOCONN.a",
-      "sha256": "9614e3743d25acc0baa4fb209f06685fcbc639ba4a344a5159b3c80388d50b47",
-      "binding": "SHA-256: 9614e3743d25acc0baa4fb209f06685fcbc639ba4a344a5159b3c80388d50b47",
-      "componentRef": "artifact:9614e3743d25acc0baa4fb209f06685fcbc639ba4a344a5159b3c80388d50b47:395c5cd7d9cae89e",
-      "supplier": {
-        "name": "Nuvoton Technology Corp.",
-        "url": [
-          "https://www.nuvoton.com"
-        ]
-      },
-      "license": "NOASSERTION",
-      "status": "unresolved",
-      "observedLicenseClaims": [
-        "LicenseRef-Nuvoton-Proprietary"
-      ],
-      "formalRecordIds": [],
-      "formalEvidence": [],
-      "blockerIds": [
-        "LIC-01"
-      ],
-      "requiredEvidenceOrDecision": "Authoritative legal confirmation and hash-bound license evidence for the existing proprietary claim at this exact path and SHA-256.",
-      "evidenceFile": "Document/SBOM/evidence/binary-license-database.json",
-      "projection": {
-        "bsps": [
-          "M031BSP"
-        ],
-        "releases": [
-          "V3.07.000-71-g4dc3d5af"
-        ]
-      },
-      "evidence": {
-        "evidenceFile": "Document/SBOM/evidence/binary-license-database.json"
-      }
-    },
-    {
-      "id": "artifact:655e4f8c1a15742b5e4000d58918933f6a926013b22747334b0b8c43e0ff9f55:0df74fe587430c1c",
-      "path": "SampleCode/NuMaker-M03xBT/BLE/Source/Lib/libBLELIB_GCC_P.a",
-      "sha256": "655e4f8c1a15742b5e4000d58918933f6a926013b22747334b0b8c43e0ff9f55",
-      "binding": "SHA-256: 655e4f8c1a15742b5e4000d58918933f6a926013b22747334b0b8c43e0ff9f55",
-      "componentRef": "artifact:655e4f8c1a15742b5e4000d58918933f6a926013b22747334b0b8c43e0ff9f55:0df74fe587430c1c",
-      "supplier": {
-        "name": "Nuvoton Technology Corp.",
-        "url": [
-          "https://www.nuvoton.com"
-        ]
-      },
-      "license": "NOASSERTION",
-      "status": "unresolved",
-      "observedLicenseClaims": [
-        "LicenseRef-Nuvoton-Proprietary"
-      ],
-      "formalRecordIds": [],
-      "formalEvidence": [],
-      "blockerIds": [
-        "LIC-01"
-      ],
-      "requiredEvidenceOrDecision": "Authoritative legal confirmation and hash-bound license evidence for the existing proprietary claim at this exact path and SHA-256.",
-      "evidenceFile": "Document/SBOM/evidence/binary-license-database.json",
-      "projection": {
-        "bsps": [
-          "M031BSP"
-        ],
-        "releases": [
-          "V3.07.000-71-g4dc3d5af"
-        ]
-      },
-      "evidence": {
-        "evidenceFile": "Document/SBOM/evidence/binary-license-database.json"
-      }
-    },
-    {
-      "id": "artifact:21788eb5a9664184ea9bd9ad268d4b03ffd955bb1c97514ebb93f712c6c6eace:f2410f8bd466f21b",
-      "path": "SampleCode/NuMaker-M03xBT/BLE/Source/Lib/libBLELIB_GCC_PC.a",
-      "sha256": "21788eb5a9664184ea9bd9ad268d4b03ffd955bb1c97514ebb93f712c6c6eace",
-      "binding": "SHA-256: 21788eb5a9664184ea9bd9ad268d4b03ffd955bb1c97514ebb93f712c6c6eace",
-      "componentRef": "artifact:21788eb5a9664184ea9bd9ad268d4b03ffd955bb1c97514ebb93f712c6c6eace:f2410f8bd466f21b",
-      "supplier": {
-        "name": "Nuvoton Technology Corp.",
-        "url": [
-          "https://www.nuvoton.com"
-        ]
-      },
-      "license": "NOASSERTION",
-      "status": "unresolved",
-      "observedLicenseClaims": [
-        "LicenseRef-Nuvoton-Proprietary"
-      ],
-      "formalRecordIds": [],
-      "formalEvidence": [],
-      "blockerIds": [
-        "LIC-01"
-      ],
-      "requiredEvidenceOrDecision": "Authoritative legal confirmation and hash-bound license evidence for the existing proprietary claim at this exact path and SHA-256.",
-      "evidenceFile": "Document/SBOM/evidence/binary-license-database.json",
-      "projection": {
-        "bsps": [
-          "M031BSP"
-        ],
-        "releases": [
-          "V3.07.000-71-g4dc3d5af"
-        ]
-      },
-      "evidence": {
-        "evidenceFile": "Document/SBOM/evidence/binary-license-database.json"
-      }
-    },
-    {
-      "id": "artifact:fff05ae5fc2ca8b59143a8439b68f12913909fb279cc75211b39ec8e8728e51a:319f82be2aceb655",
+      "id": "artifact:107484331c6395c8b5c0a066065b49c3d1c9deb67179b0ed22017a203b12cfe3:319f82be2aceb655",
       "path": "SampleCode/RegBased/FMC_IAP/GCC/LDROM_iap/LDROM_iap.bin",
-      "sha256": "fff05ae5fc2ca8b59143a8439b68f12913909fb279cc75211b39ec8e8728e51a",
-      "binding": "SHA-256: fff05ae5fc2ca8b59143a8439b68f12913909fb279cc75211b39ec8e8728e51a",
-      "componentRef": "artifact:fff05ae5fc2ca8b59143a8439b68f12913909fb279cc75211b39ec8e8728e51a:319f82be2aceb655",
+      "sha256": "107484331c6395c8b5c0a066065b49c3d1c9deb67179b0ed22017a203b12cfe3",
+      "binding": "SHA-256: 107484331c6395c8b5c0a066065b49c3d1c9deb67179b0ed22017a203b12cfe3",
+      "componentRef": "artifact:107484331c6395c8b5c0a066065b49c3d1c9deb67179b0ed22017a203b12cfe3:319f82be2aceb655",
       "supplier": {
         "name": "Nuvoton Technology Corp.",
         "url": [
@@ -2666,15 +1984,13 @@
       },
       "license": "NOASSERTION",
       "status": "unresolved",
-      "observedLicenseClaims": [
-        "LicenseRef-Nuvoton-Proprietary"
-      ],
+      "observedLicenseClaims": [],
       "formalRecordIds": [],
       "formalEvidence": [],
       "blockerIds": [
         "LIC-01"
       ],
-      "requiredEvidenceOrDecision": "Authoritative legal confirmation and hash-bound license evidence for the existing proprietary claim at this exact path and SHA-256.",
+      "requiredEvidenceOrDecision": "Review source, linked runtime components and redistribution terms; the user confirmed the flashed file hash, but individual test coverage was not established.",
       "evidenceFile": "Document/SBOM/evidence/binary-license-database.json",
       "projection": {
         "bsps": [
@@ -2686,14 +2002,33 @@
       },
       "evidence": {
         "evidenceFile": "Document/SBOM/evidence/binary-license-database.json"
-      }
+      },
+      "historicalBaselineLicenseClaims": {
+        "sha256": "fff05ae5fc2ca8b59143a8439b68f12913909fb279cc75211b39ec8e8728e51a",
+        "claims": [
+          "LicenseRef-Nuvoton-Proprietary"
+        ]
+      },
+      "buildEvidence": {
+        "path": "Document/SBOM/evidence/fmc-iap-rebuild-evidence.json",
+        "sha256": "13cafbe5d2ccc07255c29208fdedffad960b0a38ac6adbfe698f1a6d12196b85"
+      },
+      "hardwareEvidence": {
+        "path": "Document/SBOM/evidence/fmc-iap-hardware-test-report.json",
+        "sha256": "8afd8800604eb6af2bd5046e6f4c6c8914df888de317228b629511768a083884"
+      },
+      "licenseInvestigation": {
+        "path": "Document/SBOM/evidence/fmc-iap-license-investigation.md",
+        "sha256": "d227bd0639cdc5d80a065f3aae3b7f12691e6111428c877922697d7f55f10702"
+      },
+      "proposedLicenseName": "Nuvoton Proprietary"
     },
     {
-      "id": "artifact:fa4361f326707722d8f8053a7d8aedf6063b800864635ed0201ef0160593d921:6dd0d472170e5ddc",
+      "id": "artifact:33dfa206319d0da55862a21e7c8e1c5f5e58cbe949071e3a1f3e84cf34313cc4:6dd0d472170e5ddc",
       "path": "SampleCode/RegBased/FMC_IAP/IAR/Release/Exe/fmc_ld_iap.bin",
-      "sha256": "fa4361f326707722d8f8053a7d8aedf6063b800864635ed0201ef0160593d921",
-      "binding": "SHA-256: fa4361f326707722d8f8053a7d8aedf6063b800864635ed0201ef0160593d921",
-      "componentRef": "artifact:fa4361f326707722d8f8053a7d8aedf6063b800864635ed0201ef0160593d921:6dd0d472170e5ddc",
+      "sha256": "33dfa206319d0da55862a21e7c8e1c5f5e58cbe949071e3a1f3e84cf34313cc4",
+      "binding": "SHA-256: 33dfa206319d0da55862a21e7c8e1c5f5e58cbe949071e3a1f3e84cf34313cc4",
+      "componentRef": "artifact:33dfa206319d0da55862a21e7c8e1c5f5e58cbe949071e3a1f3e84cf34313cc4:6dd0d472170e5ddc",
       "supplier": {
         "name": "Nuvoton Technology Corp.",
         "url": [
@@ -2702,15 +2037,13 @@
       },
       "license": "NOASSERTION",
       "status": "unresolved",
-      "observedLicenseClaims": [
-        "LicenseRef-Nuvoton-Proprietary"
-      ],
+      "observedLicenseClaims": [],
       "formalRecordIds": [],
       "formalEvidence": [],
       "blockerIds": [
         "LIC-01"
       ],
-      "requiredEvidenceOrDecision": "Authoritative legal confirmation and hash-bound license evidence for the existing proprietary claim at this exact path and SHA-256.",
+      "requiredEvidenceOrDecision": "Review source, linked runtime components and redistribution terms; the user confirmed the flashed file hash, but individual test coverage was not established.",
       "evidenceFile": "Document/SBOM/evidence/binary-license-database.json",
       "projection": {
         "bsps": [
@@ -2722,14 +2055,33 @@
       },
       "evidence": {
         "evidenceFile": "Document/SBOM/evidence/binary-license-database.json"
-      }
+      },
+      "historicalBaselineLicenseClaims": {
+        "sha256": "fa4361f326707722d8f8053a7d8aedf6063b800864635ed0201ef0160593d921",
+        "claims": [
+          "LicenseRef-Nuvoton-Proprietary"
+        ]
+      },
+      "buildEvidence": {
+        "path": "Document/SBOM/evidence/fmc-iap-rebuild-evidence.json",
+        "sha256": "13cafbe5d2ccc07255c29208fdedffad960b0a38ac6adbfe698f1a6d12196b85"
+      },
+      "hardwareEvidence": {
+        "path": "Document/SBOM/evidence/fmc-iap-hardware-test-report.json",
+        "sha256": "8afd8800604eb6af2bd5046e6f4c6c8914df888de317228b629511768a083884"
+      },
+      "licenseInvestigation": {
+        "path": "Document/SBOM/evidence/fmc-iap-license-investigation.md",
+        "sha256": "d227bd0639cdc5d80a065f3aae3b7f12691e6111428c877922697d7f55f10702"
+      },
+      "proposedLicenseName": "Nuvoton Proprietary"
     },
     {
-      "id": "artifact:46c736165ed4d4fd8ed429e4a61434e7d3a87b517746e33c070894a210010680:cf7b4ae79b3290df",
+      "id": "artifact:84d9ee72a1e9899724d2dfbc4940b29fd587e38219ec44b4eb35333b653fcae9:cf7b4ae79b3290df",
       "path": "SampleCode/RegBased/FMC_IAP/KEIL/Obj/fmc_ld_iap.bin",
-      "sha256": "46c736165ed4d4fd8ed429e4a61434e7d3a87b517746e33c070894a210010680",
-      "binding": "SHA-256: 46c736165ed4d4fd8ed429e4a61434e7d3a87b517746e33c070894a210010680",
-      "componentRef": "artifact:46c736165ed4d4fd8ed429e4a61434e7d3a87b517746e33c070894a210010680:cf7b4ae79b3290df",
+      "sha256": "84d9ee72a1e9899724d2dfbc4940b29fd587e38219ec44b4eb35333b653fcae9",
+      "binding": "SHA-256: 84d9ee72a1e9899724d2dfbc4940b29fd587e38219ec44b4eb35333b653fcae9",
+      "componentRef": "artifact:84d9ee72a1e9899724d2dfbc4940b29fd587e38219ec44b4eb35333b653fcae9:cf7b4ae79b3290df",
       "supplier": {
         "name": "Nuvoton Technology Corp.",
         "url": [
@@ -2738,15 +2090,13 @@
       },
       "license": "NOASSERTION",
       "status": "unresolved",
-      "observedLicenseClaims": [
-        "LicenseRef-Nuvoton-Proprietary"
-      ],
+      "observedLicenseClaims": [],
       "formalRecordIds": [],
       "formalEvidence": [],
       "blockerIds": [
         "LIC-01"
       ],
-      "requiredEvidenceOrDecision": "Authoritative legal confirmation and hash-bound license evidence for the existing proprietary claim at this exact path and SHA-256.",
+      "requiredEvidenceOrDecision": "Review source, linked runtime components and redistribution terms; the user reports all-model hardware tests passed and confirmed the flashed file hash. Test procedures and individual per-artifact results were not supplied.",
       "evidenceFile": "Document/SBOM/evidence/binary-license-database.json",
       "projection": {
         "bsps": [
@@ -2758,14 +2108,33 @@
       },
       "evidence": {
         "evidenceFile": "Document/SBOM/evidence/binary-license-database.json"
-      }
+      },
+      "historicalBaselineLicenseClaims": {
+        "sha256": "46c736165ed4d4fd8ed429e4a61434e7d3a87b517746e33c070894a210010680",
+        "claims": [
+          "LicenseRef-Nuvoton-Proprietary"
+        ]
+      },
+      "buildEvidence": {
+        "path": "Document/SBOM/evidence/fmc-iap-size-optimization-evidence.json",
+        "sha256": "b3561c4c3d1c808d38621d27ed8ce82fd7d471c73ec583daa605c919111a9ca4"
+      },
+      "hardwareEvidence": {
+        "path": "Document/SBOM/evidence/fmc-iap-hardware-test-report.json",
+        "sha256": "8afd8800604eb6af2bd5046e6f4c6c8914df888de317228b629511768a083884"
+      },
+      "licenseInvestigation": {
+        "path": "Document/SBOM/evidence/fmc-iap-license-investigation.md",
+        "sha256": "d227bd0639cdc5d80a065f3aae3b7f12691e6111428c877922697d7f55f10702"
+      },
+      "proposedLicenseName": "Nuvoton Proprietary"
     },
     {
-      "id": "artifact:726eaa199f94191253b45a87cb6f8d40ff2584b7d859e54cdcca9d96f2eaabd5:01998727f43c6508",
+      "id": "artifact:29c0b2e2c74bb4ab27bd450364e09ae06dcd6194d59bd77e7153904ad47c1880:01998727f43c6508",
       "path": "SampleCode/RegBased/FMC_IAP/VSCode/bin/fmc_ld_iap.bin",
-      "sha256": "726eaa199f94191253b45a87cb6f8d40ff2584b7d859e54cdcca9d96f2eaabd5",
-      "binding": "SHA-256: 726eaa199f94191253b45a87cb6f8d40ff2584b7d859e54cdcca9d96f2eaabd5",
-      "componentRef": "artifact:726eaa199f94191253b45a87cb6f8d40ff2584b7d859e54cdcca9d96f2eaabd5:01998727f43c6508",
+      "sha256": "29c0b2e2c74bb4ab27bd450364e09ae06dcd6194d59bd77e7153904ad47c1880",
+      "binding": "SHA-256: 29c0b2e2c74bb4ab27bd450364e09ae06dcd6194d59bd77e7153904ad47c1880",
+      "componentRef": "artifact:29c0b2e2c74bb4ab27bd450364e09ae06dcd6194d59bd77e7153904ad47c1880:01998727f43c6508",
       "supplier": {
         "name": "Nuvoton Technology Corp.",
         "url": [
@@ -2774,15 +2143,13 @@
       },
       "license": "NOASSERTION",
       "status": "unresolved",
-      "observedLicenseClaims": [
-        "LicenseRef-Nuvoton-Proprietary"
-      ],
+      "observedLicenseClaims": [],
       "formalRecordIds": [],
       "formalEvidence": [],
       "blockerIds": [
         "LIC-01"
       ],
-      "requiredEvidenceOrDecision": "Authoritative legal confirmation and hash-bound license evidence for the existing proprietary claim at this exact path and SHA-256.",
+      "requiredEvidenceOrDecision": "Review source, linked runtime components and redistribution terms; the user confirmed the flashed file hash, but individual test coverage was not established.",
       "evidenceFile": "Document/SBOM/evidence/binary-license-database.json",
       "projection": {
         "bsps": [
@@ -2794,14 +2161,33 @@
       },
       "evidence": {
         "evidenceFile": "Document/SBOM/evidence/binary-license-database.json"
-      }
+      },
+      "historicalBaselineLicenseClaims": {
+        "sha256": "726eaa199f94191253b45a87cb6f8d40ff2584b7d859e54cdcca9d96f2eaabd5",
+        "claims": [
+          "LicenseRef-Nuvoton-Proprietary"
+        ]
+      },
+      "buildEvidence": {
+        "path": "Document/SBOM/evidence/fmc-iap-rebuild-evidence.json",
+        "sha256": "13cafbe5d2ccc07255c29208fdedffad960b0a38ac6adbfe698f1a6d12196b85"
+      },
+      "hardwareEvidence": {
+        "path": "Document/SBOM/evidence/fmc-iap-hardware-test-report.json",
+        "sha256": "8afd8800604eb6af2bd5046e6f4c6c8914df888de317228b629511768a083884"
+      },
+      "licenseInvestigation": {
+        "path": "Document/SBOM/evidence/fmc-iap-license-investigation.md",
+        "sha256": "d227bd0639cdc5d80a065f3aae3b7f12691e6111428c877922697d7f55f10702"
+      },
+      "proposedLicenseName": "Nuvoton Proprietary"
     },
     {
-      "id": "artifact:bb056b9cee85710524e8ba420b7ad468343404fca0e918f76c7108321d237dff:7ea1a3a7b552965e",
+      "id": "artifact:4f2062007e86f79bf1808cdbcf6e6a4a7fb13800cdf9025611a44f7a5b79c087:7ea1a3a7b552965e",
       "path": "SampleCode/StdDriver/FMC_IAP/GCC/LDROM_iap/LDROM_iap.bin",
-      "sha256": "bb056b9cee85710524e8ba420b7ad468343404fca0e918f76c7108321d237dff",
-      "binding": "SHA-256: bb056b9cee85710524e8ba420b7ad468343404fca0e918f76c7108321d237dff",
-      "componentRef": "artifact:bb056b9cee85710524e8ba420b7ad468343404fca0e918f76c7108321d237dff:7ea1a3a7b552965e",
+      "sha256": "4f2062007e86f79bf1808cdbcf6e6a4a7fb13800cdf9025611a44f7a5b79c087",
+      "binding": "SHA-256: 4f2062007e86f79bf1808cdbcf6e6a4a7fb13800cdf9025611a44f7a5b79c087",
+      "componentRef": "artifact:4f2062007e86f79bf1808cdbcf6e6a4a7fb13800cdf9025611a44f7a5b79c087:7ea1a3a7b552965e",
       "supplier": {
         "name": "Nuvoton Technology Corp.",
         "url": [
@@ -2810,15 +2196,13 @@
       },
       "license": "NOASSERTION",
       "status": "unresolved",
-      "observedLicenseClaims": [
-        "LicenseRef-Nuvoton-Proprietary"
-      ],
+      "observedLicenseClaims": [],
       "formalRecordIds": [],
       "formalEvidence": [],
       "blockerIds": [
         "LIC-01"
       ],
-      "requiredEvidenceOrDecision": "Authoritative legal confirmation and hash-bound license evidence for the existing proprietary claim at this exact path and SHA-256.",
+      "requiredEvidenceOrDecision": "Review source, linked runtime components and redistribution terms; the user confirmed the flashed file hash, but individual test coverage was not established.",
       "evidenceFile": "Document/SBOM/evidence/binary-license-database.json",
       "projection": {
         "bsps": [
@@ -2830,14 +2214,33 @@
       },
       "evidence": {
         "evidenceFile": "Document/SBOM/evidence/binary-license-database.json"
-      }
+      },
+      "historicalBaselineLicenseClaims": {
+        "sha256": "bb056b9cee85710524e8ba420b7ad468343404fca0e918f76c7108321d237dff",
+        "claims": [
+          "LicenseRef-Nuvoton-Proprietary"
+        ]
+      },
+      "buildEvidence": {
+        "path": "Document/SBOM/evidence/fmc-iap-rebuild-evidence.json",
+        "sha256": "13cafbe5d2ccc07255c29208fdedffad960b0a38ac6adbfe698f1a6d12196b85"
+      },
+      "hardwareEvidence": {
+        "path": "Document/SBOM/evidence/fmc-iap-hardware-test-report.json",
+        "sha256": "8afd8800604eb6af2bd5046e6f4c6c8914df888de317228b629511768a083884"
+      },
+      "licenseInvestigation": {
+        "path": "Document/SBOM/evidence/fmc-iap-license-investigation.md",
+        "sha256": "d227bd0639cdc5d80a065f3aae3b7f12691e6111428c877922697d7f55f10702"
+      },
+      "proposedLicenseName": "Nuvoton Proprietary"
     },
     {
-      "id": "artifact:2f751d0c83e8df2ae043469adc5846a7019ce04fae2ad62f162a7c1eac1b5143:0e0a1c77a5b88463",
+      "id": "artifact:538ca33feacb989637a1fe6b4cbce51331d85a63d9196ff4c199441d68bf971b:0e0a1c77a5b88463",
       "path": "SampleCode/StdDriver/FMC_IAP/IAR/Release/Exe/fmc_ld_iap.bin",
-      "sha256": "2f751d0c83e8df2ae043469adc5846a7019ce04fae2ad62f162a7c1eac1b5143",
-      "binding": "SHA-256: 2f751d0c83e8df2ae043469adc5846a7019ce04fae2ad62f162a7c1eac1b5143",
-      "componentRef": "artifact:2f751d0c83e8df2ae043469adc5846a7019ce04fae2ad62f162a7c1eac1b5143:0e0a1c77a5b88463",
+      "sha256": "538ca33feacb989637a1fe6b4cbce51331d85a63d9196ff4c199441d68bf971b",
+      "binding": "SHA-256: 538ca33feacb989637a1fe6b4cbce51331d85a63d9196ff4c199441d68bf971b",
+      "componentRef": "artifact:538ca33feacb989637a1fe6b4cbce51331d85a63d9196ff4c199441d68bf971b:0e0a1c77a5b88463",
       "supplier": {
         "name": "Nuvoton Technology Corp.",
         "url": [
@@ -2846,15 +2249,13 @@
       },
       "license": "NOASSERTION",
       "status": "unresolved",
-      "observedLicenseClaims": [
-        "LicenseRef-Nuvoton-Proprietary"
-      ],
+      "observedLicenseClaims": [],
       "formalRecordIds": [],
       "formalEvidence": [],
       "blockerIds": [
         "LIC-01"
       ],
-      "requiredEvidenceOrDecision": "Authoritative legal confirmation and hash-bound license evidence for the existing proprietary claim at this exact path and SHA-256.",
+      "requiredEvidenceOrDecision": "Review source, linked runtime components and redistribution terms; the user confirmed the flashed file hash, but individual test coverage was not established.",
       "evidenceFile": "Document/SBOM/evidence/binary-license-database.json",
       "projection": {
         "bsps": [
@@ -2866,14 +2267,33 @@
       },
       "evidence": {
         "evidenceFile": "Document/SBOM/evidence/binary-license-database.json"
-      }
+      },
+      "historicalBaselineLicenseClaims": {
+        "sha256": "2f751d0c83e8df2ae043469adc5846a7019ce04fae2ad62f162a7c1eac1b5143",
+        "claims": [
+          "LicenseRef-Nuvoton-Proprietary"
+        ]
+      },
+      "buildEvidence": {
+        "path": "Document/SBOM/evidence/fmc-iap-rebuild-evidence.json",
+        "sha256": "13cafbe5d2ccc07255c29208fdedffad960b0a38ac6adbfe698f1a6d12196b85"
+      },
+      "hardwareEvidence": {
+        "path": "Document/SBOM/evidence/fmc-iap-hardware-test-report.json",
+        "sha256": "8afd8800604eb6af2bd5046e6f4c6c8914df888de317228b629511768a083884"
+      },
+      "licenseInvestigation": {
+        "path": "Document/SBOM/evidence/fmc-iap-license-investigation.md",
+        "sha256": "d227bd0639cdc5d80a065f3aae3b7f12691e6111428c877922697d7f55f10702"
+      },
+      "proposedLicenseName": "Nuvoton Proprietary"
     },
     {
-      "id": "artifact:4a9413d733072411dfb2ba6912b21ae7a915953b5efff0232a4931f8b1f01378:225fdbd165d55663",
+      "id": "artifact:56f06ee8e6fcf27df8315f7e9bc79809df108333b05c9ca8a5db7556110adb21:225fdbd165d55663",
       "path": "SampleCode/StdDriver/FMC_IAP/KEIL/Obj/fmc_ld_iap.bin",
-      "sha256": "4a9413d733072411dfb2ba6912b21ae7a915953b5efff0232a4931f8b1f01378",
-      "binding": "SHA-256: 4a9413d733072411dfb2ba6912b21ae7a915953b5efff0232a4931f8b1f01378",
-      "componentRef": "artifact:4a9413d733072411dfb2ba6912b21ae7a915953b5efff0232a4931f8b1f01378:225fdbd165d55663",
+      "sha256": "56f06ee8e6fcf27df8315f7e9bc79809df108333b05c9ca8a5db7556110adb21",
+      "binding": "SHA-256: 56f06ee8e6fcf27df8315f7e9bc79809df108333b05c9ca8a5db7556110adb21",
+      "componentRef": "artifact:56f06ee8e6fcf27df8315f7e9bc79809df108333b05c9ca8a5db7556110adb21:225fdbd165d55663",
       "supplier": {
         "name": "Nuvoton Technology Corp.",
         "url": [
@@ -2882,15 +2302,13 @@
       },
       "license": "NOASSERTION",
       "status": "unresolved",
-      "observedLicenseClaims": [
-        "LicenseRef-Nuvoton-Proprietary"
-      ],
+      "observedLicenseClaims": [],
       "formalRecordIds": [],
       "formalEvidence": [],
       "blockerIds": [
         "LIC-01"
       ],
-      "requiredEvidenceOrDecision": "Authoritative legal confirmation and hash-bound license evidence for the existing proprietary claim at this exact path and SHA-256.",
+      "requiredEvidenceOrDecision": "Review source, linked runtime components and redistribution terms; the user reports all-model hardware tests passed and confirmed the flashed file hash. Test procedures and individual per-artifact results were not supplied.",
       "evidenceFile": "Document/SBOM/evidence/binary-license-database.json",
       "projection": {
         "bsps": [
@@ -2902,14 +2320,33 @@
       },
       "evidence": {
         "evidenceFile": "Document/SBOM/evidence/binary-license-database.json"
-      }
+      },
+      "historicalBaselineLicenseClaims": {
+        "sha256": "4a9413d733072411dfb2ba6912b21ae7a915953b5efff0232a4931f8b1f01378",
+        "claims": [
+          "LicenseRef-Nuvoton-Proprietary"
+        ]
+      },
+      "buildEvidence": {
+        "path": "Document/SBOM/evidence/fmc-iap-size-optimization-evidence.json",
+        "sha256": "b3561c4c3d1c808d38621d27ed8ce82fd7d471c73ec583daa605c919111a9ca4"
+      },
+      "hardwareEvidence": {
+        "path": "Document/SBOM/evidence/fmc-iap-hardware-test-report.json",
+        "sha256": "8afd8800604eb6af2bd5046e6f4c6c8914df888de317228b629511768a083884"
+      },
+      "licenseInvestigation": {
+        "path": "Document/SBOM/evidence/fmc-iap-license-investigation.md",
+        "sha256": "d227bd0639cdc5d80a065f3aae3b7f12691e6111428c877922697d7f55f10702"
+      },
+      "proposedLicenseName": "Nuvoton Proprietary"
     },
     {
-      "id": "artifact:d9ff54c942c27dfbb19f5a0e0397dc5071001384c86487dd218d363774df2209:336273ad62227882",
+      "id": "artifact:4f2062007e86f79bf1808cdbcf6e6a4a7fb13800cdf9025611a44f7a5b79c087:336273ad62227882",
       "path": "SampleCode/StdDriver/FMC_IAP/VSCode/bin/fmc_ld_iap.bin",
-      "sha256": "d9ff54c942c27dfbb19f5a0e0397dc5071001384c86487dd218d363774df2209",
-      "binding": "SHA-256: d9ff54c942c27dfbb19f5a0e0397dc5071001384c86487dd218d363774df2209",
-      "componentRef": "artifact:d9ff54c942c27dfbb19f5a0e0397dc5071001384c86487dd218d363774df2209:336273ad62227882",
+      "sha256": "4f2062007e86f79bf1808cdbcf6e6a4a7fb13800cdf9025611a44f7a5b79c087",
+      "binding": "SHA-256: 4f2062007e86f79bf1808cdbcf6e6a4a7fb13800cdf9025611a44f7a5b79c087",
+      "componentRef": "artifact:4f2062007e86f79bf1808cdbcf6e6a4a7fb13800cdf9025611a44f7a5b79c087:336273ad62227882",
       "supplier": {
         "name": "Nuvoton Technology Corp.",
         "url": [
@@ -2918,15 +2355,13 @@
       },
       "license": "NOASSERTION",
       "status": "unresolved",
-      "observedLicenseClaims": [
-        "LicenseRef-Nuvoton-Proprietary"
-      ],
+      "observedLicenseClaims": [],
       "formalRecordIds": [],
       "formalEvidence": [],
       "blockerIds": [
         "LIC-01"
       ],
-      "requiredEvidenceOrDecision": "Authoritative legal confirmation and hash-bound license evidence for the existing proprietary claim at this exact path and SHA-256.",
+      "requiredEvidenceOrDecision": "Review source, linked runtime components and redistribution terms; the user reports all-model hardware tests passed and confirmed the flashed file hash. Test procedures and individual per-artifact results were not supplied.",
       "evidenceFile": "Document/SBOM/evidence/binary-license-database.json",
       "projection": {
         "bsps": [
@@ -2938,7 +2373,26 @@
       },
       "evidence": {
         "evidenceFile": "Document/SBOM/evidence/binary-license-database.json"
-      }
+      },
+      "historicalBaselineLicenseClaims": {
+        "sha256": "d9ff54c942c27dfbb19f5a0e0397dc5071001384c86487dd218d363774df2209",
+        "claims": [
+          "LicenseRef-Nuvoton-Proprietary"
+        ]
+      },
+      "buildEvidence": {
+        "path": "Document/SBOM/evidence/fmc-iap-size-optimization-evidence.json",
+        "sha256": "b3561c4c3d1c808d38621d27ed8ce82fd7d471c73ec583daa605c919111a9ca4"
+      },
+      "hardwareEvidence": {
+        "path": "Document/SBOM/evidence/fmc-iap-hardware-test-report.json",
+        "sha256": "8afd8800604eb6af2bd5046e6f4c6c8914df888de317228b629511768a083884"
+      },
+      "licenseInvestigation": {
+        "path": "Document/SBOM/evidence/fmc-iap-license-investigation.md",
+        "sha256": "d227bd0639cdc5d80a065f3aae3b7f12691e6111428c877922697d7f55f10702"
+      },
+      "proposedLicenseName": "Nuvoton Proprietary"
     },
     {
       "id": "artifact:7a1f198b1d9799e16cd28a6954624520227c057485708b9638ac6bc43bf41eca:15f3b042f35ad381",
@@ -3110,11 +2564,11 @@
       }
     },
     {
-      "id": "artifact:c52ff1835d5fe3d7912212ba1fa6910e4a5cf382a9f2f8a9054d0976e33f4fda:0fa884fae9839441",
+      "id": "artifact:b6cce61a29d169b2ef1549edc4963e5a08e5e5c7386bd4f69ceb8d8e0e98ce68:0fa884fae9839441",
       "path": "SampleCode/StdDriver/USBD_VCOM_And_HID_Keyboard/Windows Driver/NuvotonCDC.inf",
-      "sha256": "c52ff1835d5fe3d7912212ba1fa6910e4a5cf382a9f2f8a9054d0976e33f4fda",
-      "binding": "SHA-256: c52ff1835d5fe3d7912212ba1fa6910e4a5cf382a9f2f8a9054d0976e33f4fda",
-      "componentRef": "artifact:c52ff1835d5fe3d7912212ba1fa6910e4a5cf382a9f2f8a9054d0976e33f4fda:0fa884fae9839441",
+      "sha256": "b6cce61a29d169b2ef1549edc4963e5a08e5e5c7386bd4f69ceb8d8e0e98ce68",
+      "binding": "SHA-256: b6cce61a29d169b2ef1549edc4963e5a08e5e5c7386bd4f69ceb8d8e0e98ce68",
+      "componentRef": "artifact:b6cce61a29d169b2ef1549edc4963e5a08e5e5c7386bd4f69ceb8d8e0e98ce68:0fa884fae9839441",
       "supplier": null,
       "license": "NOASSERTION",
       "status": "unresolved",
@@ -3139,11 +2593,11 @@
       }
     },
     {
-      "id": "artifact:9302b17c38a256538eab064a898a6a8dd862f15c8ab7dae022a6426ba1741f88:771e010d269de26b",
+      "id": "artifact:bd9de867084d3c382e04778583d78d752584307eaf9532d02a8f3eb66f74bd6c:771e010d269de26b",
       "path": "SampleCode/StdDriver/USBD_VCOM_And_HID_Transfer/Windows Driver/NuvotonCDC.inf",
-      "sha256": "9302b17c38a256538eab064a898a6a8dd862f15c8ab7dae022a6426ba1741f88",
-      "binding": "SHA-256: 9302b17c38a256538eab064a898a6a8dd862f15c8ab7dae022a6426ba1741f88",
-      "componentRef": "artifact:9302b17c38a256538eab064a898a6a8dd862f15c8ab7dae022a6426ba1741f88:771e010d269de26b",
+      "sha256": "bd9de867084d3c382e04778583d78d752584307eaf9532d02a8f3eb66f74bd6c",
+      "binding": "SHA-256: bd9de867084d3c382e04778583d78d752584307eaf9532d02a8f3eb66f74bd6c",
+      "componentRef": "artifact:bd9de867084d3c382e04778583d78d752584307eaf9532d02a8f3eb66f74bd6c:771e010d269de26b",
       "supplier": null,
       "license": "NOASSERTION",
       "status": "unresolved",
@@ -3197,11 +2651,11 @@
       }
     },
     {
-      "id": "artifact:e24005a5831b442af34eb82caed6a141707a9a307c7f54317389ff97d24e34fb:6dac6fea35a98ebd",
+      "id": "artifact:9bb5fbfb3a36bd9e012b60535a5438f2473567ace6613be7af6e9806cad6df25:6dac6fea35a98ebd",
       "path": "SampleCode/StdDriver/USBD_VCOM_And_Mass_Storage/Windows Driver/NuvotonCDC.inf",
-      "sha256": "e24005a5831b442af34eb82caed6a141707a9a307c7f54317389ff97d24e34fb",
-      "binding": "SHA-256: e24005a5831b442af34eb82caed6a141707a9a307c7f54317389ff97d24e34fb",
-      "componentRef": "artifact:e24005a5831b442af34eb82caed6a141707a9a307c7f54317389ff97d24e34fb:6dac6fea35a98ebd",
+      "sha256": "9bb5fbfb3a36bd9e012b60535a5438f2473567ace6613be7af6e9806cad6df25",
+      "binding": "SHA-256: 9bb5fbfb3a36bd9e012b60535a5438f2473567ace6613be7af6e9806cad6df25",
+      "componentRef": "artifact:9bb5fbfb3a36bd9e012b60535a5438f2473567ace6613be7af6e9806cad6df25:6dac6fea35a98ebd",
       "supplier": null,
       "license": "NOASSERTION",
       "status": "unresolved",
@@ -3284,11 +2738,11 @@
       }
     },
     {
-      "id": "artifact:764d66cb75baccfab34a85783cd00d81fb82683a23268c4c62f269dd02db1927:d48f6c8ef0e968f5",
+      "id": "artifact:7f8f1004c4ff8a18eddf70c8cc2bcd36185dddea968be833006e513a68d72d13:d48f6c8ef0e968f5",
       "path": "SampleCode/StdDriver/USBD_VCOM_DualPort/Windows Driver/Nuvoton_DUAL_CDC0.inf",
-      "sha256": "764d66cb75baccfab34a85783cd00d81fb82683a23268c4c62f269dd02db1927",
-      "binding": "SHA-256: 764d66cb75baccfab34a85783cd00d81fb82683a23268c4c62f269dd02db1927",
-      "componentRef": "artifact:764d66cb75baccfab34a85783cd00d81fb82683a23268c4c62f269dd02db1927:d48f6c8ef0e968f5",
+      "sha256": "7f8f1004c4ff8a18eddf70c8cc2bcd36185dddea968be833006e513a68d72d13",
+      "binding": "SHA-256: 7f8f1004c4ff8a18eddf70c8cc2bcd36185dddea968be833006e513a68d72d13",
+      "componentRef": "artifact:7f8f1004c4ff8a18eddf70c8cc2bcd36185dddea968be833006e513a68d72d13:d48f6c8ef0e968f5",
       "supplier": null,
       "license": "NOASSERTION",
       "status": "unresolved",
@@ -3313,11 +2767,11 @@
       }
     },
     {
-      "id": "artifact:7b81c10c81dead4c1e2b1226f6ab378887aea5e58a56f33941008a0ee693371b:ff9e5b938c467588",
+      "id": "artifact:13b95a7812ad24ee9f66a559aa449e4e640096a9f6838ed1f6c359a36bf8049c:ff9e5b938c467588",
       "path": "SampleCode/StdDriver/USBD_VCOM_DualPort/Windows Driver/Nuvoton_DUAL_CDC1.inf",
-      "sha256": "7b81c10c81dead4c1e2b1226f6ab378887aea5e58a56f33941008a0ee693371b",
-      "binding": "SHA-256: 7b81c10c81dead4c1e2b1226f6ab378887aea5e58a56f33941008a0ee693371b",
-      "componentRef": "artifact:7b81c10c81dead4c1e2b1226f6ab378887aea5e58a56f33941008a0ee693371b:ff9e5b938c467588",
+      "sha256": "13b95a7812ad24ee9f66a559aa449e4e640096a9f6838ed1f6c359a36bf8049c",
+      "binding": "SHA-256: 13b95a7812ad24ee9f66a559aa449e4e640096a9f6838ed1f6c359a36bf8049c",
+      "componentRef": "artifact:13b95a7812ad24ee9f66a559aa449e4e640096a9f6838ed1f6c359a36bf8049c:ff9e5b938c467588",
       "supplier": null,
       "license": "NOASSERTION",
       "status": "unresolved",
@@ -3371,11 +2825,11 @@
       }
     },
     {
-      "id": "artifact:9039ff5dc29a10ce09c78a33a994f3fb499ae8890b6d8d930e25905982608628:9e592c992b33fd33",
+      "id": "artifact:cda4cea4c922c19d5d9429fe3802efd5b5f8491b75b662a909c476defa72049d:9e592c992b33fd33",
       "path": "SampleCode/StdDriver/USBD_VCOM_SerialEmulator/Windows Driver/NuvotonCDC.inf",
-      "sha256": "9039ff5dc29a10ce09c78a33a994f3fb499ae8890b6d8d930e25905982608628",
-      "binding": "SHA-256: 9039ff5dc29a10ce09c78a33a994f3fb499ae8890b6d8d930e25905982608628",
-      "componentRef": "artifact:9039ff5dc29a10ce09c78a33a994f3fb499ae8890b6d8d930e25905982608628:9e592c992b33fd33",
+      "sha256": "cda4cea4c922c19d5d9429fe3802efd5b5f8491b75b662a909c476defa72049d",
+      "binding": "SHA-256: cda4cea4c922c19d5d9429fe3802efd5b5f8491b75b662a909c476defa72049d",
+      "componentRef": "artifact:cda4cea4c922c19d5d9429fe3802efd5b5f8491b75b662a909c476defa72049d:9e592c992b33fd33",
       "supplier": null,
       "license": "NOASSERTION",
       "status": "unresolved",
@@ -3386,125 +2840,6 @@
         "LIC-01"
       ],
       "requiredEvidenceOrDecision": "Hash-bound license and supplier decision for this driver package artifact; embedded copyright or a generic LGPL notice is not sufficient to select exact terms.",
-      "evidenceFile": "Document/SBOM/evidence/binary-license-database.json",
-      "projection": {
-        "bsps": [
-          "M031BSP"
-        ],
-        "releases": [
-          "V3.07.000-71-g4dc3d5af"
-        ]
-      },
-      "evidence": {
-        "evidenceFile": "Document/SBOM/evidence/binary-license-database.json"
-      }
-    },
-    {
-      "id": "artifact:261a4b82b19e68ae7e2bed31b191ce016aa3219a4fdda2a3b2c63e220421987a:903ea295e7f25a4d",
-      "path": "Tool/BLE/Android/NuBLE_v2.2.13-210728.apk",
-      "sha256": "261a4b82b19e68ae7e2bed31b191ce016aa3219a4fdda2a3b2c63e220421987a",
-      "binding": "SHA-256: 261a4b82b19e68ae7e2bed31b191ce016aa3219a4fdda2a3b2c63e220421987a",
-      "componentRef": "artifact:261a4b82b19e68ae7e2bed31b191ce016aa3219a4fdda2a3b2c63e220421987a:903ea295e7f25a4d",
-      "supplier": {
-        "name": "Nuvoton Technology Corporation"
-      },
-      "license": "NOASSERTION",
-      "status": "unresolved",
-      "observedLicenseClaims": [
-        "LicenseRef-Nuvoton-Proprietary"
-      ],
-      "formalRecordIds": [],
-      "formalEvidence": [],
-      "blockerIds": [
-        "EVID-01"
-      ],
-      "requiredEvidenceOrDecision": "Resolvable hash-bound Nuvoton license evidence for the exact APK.",
-      "evidenceFile": "Document/SBOM/evidence/binary-license-database.json",
-      "projection": {
-        "bsps": [
-          "M031BSP"
-        ],
-        "releases": [
-          "V3.07.000-71-g4dc3d5af"
-        ]
-      },
-      "evidence": {
-        "evidenceFile": "Document/SBOM/evidence/binary-license-database.json"
-      }
-    },
-    {
-      "id": "artifact:d00ad71a871c4e0838761f0ba4b976a7bba1ff7f7d006e513a62e74f17dadd44:df658793e1d20e85",
-      "path": "Tool/BLE/BLE_DTM_Lab_Test_Tool_v1.6B.exe",
-      "sha256": "d00ad71a871c4e0838761f0ba4b976a7bba1ff7f7d006e513a62e74f17dadd44",
-      "binding": "SHA-256: d00ad71a871c4e0838761f0ba4b976a7bba1ff7f7d006e513a62e74f17dadd44",
-      "componentRef": "artifact:d00ad71a871c4e0838761f0ba4b976a7bba1ff7f7d006e513a62e74f17dadd44:df658793e1d20e85",
-      "supplier": {
-        "name": "Nuvoton Technology Corp."
-      },
-      "license": "Apache-2.0",
-      "status": "identified-from-formal-hash-bound-evidence",
-      "observedLicenseClaims": [
-        "Apache-2.0",
-        "LicenseRef-Nuvoton-Proprietary"
-      ],
-      "formalRecordIds": [
-        "tool-ble-dtm-lab-test-tool-exe-sha256-d00ad71a"
-      ],
-      "formalEvidence": [
-        {
-          "formalRecordId": "tool-ble-dtm-lab-test-tool-exe-sha256-d00ad71a",
-          "sourceEvidencePath": "license-evidence/tool-ble-dtm-lab-test-tool-exe.md",
-          "sourceEvidenceSha256": "1549b1d1c219ed88aafa45e848a16c4cf45aa2e8e314eec446ac4bca40245893",
-          "reviewedBy": "Product Security",
-          "reviewDate": "2026-08-28",
-          "confidence": "medium"
-        }
-      ],
-      "blockerIds": [],
-      "requiredEvidenceOrDecision": null,
-      "evidenceFile": "Document/SBOM/evidence/binary-license-database.json",
-      "projection": {
-        "bsps": [
-          "M031BSP"
-        ],
-        "releases": [
-          "V3.07.000-71-g4dc3d5af"
-        ]
-      },
-      "evidence": {
-        "evidenceFile": "Document/SBOM/evidence/binary-license-database.json"
-      }
-    },
-    {
-      "id": "artifact:51a18e92a4e8cc77624fd917bddca59bdebb8b6aa369e73482d6376b4935b0c4:8a410d2341ad85c4",
-      "path": "Tool/BLE/FOTA_Tool_v0.0.3_210423.exe",
-      "sha256": "51a18e92a4e8cc77624fd917bddca59bdebb8b6aa369e73482d6376b4935b0c4",
-      "binding": "SHA-256: 51a18e92a4e8cc77624fd917bddca59bdebb8b6aa369e73482d6376b4935b0c4",
-      "componentRef": "artifact:51a18e92a4e8cc77624fd917bddca59bdebb8b6aa369e73482d6376b4935b0c4:8a410d2341ad85c4",
-      "supplier": {
-        "name": "Nuvoton Technology Corp."
-      },
-      "license": "Apache-2.0",
-      "status": "identified-from-formal-hash-bound-evidence",
-      "observedLicenseClaims": [
-        "Apache-2.0",
-        "LicenseRef-Nuvoton-Proprietary"
-      ],
-      "formalRecordIds": [
-        "tool-ble-fota-tool-exe-sha256-51a18e92"
-      ],
-      "formalEvidence": [
-        {
-          "formalRecordId": "tool-ble-fota-tool-exe-sha256-51a18e92",
-          "sourceEvidencePath": "license-evidence/tool-ble-fota-tool-exe.md",
-          "sourceEvidenceSha256": "b7d4bac335770f8266abfe409c0826130ed987a8d18c68768b531de3fd0b693f",
-          "reviewedBy": "Product Security",
-          "reviewDate": "2026-08-28",
-          "confidence": "medium"
-        }
-      ],
-      "blockerIds": [],
-      "requiredEvidenceOrDecision": null,
       "evidenceFile": "Document/SBOM/evidence/binary-license-database.json",
       "projection": {
         "bsps": [

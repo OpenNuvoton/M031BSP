@@ -1,0 +1,58 @@
+{
+  "source": "User statements in conversation; not independently verified.",
+  "reportedDate": "2026-12-14",
+  "hardwareTest": {
+    "statement": "測試結果通過測試所有型號",
+    "reportedOutcome": "passed",
+    "reportedModelCoverage": "all models, as reported by user",
+    "context": "Reported following discussion of the three size-optimized FMC IAP candidates."
+  },
+  "flashedArtifactHashConfirmation": {
+    "statement": "與實際燒錄檔案相同",
+    "context": "User confirmed the eight SHA-256 values displayed from the isolated workspace matched the files actually flashed.",
+    "algorithm": "SHA-256",
+    "artifacts": [
+      {
+        "path": "SampleCode/RegBased/FMC_IAP/GCC/LDROM_iap/LDROM_iap.bin",
+        "sha256": "107484331c6395c8b5c0a066065b49c3d1c9deb67179b0ed22017a203b12cfe3",
+        "sizeBytes": 1904
+      },
+      {
+        "path": "SampleCode/RegBased/FMC_IAP/IAR/Release/Exe/fmc_ld_iap.bin",
+        "sha256": "33dfa206319d0da55862a21e7c8e1c5f5e58cbe949071e3a1f3e84cf34313cc4",
+        "sizeBytes": 1466
+      },
+      {
+        "path": "SampleCode/RegBased/FMC_IAP/KEIL/Obj/fmc_ld_iap.bin",
+        "sha256": "84d9ee72a1e9899724d2dfbc4940b29fd587e38219ec44b4eb35333b653fcae9",
+        "sizeBytes": 1260
+      },
+      {
+        "path": "SampleCode/RegBased/FMC_IAP/VSCode/bin/fmc_ld_iap.bin",
+        "sha256": "29c0b2e2c74bb4ab27bd450364e09ae06dcd6194d59bd77e7153904ad47c1880",
+        "sizeBytes": 1988
+      },
+      {
+        "path": "SampleCode/StdDriver/FMC_IAP/GCC/LDROM_iap/LDROM_iap.bin",
+        "sha256": "4f2062007e86f79bf1808cdbcf6e6a4a7fb13800cdf9025611a44f7a5b79c087",
+        "sizeBytes": 2036
+      },
+      {
+        "path": "SampleCode/StdDriver/FMC_IAP/IAR/Release/Exe/fmc_ld_iap.bin",
+        "sha256": "538ca33feacb989637a1fe6b4cbce51331d85a63d9196ff4c199441d68bf971b",
+        "sizeBytes": 1550
+      },
+      {
+        "path": "SampleCode/StdDriver/FMC_IAP/KEIL/Obj/fmc_ld_iap.bin",
+        "sha256": "56f06ee8e6fcf27df8315f7e9bc79809df108333b05c9ca8a5db7556110adb21",
+        "sizeBytes": 1352
+      },
+      {
+        "path": "SampleCode/StdDriver/FMC_IAP/VSCode/bin/fmc_ld_iap.bin",
+        "sha256": "4f2062007e86f79bf1808cdbcf6e6a4a7fb13800cdf9025611a44f7a5b79c087",
+        "sizeBytes": 2036
+      }
+    ]
+  },
+  "limitations": "The agent did not independently inspect the flashed files or device output. Test procedures and individual per-artifact results were not supplied; test coverage for each of the other five binaries is not established by the statement."
+}

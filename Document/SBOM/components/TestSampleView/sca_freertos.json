@@ -10,6 +10,7 @@
       "supplier": {
         "name": "FreeRTOS Project / Amazon"
       },
+      "cpe": "cpe:2.3:o:amazon:freertos:10.4.3:*:*:*:*:*:*:*",
       "purl": "pkg:generic/freertos-kernel@10.4.3",
       "description": "FreeRTOS Kernel included in M031 BSP test sample scope.",
       "licenses": [
@@ -58,19 +59,15 @@
         },
         {
           "name": "bsp:cpe-status",
-          "value": "known-unknown"
+          "value": "matched-nvd-dictionary-and-upstream-tag"
         },
         {
-          "name": "bsp:cpe-required-action",
-          "value": "Confirm a CPE against an authoritative maintained dictionary."
+          "name": "bsp:cpe-evidence",
+          "value": "Document/SBOM/components/TestSampleView/sca_freertos.md"
         },
         {
           "name": "bsp:scanner-coverage-status",
-          "value": "blocked-pending-identity"
-        },
-        {
-          "name": "bsp:release-blocker",
-          "value": "FREERTOS-01"
+          "value": "pending-final-scan"
         },
         {
           "name": "bsp:path",

@@ -6,6 +6,7 @@ project:
         # bin, elf, hex, lib
         type: bin
     - setup: Options for fmcapmain
+      optimize: balanced
       add-path:
         - ../../../../../Library/Device/Nuvoton/M031/Include
         - ../../../../../Library/CMSIS/Core/Include
