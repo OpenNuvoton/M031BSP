@@ -3,9 +3,9 @@
   "bomFormat": "CycloneDX",
   "specVersion": "1.6",
   "serialNumber": "urn:uuid:b01099db-9772-44a3-81e2-abf2c5ebc2f3",
-  "version": 2,
+  "version": 3,
   "metadata": {
-    "timestamp": "2026-12-13T22:12:43Z",
+    "timestamp": "2026-12-14T06:26:32Z",
     "tools": {
       "components": [
         {
@@ -152,6 +152,12 @@
     "lifecycles": [
       {
         "phase": "pre-build"
+      }
+    ],
+    "properties": [
+      {
+        "name": "bsp:signature-purpose",
+        "value": "Internal test only; not an approved release signing identity."
       }
     ]
   },
@@ -418,5 +424,16 @@
       "ref": "pkg:generic/cmsis@6.1.0?source=vendored&path=Library/CMSIS",
       "dependsOn": []
     }
-  ]
+  ],
+  "signature": {
+    "algorithm": "ES256",
+    "keyId": "M031BSP-internal-test",
+    "publicKey": {
+      "kty": "EC",
+      "crv": "P-256",
+      "x": "K5qm2IwKBj0LyPh_gOiRy4REyOjZLiQ5Q6GWYljOBuA",
+      "y": "bwPbMuGwSo0gstksq0G1UOkzXy1TlznFYAznyf_DUxo"
+    },
+    "value": "OI1epaatenBHr2xPBAK6kXRWb5pslt2TMGcWq4WS44qTF1Bzmp5SuEi2xXQ3OKxmGHSpeq8foFkAF1Zd99w9XQ"
+  }
 }

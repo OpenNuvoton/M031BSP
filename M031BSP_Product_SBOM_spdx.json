@@ -3,13 +3,13 @@
   "dataLicense": "CC0-1.0",
   "SPDXID": "SPDXRef-DOCUMENT",
   "name": "MCU Driver (SPDX conversion candidate)",
-  "documentNamespace": "https://spdx.org/spdxdocs/m031bsp-9e827d97-d780-5259-8cdb-0e2360f81596",
+  "documentNamespace": "https://spdx.org/spdxdocs/m031bsp-a7776ec3-a959-55aa-ae38-7c8fe3671f66",
   "creationInfo": {
-    "created": "2026-12-14T02:59:50Z",
+    "created": "2026-12-14T06:26:32Z",
     "creators": [
       "Tool: M031BSP-CycloneDX-to-SPDX-1.0"
     ],
-    "comment": "Derived from M031BSP_Product_SBOM_cdx.json; SHA-256: 8b92cdf7dc3686769f3f6b9d9b6997177e20b1bf420b4de49794e9b891255d50. This document is unsigned and release is blocked. Original CycloneDX component fields are preserved in SPDX comments. NOASSERTION does not mean no license applies."
+    "comment": "Derived from M031BSP_Product_SBOM_cdx.json; SHA-256: a6526deaf86e15692be4088688f51e756fe6da4321e5475eec07b20f9b7af30a. This document is unsigned and release is blocked. Original CycloneDX component fields are preserved in SPDX comments. NOASSERTION does not mean no license applies."
   },
   "packages": [
     {

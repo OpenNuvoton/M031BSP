@@ -3,9 +3,9 @@
   "bomFormat": "CycloneDX",
   "specVersion": "1.6",
   "serialNumber": "urn:uuid:3ca96783-218a-4abe-8191-d5f22700122b",
-  "version": 23,
+  "version": 28,
   "metadata": {
-    "timestamp": "2026-12-14T02:59:37Z",
+    "timestamp": "2026-12-14T06:26:32Z",
     "tools": {
       "components": [
         {
@@ -141,6 +141,12 @@
       {
         "phase": "pre-build"
       }
+    ],
+    "properties": [
+      {
+        "name": "bsp:signature-purpose",
+        "value": "Internal test only; not an approved release signing identity."
+      }
     ]
   },
   "components": [
@@ -207,6 +213,22 @@
         {
           "name": "bsp:component-hash-file-count",
           "value": "5856"
+        },
+        {
+          "name": "bsp:aggregated-artifact-evidence",
+          "value": "Document/SBOM/evidence/binary-license-database.json"
+        },
+        {
+          "name": "bsp:aggregated-artifact-evidence-sha256",
+          "value": "338d1478e7c7d592a2e2e873f0d0663602162e525b7329b45e309c7b18daca8f"
+        },
+        {
+          "name": "bsp:aggregated-artifact-scope",
+          "value": "Ten VCOM INF/CAT artifacts are represented at directory level; their exact hashes and unresolved license records remain in the evidence database."
+        },
+        {
+          "name": "bsp:license-scope-note",
+          "value": "The directory's Apache-2.0 claim does not establish the license of each aggregated artifact."
         }
       ]
     },
@@ -416,7 +438,7 @@
         },
         {
           "name": "bsp:license-evidence-sha256",
-          "value": "3f243a71cdfc76fc86b96f9d042ca3d99b243280452f62a69b5a0c3725d7809c"
+          "value": "338d1478e7c7d592a2e2e873f0d0663602162e525b7329b45e309c7b18daca8f"
         }
       ],
       "hashes": [
@@ -573,7 +595,7 @@
         },
         {
           "name": "bsp:license-evidence-sha256",
-          "value": "3f243a71cdfc76fc86b96f9d042ca3d99b243280452f62a69b5a0c3725d7809c"
+          "value": "338d1478e7c7d592a2e2e873f0d0663602162e525b7329b45e309c7b18daca8f"
         }
       ],
       "hashes": [
@@ -678,7 +700,7 @@
         },
         {
           "name": "bsp:license-evidence-sha256",
-          "value": "3f243a71cdfc76fc86b96f9d042ca3d99b243280452f62a69b5a0c3725d7809c"
+          "value": "338d1478e7c7d592a2e2e873f0d0663602162e525b7329b45e309c7b18daca8f"
         }
       ],
       "hashes": [
@@ -775,7 +797,7 @@
         },
         {
           "name": "bsp:license-evidence-sha256",
-          "value": "3f243a71cdfc76fc86b96f9d042ca3d99b243280452f62a69b5a0c3725d7809c"
+          "value": "338d1478e7c7d592a2e2e873f0d0663602162e525b7329b45e309c7b18daca8f"
         }
       ],
       "purl": "pkg:generic/libusbk@3.0.7.0?arch=amd64",
@@ -864,7 +886,7 @@
         },
         {
           "name": "bsp:license-evidence-sha256",
-          "value": "3f243a71cdfc76fc86b96f9d042ca3d99b243280452f62a69b5a0c3725d7809c"
+          "value": "338d1478e7c7d592a2e2e873f0d0663602162e525b7329b45e309c7b18daca8f"
         }
       ],
       "hashes": [
@@ -967,7 +989,7 @@
         },
         {
           "name": "bsp:license-evidence-sha256",
-          "value": "3f243a71cdfc76fc86b96f9d042ca3d99b243280452f62a69b5a0c3725d7809c"
+          "value": "338d1478e7c7d592a2e2e873f0d0663602162e525b7329b45e309c7b18daca8f"
         }
       ],
       "hashes": [
@@ -1015,7 +1037,7 @@
       },
       "licenses": [
         {
-          "expression": "LicenseRef-Unresolved-Pending-Evidence"
+          "expression": "LicenseRef-Microsoft-Software-License-Terms"
         }
       ],
       "purl": "pkg:generic/nuvoton/m031bsp-artifact@V3.07.000-71-g4dc3d5af?file_path=SampleCode%2FISP%2FISP_DFU%2FWindowsDriver%2FNu_DFU.cat",
@@ -1050,7 +1072,7 @@
         },
         {
           "name": "bsp:license-evidence-sha256",
-          "value": "3f243a71cdfc76fc86b96f9d042ca3d99b243280452f62a69b5a0c3725d7809c"
+          "value": "338d1478e7c7d592a2e2e873f0d0663602162e525b7329b45e309c7b18daca8f"
         },
         {
           "name": "bsp:producer-attribution-status",
@@ -1059,6 +1081,10 @@
         {
           "name": "bsp:producer-attribution-evidence",
           "value": "Valid Authenticode catalog signer observed: SampleCode/ISP/ISP_DFU/WindowsDriver/Nu_DFU.cat"
+        },
+        {
+          "name": "bsp:license-name",
+          "value": "Microsoft Software License Terms"
         }
       ],
       "supplier": {
@@ -1087,7 +1113,7 @@
       },
       "licenses": [
         {
-          "expression": "LicenseRef-Unresolved-Pending-Evidence"
+          "expression": "LicenseRef-Microsoft-Software-License-Terms"
         }
       ],
       "purl": "pkg:generic/nuvoton/m031bsp-artifact@V3.07.000-71-g4dc3d5af?file_path=SampleCode%2FISP%2FISP_DFU%2FWindowsDriver%2FNu_DFU.inf",
@@ -1122,7 +1148,7 @@
         },
         {
           "name": "bsp:license-evidence-sha256",
-          "value": "3f243a71cdfc76fc86b96f9d042ca3d99b243280452f62a69b5a0c3725d7809c"
+          "value": "338d1478e7c7d592a2e2e873f0d0663602162e525b7329b45e309c7b18daca8f"
         },
         {
           "name": "bsp:producer-attribution-status",
@@ -1131,6 +1157,10 @@
         {
           "name": "bsp:producer-attribution-evidence",
           "value": "INF Provider declaration: SampleCode/ISP/ISP_DFU/WindowsDriver/Nu_DFU.inf"
+        },
+        {
+          "name": "bsp:license-name",
+          "value": "Microsoft Software License Terms"
         }
       ],
       "supplier": {
@@ -1266,7 +1296,7 @@
         },
         {
           "name": "bsp:license-evidence-sha256",
-          "value": "3f243a71cdfc76fc86b96f9d042ca3d99b243280452f62a69b5a0c3725d7809c"
+          "value": "338d1478e7c7d592a2e2e873f0d0663602162e525b7329b45e309c7b18daca8f"
         }
       ],
       "hashes": [
@@ -1423,7 +1453,7 @@
         },
         {
           "name": "bsp:license-evidence-sha256",
-          "value": "3f243a71cdfc76fc86b96f9d042ca3d99b243280452f62a69b5a0c3725d7809c"
+          "value": "338d1478e7c7d592a2e2e873f0d0663602162e525b7329b45e309c7b18daca8f"
         }
       ],
       "hashes": [
@@ -1524,7 +1554,7 @@
         },
         {
           "name": "bsp:license-evidence-sha256",
-          "value": "3f243a71cdfc76fc86b96f9d042ca3d99b243280452f62a69b5a0c3725d7809c"
+          "value": "338d1478e7c7d592a2e2e873f0d0663602162e525b7329b45e309c7b18daca8f"
         }
       ],
       "purl": "pkg:generic/libusb-win32-kernel-driver@1.2.6.0?arch=x86",
@@ -1649,7 +1679,7 @@
         },
         {
           "name": "bsp:license-evidence-sha256",
-          "value": "3f243a71cdfc76fc86b96f9d042ca3d99b243280452f62a69b5a0c3725d7809c"
+          "value": "338d1478e7c7d592a2e2e873f0d0663602162e525b7329b45e309c7b18daca8f"
         }
       ],
       "hashes": [
@@ -1754,7 +1784,7 @@
         },
         {
           "name": "bsp:license-evidence-sha256",
-          "value": "3f243a71cdfc76fc86b96f9d042ca3d99b243280452f62a69b5a0c3725d7809c"
+          "value": "338d1478e7c7d592a2e2e873f0d0663602162e525b7329b45e309c7b18daca8f"
         }
       ],
       "hashes": [
@@ -1851,7 +1881,7 @@
         },
         {
           "name": "bsp:license-evidence-sha256",
-          "value": "3f243a71cdfc76fc86b96f9d042ca3d99b243280452f62a69b5a0c3725d7809c"
+          "value": "338d1478e7c7d592a2e2e873f0d0663602162e525b7329b45e309c7b18daca8f"
         }
       ],
       "purl": "pkg:generic/libusbk@3.0.7.0?arch=x86",
@@ -1940,7 +1970,7 @@
         },
         {
           "name": "bsp:license-evidence-sha256",
-          "value": "3f243a71cdfc76fc86b96f9d042ca3d99b243280452f62a69b5a0c3725d7809c"
+          "value": "338d1478e7c7d592a2e2e873f0d0663602162e525b7329b45e309c7b18daca8f"
         }
       ],
       "hashes": [
@@ -2095,7 +2125,7 @@
         },
         {
           "name": "bsp:license-evidence-sha256",
-          "value": "3f243a71cdfc76fc86b96f9d042ca3d99b243280452f62a69b5a0c3725d7809c"
+          "value": "338d1478e7c7d592a2e2e873f0d0663602162e525b7329b45e309c7b18daca8f"
         }
       ],
       "hashes": [
@@ -2184,7 +2214,7 @@
         },
         {
           "name": "bsp:license-evidence-sha256",
-          "value": "3f243a71cdfc76fc86b96f9d042ca3d99b243280452f62a69b5a0c3725d7809c"
+          "value": "338d1478e7c7d592a2e2e873f0d0663602162e525b7329b45e309c7b18daca8f"
         },
         {
           "name": "bsp:build-evidence",
@@ -2303,7 +2333,7 @@
         },
         {
           "name": "bsp:license-evidence-sha256",
-          "value": "3f243a71cdfc76fc86b96f9d042ca3d99b243280452f62a69b5a0c3725d7809c"
+          "value": "338d1478e7c7d592a2e2e873f0d0663602162e525b7329b45e309c7b18daca8f"
         },
         {
           "name": "bsp:build-evidence",
@@ -2422,7 +2452,7 @@
         },
         {
           "name": "bsp:license-evidence-sha256",
-          "value": "3f243a71cdfc76fc86b96f9d042ca3d99b243280452f62a69b5a0c3725d7809c"
+          "value": "338d1478e7c7d592a2e2e873f0d0663602162e525b7329b45e309c7b18daca8f"
         },
         {
           "name": "bsp:build-evidence",
@@ -2541,7 +2571,7 @@
         },
         {
           "name": "bsp:license-evidence-sha256",
-          "value": "3f243a71cdfc76fc86b96f9d042ca3d99b243280452f62a69b5a0c3725d7809c"
+          "value": "338d1478e7c7d592a2e2e873f0d0663602162e525b7329b45e309c7b18daca8f"
         },
         {
           "name": "bsp:build-evidence",
@@ -2660,7 +2690,7 @@
         },
         {
           "name": "bsp:license-evidence-sha256",
-          "value": "3f243a71cdfc76fc86b96f9d042ca3d99b243280452f62a69b5a0c3725d7809c"
+          "value": "338d1478e7c7d592a2e2e873f0d0663602162e525b7329b45e309c7b18daca8f"
         },
         {
           "name": "bsp:build-evidence",
@@ -2779,7 +2809,7 @@
         },
         {
           "name": "bsp:license-evidence-sha256",
-          "value": "3f243a71cdfc76fc86b96f9d042ca3d99b243280452f62a69b5a0c3725d7809c"
+          "value": "338d1478e7c7d592a2e2e873f0d0663602162e525b7329b45e309c7b18daca8f"
         },
         {
           "name": "bsp:build-evidence",
@@ -2898,7 +2928,7 @@
         },
         {
           "name": "bsp:license-evidence-sha256",
-          "value": "3f243a71cdfc76fc86b96f9d042ca3d99b243280452f62a69b5a0c3725d7809c"
+          "value": "338d1478e7c7d592a2e2e873f0d0663602162e525b7329b45e309c7b18daca8f"
         },
         {
           "name": "bsp:build-evidence",
@@ -3017,7 +3047,7 @@
         },
         {
           "name": "bsp:license-evidence-sha256",
-          "value": "3f243a71cdfc76fc86b96f9d042ca3d99b243280452f62a69b5a0c3725d7809c"
+          "value": "338d1478e7c7d592a2e2e873f0d0663602162e525b7329b45e309c7b18daca8f"
         },
         {
           "name": "bsp:build-evidence",
@@ -3130,7 +3160,7 @@
         },
         {
           "name": "bsp:license-evidence-sha256",
-          "value": "3f243a71cdfc76fc86b96f9d042ca3d99b243280452f62a69b5a0c3725d7809c"
+          "value": "338d1478e7c7d592a2e2e873f0d0663602162e525b7329b45e309c7b18daca8f"
         }
       ],
       "hashes": [
@@ -3231,7 +3261,7 @@
         },
         {
           "name": "bsp:license-evidence-sha256",
-          "value": "3f243a71cdfc76fc86b96f9d042ca3d99b243280452f62a69b5a0c3725d7809c"
+          "value": "338d1478e7c7d592a2e2e873f0d0663602162e525b7329b45e309c7b18daca8f"
         }
       ],
       "hashes": [
@@ -3342,7 +3372,7 @@
         },
         {
           "name": "bsp:license-evidence-sha256",
-          "value": "3f243a71cdfc76fc86b96f9d042ca3d99b243280452f62a69b5a0c3725d7809c"
+          "value": "338d1478e7c7d592a2e2e873f0d0663602162e525b7329b45e309c7b18daca8f"
         }
       ],
       "hashes": [
@@ -3453,7 +3483,7 @@
         },
         {
           "name": "bsp:license-evidence-sha256",
-          "value": "3f243a71cdfc76fc86b96f9d042ca3d99b243280452f62a69b5a0c3725d7809c"
+          "value": "338d1478e7c7d592a2e2e873f0d0663602162e525b7329b45e309c7b18daca8f"
         }
       ],
       "hashes": [
@@ -3477,774 +3507,6 @@
             "location": "SampleCode/StdDriver/USBD_Printer_And_HID_Transfer/Windows driver/NUVPOS58_X86.exe"
           }
         ]
-      }
-    },
-    {
-      "type": "file",
-      "name": "SampleCode/StdDriver/USBD_VCOM_And_HID_Keyboard/Windows Driver/NuvotonCDC.inf",
-      "version": "V3.07.000-71-g4dc3d5af",
-      "scope": "required",
-      "description": "Git-tracked artifact distributed in the M031BSP test-sample scope.",
-      "bom-ref": "artifact:b6cce61a29d169b2ef1549edc4963e5a08e5e5c7386bd4f69ceb8d8e0e98ce68:0fa884fae9839441",
-      "hashes": [
-        {
-          "alg": "SHA-256",
-          "content": "b6cce61a29d169b2ef1549edc4963e5a08e5e5c7386bd4f69ceb8d8e0e98ce68"
-        }
-      ],
-      "evidence": {
-        "occurrences": [
-          {
-            "location": "SampleCode/StdDriver/USBD_VCOM_And_HID_Keyboard/Windows Driver/NuvotonCDC.inf"
-          }
-        ]
-      },
-      "licenses": [
-        {
-          "expression": "LicenseRef-Unresolved-Pending-Evidence"
-        }
-      ],
-      "purl": "pkg:generic/nuvoton/m031bsp-artifact@V3.07.000-71-g4dc3d5af?file_path=SampleCode%2FStdDriver%2FUSBD_VCOM_And_HID_Keyboard%2FWindows%20Driver%2FNuvotonCDC.inf",
-      "properties": [
-        {
-          "name": "bsp:path",
-          "value": "SampleCode/StdDriver/USBD_VCOM_And_HID_Keyboard/Windows Driver/NuvotonCDC.inf"
-        },
-        {
-          "name": "bsp:component-granularity",
-          "value": "file"
-        },
-        {
-          "name": "bsp:license-status",
-          "value": "unresolved"
-        },
-        {
-          "name": "bsp:license-evidence",
-          "value": "Document/SBOM/evidence/binary-license-database.json"
-        },
-        {
-          "name": "bsp:license-evidence-record",
-          "value": "artifact:b6cce61a29d169b2ef1549edc4963e5a08e5e5c7386bd4f69ceb8d8e0e98ce68:0fa884fae9839441"
-        },
-        {
-          "name": "bsp:artifact-binding",
-          "value": "SHA-256: b6cce61a29d169b2ef1549edc4963e5a08e5e5c7386bd4f69ceb8d8e0e98ce68"
-        },
-        {
-          "name": "bsp:release-blocker",
-          "value": "LIC-01"
-        },
-        {
-          "name": "bsp:license-evidence-sha256",
-          "value": "3f243a71cdfc76fc86b96f9d042ca3d99b243280452f62a69b5a0c3725d7809c"
-        },
-        {
-          "name": "bsp:producer-attribution-status",
-          "value": "pending-review"
-        },
-        {
-          "name": "bsp:producer-attribution-evidence",
-          "value": "INF Provider and COMPANY declarations: SampleCode/StdDriver/USBD_VCOM_And_HID_Keyboard/Windows Driver/NuvotonCDC.inf"
-        },
-        {
-          "name": "bsp:source-git-blob-sha256",
-          "value": "c52ff1835d5fe3d7912212ba1fa6910e4a5cf382a9f2f8a9054d0976e33f4fda"
-        },
-        {
-          "name": "bsp:artifact-hash-basis",
-          "value": "CRLF checkout and git archive bytes at 019fc99a4bd0ac7cb42793fd76f8e24d99345a17; verify against final distribution package."
-        }
-      ],
-      "supplier": {
-        "name": "Nuvoton Co., Ltd."
-      }
-    },
-    {
-      "type": "file",
-      "name": "SampleCode/StdDriver/USBD_VCOM_And_HID_Transfer/Windows Driver/NuvotonCDC.inf",
-      "version": "V3.07.000-71-g4dc3d5af",
-      "scope": "required",
-      "description": "Git-tracked artifact distributed in the M031BSP test-sample scope.",
-      "bom-ref": "artifact:bd9de867084d3c382e04778583d78d752584307eaf9532d02a8f3eb66f74bd6c:771e010d269de26b",
-      "hashes": [
-        {
-          "alg": "SHA-256",
-          "content": "bd9de867084d3c382e04778583d78d752584307eaf9532d02a8f3eb66f74bd6c"
-        }
-      ],
-      "evidence": {
-        "occurrences": [
-          {
-            "location": "SampleCode/StdDriver/USBD_VCOM_And_HID_Transfer/Windows Driver/NuvotonCDC.inf"
-          }
-        ]
-      },
-      "licenses": [
-        {
-          "expression": "LicenseRef-Unresolved-Pending-Evidence"
-        }
-      ],
-      "purl": "pkg:generic/nuvoton/m031bsp-artifact@V3.07.000-71-g4dc3d5af?file_path=SampleCode%2FStdDriver%2FUSBD_VCOM_And_HID_Transfer%2FWindows%20Driver%2FNuvotonCDC.inf",
-      "properties": [
-        {
-          "name": "bsp:path",
-          "value": "SampleCode/StdDriver/USBD_VCOM_And_HID_Transfer/Windows Driver/NuvotonCDC.inf"
-        },
-        {
-          "name": "bsp:component-granularity",
-          "value": "file"
-        },
-        {
-          "name": "bsp:license-status",
-          "value": "unresolved"
-        },
-        {
-          "name": "bsp:license-evidence",
-          "value": "Document/SBOM/evidence/binary-license-database.json"
-        },
-        {
-          "name": "bsp:license-evidence-record",
-          "value": "artifact:bd9de867084d3c382e04778583d78d752584307eaf9532d02a8f3eb66f74bd6c:771e010d269de26b"
-        },
-        {
-          "name": "bsp:artifact-binding",
-          "value": "SHA-256: bd9de867084d3c382e04778583d78d752584307eaf9532d02a8f3eb66f74bd6c"
-        },
-        {
-          "name": "bsp:release-blocker",
-          "value": "LIC-01"
-        },
-        {
-          "name": "bsp:license-evidence-sha256",
-          "value": "3f243a71cdfc76fc86b96f9d042ca3d99b243280452f62a69b5a0c3725d7809c"
-        },
-        {
-          "name": "bsp:producer-attribution-status",
-          "value": "pending-review"
-        },
-        {
-          "name": "bsp:producer-attribution-evidence",
-          "value": "INF Provider and COMPANY declarations: SampleCode/StdDriver/USBD_VCOM_And_HID_Transfer/Windows Driver/NuvotonCDC.inf"
-        },
-        {
-          "name": "bsp:source-git-blob-sha256",
-          "value": "9302b17c38a256538eab064a898a6a8dd862f15c8ab7dae022a6426ba1741f88"
-        },
-        {
-          "name": "bsp:artifact-hash-basis",
-          "value": "CRLF checkout and git archive bytes at 019fc99a4bd0ac7cb42793fd76f8e24d99345a17; verify against final distribution package."
-        }
-      ],
-      "supplier": {
-        "name": "Nuvoton Co., Ltd."
-      }
-    },
-    {
-      "type": "file",
-      "name": "SampleCode/StdDriver/USBD_VCOM_And_Mass_Storage/Windows Driver/nuvotoncdc.cat",
-      "version": "V3.07.000-71-g4dc3d5af",
-      "scope": "required",
-      "description": "Git-tracked artifact distributed in the M031BSP test-sample scope.",
-      "bom-ref": "artifact:86b4607a15ac351ad12fbce4c4e5a0776e747b3c299b7bfaaf2f7e122ca32a9a:f11bd164cd5c1aff",
-      "hashes": [
-        {
-          "alg": "SHA-256",
-          "content": "86b4607a15ac351ad12fbce4c4e5a0776e747b3c299b7bfaaf2f7e122ca32a9a"
-        }
-      ],
-      "evidence": {
-        "occurrences": [
-          {
-            "location": "SampleCode/StdDriver/USBD_VCOM_And_Mass_Storage/Windows Driver/nuvotoncdc.cat"
-          }
-        ]
-      },
-      "licenses": [
-        {
-          "expression": "LicenseRef-Unresolved-Pending-Evidence"
-        }
-      ],
-      "purl": "pkg:generic/nuvoton/m031bsp-artifact@V3.07.000-71-g4dc3d5af?file_path=SampleCode%2FStdDriver%2FUSBD_VCOM_And_Mass_Storage%2FWindows%20Driver%2Fnuvotoncdc.cat",
-      "properties": [
-        {
-          "name": "bsp:path",
-          "value": "SampleCode/StdDriver/USBD_VCOM_And_Mass_Storage/Windows Driver/nuvotoncdc.cat"
-        },
-        {
-          "name": "bsp:component-granularity",
-          "value": "file"
-        },
-        {
-          "name": "bsp:license-status",
-          "value": "unresolved"
-        },
-        {
-          "name": "bsp:license-evidence",
-          "value": "Document/SBOM/evidence/binary-license-database.json"
-        },
-        {
-          "name": "bsp:license-evidence-record",
-          "value": "artifact:86b4607a15ac351ad12fbce4c4e5a0776e747b3c299b7bfaaf2f7e122ca32a9a:f11bd164cd5c1aff"
-        },
-        {
-          "name": "bsp:artifact-binding",
-          "value": "SHA-256: 86b4607a15ac351ad12fbce4c4e5a0776e747b3c299b7bfaaf2f7e122ca32a9a"
-        },
-        {
-          "name": "bsp:release-blocker",
-          "value": "LIC-01"
-        },
-        {
-          "name": "bsp:license-evidence-sha256",
-          "value": "3f243a71cdfc76fc86b96f9d042ca3d99b243280452f62a69b5a0c3725d7809c"
-        },
-        {
-          "name": "bsp:producer-attribution-status",
-          "value": "pending-review"
-        },
-        {
-          "name": "bsp:producer-attribution-evidence",
-          "value": "Valid Authenticode catalog signer observed: SampleCode/StdDriver/USBD_VCOM_And_Mass_Storage/Windows Driver/nuvotoncdc.cat"
-        }
-      ],
-      "supplier": {
-        "name": "Nuvoton Technology Corporation"
-      }
-    },
-    {
-      "type": "file",
-      "name": "SampleCode/StdDriver/USBD_VCOM_And_Mass_Storage/Windows Driver/NuvotonCDC.inf",
-      "version": "V3.07.000-71-g4dc3d5af",
-      "scope": "required",
-      "description": "Git-tracked artifact distributed in the M031BSP test-sample scope.",
-      "bom-ref": "artifact:9bb5fbfb3a36bd9e012b60535a5438f2473567ace6613be7af6e9806cad6df25:6dac6fea35a98ebd",
-      "hashes": [
-        {
-          "alg": "SHA-256",
-          "content": "9bb5fbfb3a36bd9e012b60535a5438f2473567ace6613be7af6e9806cad6df25"
-        }
-      ],
-      "evidence": {
-        "occurrences": [
-          {
-            "location": "SampleCode/StdDriver/USBD_VCOM_And_Mass_Storage/Windows Driver/NuvotonCDC.inf"
-          }
-        ]
-      },
-      "licenses": [
-        {
-          "expression": "LicenseRef-Unresolved-Pending-Evidence"
-        }
-      ],
-      "purl": "pkg:generic/nuvoton/m031bsp-artifact@V3.07.000-71-g4dc3d5af?file_path=SampleCode%2FStdDriver%2FUSBD_VCOM_And_Mass_Storage%2FWindows%20Driver%2FNuvotonCDC.inf",
-      "properties": [
-        {
-          "name": "bsp:path",
-          "value": "SampleCode/StdDriver/USBD_VCOM_And_Mass_Storage/Windows Driver/NuvotonCDC.inf"
-        },
-        {
-          "name": "bsp:component-granularity",
-          "value": "file"
-        },
-        {
-          "name": "bsp:license-status",
-          "value": "unresolved"
-        },
-        {
-          "name": "bsp:license-evidence",
-          "value": "Document/SBOM/evidence/binary-license-database.json"
-        },
-        {
-          "name": "bsp:license-evidence-record",
-          "value": "artifact:9bb5fbfb3a36bd9e012b60535a5438f2473567ace6613be7af6e9806cad6df25:6dac6fea35a98ebd"
-        },
-        {
-          "name": "bsp:artifact-binding",
-          "value": "SHA-256: 9bb5fbfb3a36bd9e012b60535a5438f2473567ace6613be7af6e9806cad6df25"
-        },
-        {
-          "name": "bsp:release-blocker",
-          "value": "LIC-01"
-        },
-        {
-          "name": "bsp:license-evidence-sha256",
-          "value": "3f243a71cdfc76fc86b96f9d042ca3d99b243280452f62a69b5a0c3725d7809c"
-        },
-        {
-          "name": "bsp:producer-attribution-status",
-          "value": "pending-review"
-        },
-        {
-          "name": "bsp:producer-attribution-evidence",
-          "value": "INF Provider and COMPANY declarations: SampleCode/StdDriver/USBD_VCOM_And_Mass_Storage/Windows Driver/NuvotonCDC.inf"
-        },
-        {
-          "name": "bsp:source-git-blob-sha256",
-          "value": "e24005a5831b442af34eb82caed6a141707a9a307c7f54317389ff97d24e34fb"
-        },
-        {
-          "name": "bsp:artifact-hash-basis",
-          "value": "CRLF checkout and git archive bytes at 019fc99a4bd0ac7cb42793fd76f8e24d99345a17; verify against final distribution package."
-        }
-      ],
-      "supplier": {
-        "name": "Nuvoton Co., Ltd."
-      }
-    },
-    {
-      "type": "file",
-      "name": "SampleCode/StdDriver/USBD_VCOM_DualPort/Windows Driver/nuvoton_daul_cdc0.cat",
-      "version": "V3.07.000-71-g4dc3d5af",
-      "scope": "required",
-      "description": "Git-tracked artifact distributed in the M031BSP test-sample scope.",
-      "bom-ref": "artifact:e95072664412099f5a2e3a9947590a151ad3859ab61d30ad25615e9ea00049ba:fa21ae18bde8ddf5",
-      "hashes": [
-        {
-          "alg": "SHA-256",
-          "content": "e95072664412099f5a2e3a9947590a151ad3859ab61d30ad25615e9ea00049ba"
-        }
-      ],
-      "evidence": {
-        "occurrences": [
-          {
-            "location": "SampleCode/StdDriver/USBD_VCOM_DualPort/Windows Driver/nuvoton_daul_cdc0.cat"
-          }
-        ]
-      },
-      "licenses": [
-        {
-          "expression": "LicenseRef-Unresolved-Pending-Evidence"
-        }
-      ],
-      "purl": "pkg:generic/nuvoton/m031bsp-artifact@V3.07.000-71-g4dc3d5af?file_path=SampleCode%2FStdDriver%2FUSBD_VCOM_DualPort%2FWindows%20Driver%2Fnuvoton_daul_cdc0.cat",
-      "properties": [
-        {
-          "name": "bsp:path",
-          "value": "SampleCode/StdDriver/USBD_VCOM_DualPort/Windows Driver/nuvoton_daul_cdc0.cat"
-        },
-        {
-          "name": "bsp:component-granularity",
-          "value": "file"
-        },
-        {
-          "name": "bsp:license-status",
-          "value": "unresolved"
-        },
-        {
-          "name": "bsp:license-evidence",
-          "value": "Document/SBOM/evidence/binary-license-database.json"
-        },
-        {
-          "name": "bsp:license-evidence-record",
-          "value": "artifact:e95072664412099f5a2e3a9947590a151ad3859ab61d30ad25615e9ea00049ba:fa21ae18bde8ddf5"
-        },
-        {
-          "name": "bsp:artifact-binding",
-          "value": "SHA-256: e95072664412099f5a2e3a9947590a151ad3859ab61d30ad25615e9ea00049ba"
-        },
-        {
-          "name": "bsp:release-blocker",
-          "value": "LIC-01"
-        },
-        {
-          "name": "bsp:license-evidence-sha256",
-          "value": "3f243a71cdfc76fc86b96f9d042ca3d99b243280452f62a69b5a0c3725d7809c"
-        },
-        {
-          "name": "bsp:producer-attribution-status",
-          "value": "pending-review"
-        },
-        {
-          "name": "bsp:producer-attribution-evidence",
-          "value": "Valid Authenticode catalog signer observed: SampleCode/StdDriver/USBD_VCOM_DualPort/Windows Driver/nuvoton_daul_cdc0.cat"
-        }
-      ],
-      "supplier": {
-        "name": "Nuvoton Technology Corporation"
-      }
-    },
-    {
-      "type": "file",
-      "name": "SampleCode/StdDriver/USBD_VCOM_DualPort/Windows Driver/nuvoton_daul_cdc1.cat",
-      "version": "V3.07.000-71-g4dc3d5af",
-      "scope": "required",
-      "description": "Git-tracked artifact distributed in the M031BSP test-sample scope.",
-      "bom-ref": "artifact:50e4d1c80e74127bd753d45e2ac2c75e2a4cb7661ac3a2fdd98b6fc97ed97915:6bef28defcd839f9",
-      "hashes": [
-        {
-          "alg": "SHA-256",
-          "content": "50e4d1c80e74127bd753d45e2ac2c75e2a4cb7661ac3a2fdd98b6fc97ed97915"
-        }
-      ],
-      "evidence": {
-        "occurrences": [
-          {
-            "location": "SampleCode/StdDriver/USBD_VCOM_DualPort/Windows Driver/nuvoton_daul_cdc1.cat"
-          }
-        ]
-      },
-      "licenses": [
-        {
-          "expression": "LicenseRef-Unresolved-Pending-Evidence"
-        }
-      ],
-      "purl": "pkg:generic/nuvoton/m031bsp-artifact@V3.07.000-71-g4dc3d5af?file_path=SampleCode%2FStdDriver%2FUSBD_VCOM_DualPort%2FWindows%20Driver%2Fnuvoton_daul_cdc1.cat",
-      "properties": [
-        {
-          "name": "bsp:path",
-          "value": "SampleCode/StdDriver/USBD_VCOM_DualPort/Windows Driver/nuvoton_daul_cdc1.cat"
-        },
-        {
-          "name": "bsp:component-granularity",
-          "value": "file"
-        },
-        {
-          "name": "bsp:license-status",
-          "value": "unresolved"
-        },
-        {
-          "name": "bsp:license-evidence",
-          "value": "Document/SBOM/evidence/binary-license-database.json"
-        },
-        {
-          "name": "bsp:license-evidence-record",
-          "value": "artifact:50e4d1c80e74127bd753d45e2ac2c75e2a4cb7661ac3a2fdd98b6fc97ed97915:6bef28defcd839f9"
-        },
-        {
-          "name": "bsp:artifact-binding",
-          "value": "SHA-256: 50e4d1c80e74127bd753d45e2ac2c75e2a4cb7661ac3a2fdd98b6fc97ed97915"
-        },
-        {
-          "name": "bsp:release-blocker",
-          "value": "LIC-01"
-        },
-        {
-          "name": "bsp:license-evidence-sha256",
-          "value": "3f243a71cdfc76fc86b96f9d042ca3d99b243280452f62a69b5a0c3725d7809c"
-        },
-        {
-          "name": "bsp:producer-attribution-status",
-          "value": "pending-review"
-        },
-        {
-          "name": "bsp:producer-attribution-evidence",
-          "value": "Valid Authenticode catalog signer observed: SampleCode/StdDriver/USBD_VCOM_DualPort/Windows Driver/nuvoton_daul_cdc1.cat"
-        }
-      ],
-      "supplier": {
-        "name": "Nuvoton Technology Corporation"
-      }
-    },
-    {
-      "type": "file",
-      "name": "SampleCode/StdDriver/USBD_VCOM_DualPort/Windows Driver/Nuvoton_DUAL_CDC0.inf",
-      "version": "V3.07.000-71-g4dc3d5af",
-      "scope": "required",
-      "description": "Git-tracked artifact distributed in the M031BSP test-sample scope.",
-      "bom-ref": "artifact:7f8f1004c4ff8a18eddf70c8cc2bcd36185dddea968be833006e513a68d72d13:d48f6c8ef0e968f5",
-      "hashes": [
-        {
-          "alg": "SHA-256",
-          "content": "7f8f1004c4ff8a18eddf70c8cc2bcd36185dddea968be833006e513a68d72d13"
-        }
-      ],
-      "evidence": {
-        "occurrences": [
-          {
-            "location": "SampleCode/StdDriver/USBD_VCOM_DualPort/Windows Driver/Nuvoton_DUAL_CDC0.inf"
-          }
-        ]
-      },
-      "licenses": [
-        {
-          "expression": "LicenseRef-Unresolved-Pending-Evidence"
-        }
-      ],
-      "purl": "pkg:generic/nuvoton/m031bsp-artifact@V3.07.000-71-g4dc3d5af?file_path=SampleCode%2FStdDriver%2FUSBD_VCOM_DualPort%2FWindows%20Driver%2FNuvoton_DUAL_CDC0.inf",
-      "properties": [
-        {
-          "name": "bsp:path",
-          "value": "SampleCode/StdDriver/USBD_VCOM_DualPort/Windows Driver/Nuvoton_DUAL_CDC0.inf"
-        },
-        {
-          "name": "bsp:component-granularity",
-          "value": "file"
-        },
-        {
-          "name": "bsp:license-status",
-          "value": "unresolved"
-        },
-        {
-          "name": "bsp:license-evidence",
-          "value": "Document/SBOM/evidence/binary-license-database.json"
-        },
-        {
-          "name": "bsp:license-evidence-record",
-          "value": "artifact:7f8f1004c4ff8a18eddf70c8cc2bcd36185dddea968be833006e513a68d72d13:d48f6c8ef0e968f5"
-        },
-        {
-          "name": "bsp:artifact-binding",
-          "value": "SHA-256: 7f8f1004c4ff8a18eddf70c8cc2bcd36185dddea968be833006e513a68d72d13"
-        },
-        {
-          "name": "bsp:release-blocker",
-          "value": "LIC-01"
-        },
-        {
-          "name": "bsp:license-evidence-sha256",
-          "value": "3f243a71cdfc76fc86b96f9d042ca3d99b243280452f62a69b5a0c3725d7809c"
-        },
-        {
-          "name": "bsp:producer-attribution-status",
-          "value": "pending-review"
-        },
-        {
-          "name": "bsp:producer-attribution-evidence",
-          "value": "INF Provider and COMPANY declarations: SampleCode/StdDriver/USBD_VCOM_DualPort/Windows Driver/Nuvoton_DUAL_CDC0.inf"
-        },
-        {
-          "name": "bsp:source-git-blob-sha256",
-          "value": "764d66cb75baccfab34a85783cd00d81fb82683a23268c4c62f269dd02db1927"
-        },
-        {
-          "name": "bsp:artifact-hash-basis",
-          "value": "CRLF checkout and git archive bytes at 019fc99a4bd0ac7cb42793fd76f8e24d99345a17; verify against final distribution package."
-        }
-      ],
-      "supplier": {
-        "name": "Nuvoton Co., Ltd."
-      }
-    },
-    {
-      "type": "file",
-      "name": "SampleCode/StdDriver/USBD_VCOM_DualPort/Windows Driver/Nuvoton_DUAL_CDC1.inf",
-      "version": "V3.07.000-71-g4dc3d5af",
-      "scope": "required",
-      "description": "Git-tracked artifact distributed in the M031BSP test-sample scope.",
-      "bom-ref": "artifact:13b95a7812ad24ee9f66a559aa449e4e640096a9f6838ed1f6c359a36bf8049c:ff9e5b938c467588",
-      "hashes": [
-        {
-          "alg": "SHA-256",
-          "content": "13b95a7812ad24ee9f66a559aa449e4e640096a9f6838ed1f6c359a36bf8049c"
-        }
-      ],
-      "evidence": {
-        "occurrences": [
-          {
-            "location": "SampleCode/StdDriver/USBD_VCOM_DualPort/Windows Driver/Nuvoton_DUAL_CDC1.inf"
-          }
-        ]
-      },
-      "licenses": [
-        {
-          "expression": "LicenseRef-Unresolved-Pending-Evidence"
-        }
-      ],
-      "purl": "pkg:generic/nuvoton/m031bsp-artifact@V3.07.000-71-g4dc3d5af?file_path=SampleCode%2FStdDriver%2FUSBD_VCOM_DualPort%2FWindows%20Driver%2FNuvoton_DUAL_CDC1.inf",
-      "properties": [
-        {
-          "name": "bsp:path",
-          "value": "SampleCode/StdDriver/USBD_VCOM_DualPort/Windows Driver/Nuvoton_DUAL_CDC1.inf"
-        },
-        {
-          "name": "bsp:component-granularity",
-          "value": "file"
-        },
-        {
-          "name": "bsp:license-status",
-          "value": "unresolved"
-        },
-        {
-          "name": "bsp:license-evidence",
-          "value": "Document/SBOM/evidence/binary-license-database.json"
-        },
-        {
-          "name": "bsp:license-evidence-record",
-          "value": "artifact:13b95a7812ad24ee9f66a559aa449e4e640096a9f6838ed1f6c359a36bf8049c:ff9e5b938c467588"
-        },
-        {
-          "name": "bsp:artifact-binding",
-          "value": "SHA-256: 13b95a7812ad24ee9f66a559aa449e4e640096a9f6838ed1f6c359a36bf8049c"
-        },
-        {
-          "name": "bsp:release-blocker",
-          "value": "LIC-01"
-        },
-        {
-          "name": "bsp:license-evidence-sha256",
-          "value": "3f243a71cdfc76fc86b96f9d042ca3d99b243280452f62a69b5a0c3725d7809c"
-        },
-        {
-          "name": "bsp:producer-attribution-status",
-          "value": "pending-review"
-        },
-        {
-          "name": "bsp:producer-attribution-evidence",
-          "value": "INF Provider and COMPANY declarations: SampleCode/StdDriver/USBD_VCOM_DualPort/Windows Driver/Nuvoton_DUAL_CDC1.inf"
-        },
-        {
-          "name": "bsp:source-git-blob-sha256",
-          "value": "7b81c10c81dead4c1e2b1226f6ab378887aea5e58a56f33941008a0ee693371b"
-        },
-        {
-          "name": "bsp:artifact-hash-basis",
-          "value": "CRLF checkout and git archive bytes at 019fc99a4bd0ac7cb42793fd76f8e24d99345a17; verify against final distribution package."
-        }
-      ],
-      "supplier": {
-        "name": "Nuvoton Co., Ltd."
-      }
-    },
-    {
-      "type": "file",
-      "name": "SampleCode/StdDriver/USBD_VCOM_SerialEmulator/Windows Driver/nuvotoncdc.cat",
-      "version": "V3.07.000-71-g4dc3d5af",
-      "scope": "required",
-      "description": "Git-tracked artifact distributed in the M031BSP test-sample scope.",
-      "bom-ref": "artifact:bac75c972b9aaa66b7b7b54a8894eeadaa32812c6db9c66fbfbcaac160b075ad:0e1f8b1e33a3d7b0",
-      "hashes": [
-        {
-          "alg": "SHA-256",
-          "content": "bac75c972b9aaa66b7b7b54a8894eeadaa32812c6db9c66fbfbcaac160b075ad"
-        }
-      ],
-      "evidence": {
-        "occurrences": [
-          {
-            "location": "SampleCode/StdDriver/USBD_VCOM_SerialEmulator/Windows Driver/nuvotoncdc.cat"
-          }
-        ]
-      },
-      "licenses": [
-        {
-          "expression": "LicenseRef-Unresolved-Pending-Evidence"
-        }
-      ],
-      "purl": "pkg:generic/nuvoton/m031bsp-artifact@V3.07.000-71-g4dc3d5af?file_path=SampleCode%2FStdDriver%2FUSBD_VCOM_SerialEmulator%2FWindows%20Driver%2Fnuvotoncdc.cat",
-      "properties": [
-        {
-          "name": "bsp:path",
-          "value": "SampleCode/StdDriver/USBD_VCOM_SerialEmulator/Windows Driver/nuvotoncdc.cat"
-        },
-        {
-          "name": "bsp:component-granularity",
-          "value": "file"
-        },
-        {
-          "name": "bsp:license-status",
-          "value": "unresolved"
-        },
-        {
-          "name": "bsp:license-evidence",
-          "value": "Document/SBOM/evidence/binary-license-database.json"
-        },
-        {
-          "name": "bsp:license-evidence-record",
-          "value": "artifact:bac75c972b9aaa66b7b7b54a8894eeadaa32812c6db9c66fbfbcaac160b075ad:0e1f8b1e33a3d7b0"
-        },
-        {
-          "name": "bsp:artifact-binding",
-          "value": "SHA-256: bac75c972b9aaa66b7b7b54a8894eeadaa32812c6db9c66fbfbcaac160b075ad"
-        },
-        {
-          "name": "bsp:release-blocker",
-          "value": "LIC-01"
-        },
-        {
-          "name": "bsp:license-evidence-sha256",
-          "value": "3f243a71cdfc76fc86b96f9d042ca3d99b243280452f62a69b5a0c3725d7809c"
-        },
-        {
-          "name": "bsp:producer-attribution-status",
-          "value": "pending-review"
-        },
-        {
-          "name": "bsp:producer-attribution-evidence",
-          "value": "Valid Authenticode catalog signer observed: SampleCode/StdDriver/USBD_VCOM_SerialEmulator/Windows Driver/nuvotoncdc.cat"
-        }
-      ],
-      "supplier": {
-        "name": "Nuvoton Technology Corporation"
-      }
-    },
-    {
-      "type": "file",
-      "name": "SampleCode/StdDriver/USBD_VCOM_SerialEmulator/Windows Driver/NuvotonCDC.inf",
-      "version": "V3.07.000-71-g4dc3d5af",
-      "scope": "required",
-      "description": "Git-tracked artifact distributed in the M031BSP test-sample scope.",
-      "bom-ref": "artifact:cda4cea4c922c19d5d9429fe3802efd5b5f8491b75b662a909c476defa72049d:9e592c992b33fd33",
-      "hashes": [
-        {
-          "alg": "SHA-256",
-          "content": "cda4cea4c922c19d5d9429fe3802efd5b5f8491b75b662a909c476defa72049d"
-        }
-      ],
-      "evidence": {
-        "occurrences": [
-          {
-            "location": "SampleCode/StdDriver/USBD_VCOM_SerialEmulator/Windows Driver/NuvotonCDC.inf"
-          }
-        ]
-      },
-      "licenses": [
-        {
-          "expression": "LicenseRef-Unresolved-Pending-Evidence"
-        }
-      ],
-      "purl": "pkg:generic/nuvoton/m031bsp-artifact@V3.07.000-71-g4dc3d5af?file_path=SampleCode%2FStdDriver%2FUSBD_VCOM_SerialEmulator%2FWindows%20Driver%2FNuvotonCDC.inf",
-      "properties": [
-        {
-          "name": "bsp:path",
-          "value": "SampleCode/StdDriver/USBD_VCOM_SerialEmulator/Windows Driver/NuvotonCDC.inf"
-        },
-        {
-          "name": "bsp:component-granularity",
-          "value": "file"
-        },
-        {
-          "name": "bsp:license-status",
-          "value": "unresolved"
-        },
-        {
-          "name": "bsp:license-evidence",
-          "value": "Document/SBOM/evidence/binary-license-database.json"
-        },
-        {
-          "name": "bsp:license-evidence-record",
-          "value": "artifact:cda4cea4c922c19d5d9429fe3802efd5b5f8491b75b662a909c476defa72049d:9e592c992b33fd33"
-        },
-        {
-          "name": "bsp:artifact-binding",
-          "value": "SHA-256: cda4cea4c922c19d5d9429fe3802efd5b5f8491b75b662a909c476defa72049d"
-        },
-        {
-          "name": "bsp:release-blocker",
-          "value": "LIC-01"
-        },
-        {
-          "name": "bsp:license-evidence-sha256",
-          "value": "3f243a71cdfc76fc86b96f9d042ca3d99b243280452f62a69b5a0c3725d7809c"
-        },
-        {
-          "name": "bsp:producer-attribution-status",
-          "value": "pending-review"
-        },
-        {
-          "name": "bsp:producer-attribution-evidence",
-          "value": "INF Provider and COMPANY declarations: SampleCode/StdDriver/USBD_VCOM_SerialEmulator/Windows Driver/NuvotonCDC.inf"
-        },
-        {
-          "name": "bsp:source-git-blob-sha256",
-          "value": "9039ff5dc29a10ce09c78a33a994f3fb499ae8890b6d8d930e25905982608628"
-        },
-        {
-          "name": "bsp:artifact-hash-basis",
-          "value": "CRLF checkout and git archive bytes at 019fc99a4bd0ac7cb42793fd76f8e24d99345a17; verify against final distribution package."
-        }
-      ],
-      "supplier": {
-        "name": "Nuvoton Co., Ltd."
       }
     },
     {
@@ -4325,7 +3587,23 @@
         },
         {
           "name": "bsp:license-evidence-sha256",
-          "value": "3f243a71cdfc76fc86b96f9d042ca3d99b243280452f62a69b5a0c3725d7809c"
+          "value": "338d1478e7c7d592a2e2e873f0d0663602162e525b7329b45e309c7b18daca8f"
+        },
+        {
+          "name": "bsp:associated-artifact-evidence",
+          "value": "Document/SBOM/evidence/binary-license-database.json"
+        },
+        {
+          "name": "bsp:associated-artifact-evidence-sha256",
+          "value": "338d1478e7c7d592a2e2e873f0d0663602162e525b7329b45e309c7b18daca8f"
+        },
+        {
+          "name": "bsp:associated-artifact-scope",
+          "value": "4 distributed HID LIB files are associated with this tool; their exact hashes and unresolved license records remain in the evidence database."
+        },
+        {
+          "name": "bsp:license-scope-note",
+          "value": "The tool executable's Apache-2.0 claim does not establish the license of the associated LIB files or imply they are embedded in the executable."
         }
       ],
       "hashes": [
@@ -4339,354 +3617,6 @@
           {
             "location": "Tool/HIDCtrlTransferTest/HIDCtrlTransferTest.exe"
           }
-        ]
-      }
-    },
-    {
-      "type": "file",
-      "bom-ref": "artifact:3f80f3213b65a99268cc19e38b1378cf381e8cb92730290ed4fce9c3e55dc756:d82c4a2c407f62ac",
-      "name": "Tool/HIDCtrlTransferTest/HIDCtrlTransferTest/hid.lib",
-      "version": "V3.07.000-71-g4dc3d5af",
-      "purl": "pkg:generic/nuvoton/m031bsp-binary@V3.07.000-71-g4dc3d5af?file_path=Tool%2FHIDCtrlTransferTest%2FHIDCtrlTransferTest%2Fhid.lib",
-      "hashes": [
-        {
-          "alg": "SHA-256",
-          "content": "3f80f3213b65a99268cc19e38b1378cf381e8cb92730290ed4fce9c3e55dc756"
-        }
-      ],
-      "licenses": [
-        {
-          "expression": "LicenseRef-Unresolved-Pending-Evidence"
-        }
-      ],
-      "scope": "required",
-      "description": "Binary artifact distributed in the M031BSP test-sample scope.",
-      "properties": [
-        {
-          "name": "bsp:sbom-category",
-          "value": "test-sample"
-        },
-        {
-          "name": "bsp:component-origin",
-          "value": "first-party"
-        },
-        {
-          "name": "bsp:identity-basis",
-          "value": "exact distributed file path, SHA-256, and BSP release"
-        },
-        {
-          "name": "bsp:path",
-          "value": "Tool/HIDCtrlTransferTest/HIDCtrlTransferTest/hid.lib"
-        },
-        {
-          "name": "bsp:component-granularity",
-          "value": "file"
-        },
-        {
-          "name": "bsp:license-status",
-          "value": "unresolved"
-        },
-        {
-          "name": "bsp:license-evidence",
-          "value": "Document/SBOM/evidence/binary-license-database.json"
-        },
-        {
-          "name": "bsp:license-evidence-record",
-          "value": "artifact:3f80f3213b65a99268cc19e38b1378cf381e8cb92730290ed4fce9c3e55dc756:d82c4a2c407f62ac"
-        },
-        {
-          "name": "bsp:artifact-binding",
-          "value": "SHA-256: 3f80f3213b65a99268cc19e38b1378cf381e8cb92730290ed4fce9c3e55dc756"
-        },
-        {
-          "name": "bsp:release-blocker",
-          "value": "LIC-02"
-        },
-        {
-          "name": "bsp:license-evidence-sha256",
-          "value": "3f243a71cdfc76fc86b96f9d042ca3d99b243280452f62a69b5a0c3725d7809c"
-        },
-        {
-          "name": "bsp:producer-attribution-status",
-          "value": "pending-review"
-        },
-        {
-          "name": "bsp:producer-attribution-evidence",
-          "value": "Historical M031 Test Sample SBOM V3.07.000-71-g4dc3d5af: matching path and SHA-256; supplier provenance remains under review"
-        }
-      ],
-      "evidence": {
-        "occurrences": [
-          {
-            "location": "Tool/HIDCtrlTransferTest/HIDCtrlTransferTest/hid.lib"
-          }
-        ]
-      },
-      "supplier": {
-        "name": "Nuvoton Technology Corp.",
-        "url": [
-          "https://www.nuvoton.com"
-        ]
-      }
-    },
-    {
-      "type": "file",
-      "bom-ref": "artifact:8b8721bf4e19b875082e5c0bbcdd191fc00442ca755f66947e5b21a8862ad3d4:275f308d9b6e7762",
-      "name": "Tool/HIDCtrlTransferTest/HIDCtrlTransferTest/hidclass.lib",
-      "version": "V3.07.000-71-g4dc3d5af",
-      "purl": "pkg:generic/nuvoton/m031bsp-binary@V3.07.000-71-g4dc3d5af?file_path=Tool%2FHIDCtrlTransferTest%2FHIDCtrlTransferTest%2Fhidclass.lib",
-      "hashes": [
-        {
-          "alg": "SHA-256",
-          "content": "8b8721bf4e19b875082e5c0bbcdd191fc00442ca755f66947e5b21a8862ad3d4"
-        }
-      ],
-      "licenses": [
-        {
-          "expression": "LicenseRef-Unresolved-Pending-Evidence"
-        }
-      ],
-      "scope": "required",
-      "description": "Binary artifact distributed in the M031BSP test-sample scope.",
-      "properties": [
-        {
-          "name": "bsp:sbom-category",
-          "value": "test-sample"
-        },
-        {
-          "name": "bsp:component-origin",
-          "value": "first-party"
-        },
-        {
-          "name": "bsp:identity-basis",
-          "value": "exact distributed file path, SHA-256, and BSP release"
-        },
-        {
-          "name": "bsp:path",
-          "value": "Tool/HIDCtrlTransferTest/HIDCtrlTransferTest/hidclass.lib"
-        },
-        {
-          "name": "bsp:component-granularity",
-          "value": "file"
-        },
-        {
-          "name": "bsp:license-status",
-          "value": "unresolved"
-        },
-        {
-          "name": "bsp:license-evidence",
-          "value": "Document/SBOM/evidence/binary-license-database.json"
-        },
-        {
-          "name": "bsp:license-evidence-record",
-          "value": "artifact:8b8721bf4e19b875082e5c0bbcdd191fc00442ca755f66947e5b21a8862ad3d4:275f308d9b6e7762"
-        },
-        {
-          "name": "bsp:artifact-binding",
-          "value": "SHA-256: 8b8721bf4e19b875082e5c0bbcdd191fc00442ca755f66947e5b21a8862ad3d4"
-        },
-        {
-          "name": "bsp:release-blocker",
-          "value": "LIC-02"
-        },
-        {
-          "name": "bsp:license-evidence-sha256",
-          "value": "3f243a71cdfc76fc86b96f9d042ca3d99b243280452f62a69b5a0c3725d7809c"
-        },
-        {
-          "name": "bsp:producer-attribution-status",
-          "value": "pending-review"
-        },
-        {
-          "name": "bsp:producer-attribution-evidence",
-          "value": "Historical M031 Test Sample SBOM V3.07.000-71-g4dc3d5af: matching path and SHA-256; supplier provenance remains under review"
-        }
-      ],
-      "evidence": {
-        "occurrences": [
-          {
-            "location": "Tool/HIDCtrlTransferTest/HIDCtrlTransferTest/hidclass.lib"
-          }
-        ]
-      },
-      "supplier": {
-        "name": "Nuvoton Technology Corp.",
-        "url": [
-          "https://www.nuvoton.com"
-        ]
-      }
-    },
-    {
-      "type": "file",
-      "bom-ref": "artifact:00912ceec31d6c7ae453f0323068ef29919fe2677d9d94bae20e2d6562dc82fb:4c7e6d49554252f4",
-      "name": "Tool/HIDCtrlTransferTest/HIDCtrlTransferTest/hidparse.lib",
-      "version": "V3.07.000-71-g4dc3d5af",
-      "purl": "pkg:generic/nuvoton/m031bsp-binary@V3.07.000-71-g4dc3d5af?file_path=Tool%2FHIDCtrlTransferTest%2FHIDCtrlTransferTest%2Fhidparse.lib",
-      "hashes": [
-        {
-          "alg": "SHA-256",
-          "content": "00912ceec31d6c7ae453f0323068ef29919fe2677d9d94bae20e2d6562dc82fb"
-        }
-      ],
-      "licenses": [
-        {
-          "expression": "LicenseRef-Unresolved-Pending-Evidence"
-        }
-      ],
-      "scope": "required",
-      "description": "Binary artifact distributed in the M031BSP test-sample scope.",
-      "properties": [
-        {
-          "name": "bsp:sbom-category",
-          "value": "test-sample"
-        },
-        {
-          "name": "bsp:component-origin",
-          "value": "first-party"
-        },
-        {
-          "name": "bsp:identity-basis",
-          "value": "exact distributed file path, SHA-256, and BSP release"
-        },
-        {
-          "name": "bsp:path",
-          "value": "Tool/HIDCtrlTransferTest/HIDCtrlTransferTest/hidparse.lib"
-        },
-        {
-          "name": "bsp:component-granularity",
-          "value": "file"
-        },
-        {
-          "name": "bsp:license-status",
-          "value": "unresolved"
-        },
-        {
-          "name": "bsp:license-evidence",
-          "value": "Document/SBOM/evidence/binary-license-database.json"
-        },
-        {
-          "name": "bsp:license-evidence-record",
-          "value": "artifact:00912ceec31d6c7ae453f0323068ef29919fe2677d9d94bae20e2d6562dc82fb:4c7e6d49554252f4"
-        },
-        {
-          "name": "bsp:artifact-binding",
-          "value": "SHA-256: 00912ceec31d6c7ae453f0323068ef29919fe2677d9d94bae20e2d6562dc82fb"
-        },
-        {
-          "name": "bsp:release-blocker",
-          "value": "LIC-02"
-        },
-        {
-          "name": "bsp:license-evidence-sha256",
-          "value": "3f243a71cdfc76fc86b96f9d042ca3d99b243280452f62a69b5a0c3725d7809c"
-        },
-        {
-          "name": "bsp:producer-attribution-status",
-          "value": "pending-review"
-        },
-        {
-          "name": "bsp:producer-attribution-evidence",
-          "value": "Historical M031 Test Sample SBOM V3.07.000-71-g4dc3d5af: matching path and SHA-256; supplier provenance remains under review"
-        }
-      ],
-      "evidence": {
-        "occurrences": [
-          {
-            "location": "Tool/HIDCtrlTransferTest/HIDCtrlTransferTest/hidparse.lib"
-          }
-        ]
-      },
-      "supplier": {
-        "name": "Nuvoton Technology Corp.",
-        "url": [
-          "https://www.nuvoton.com"
-        ]
-      }
-    },
-    {
-      "type": "file",
-      "bom-ref": "artifact:7bf22e0bc1a833e598e6f9874fd0296e69100467451fe1519a88ab3f358d031a:4a677cf779241274",
-      "name": "Tool/HIDCtrlTransferTest/HIDCtrlTransferTest/setupapi.lib",
-      "version": "V3.07.000-71-g4dc3d5af",
-      "purl": "pkg:generic/nuvoton/m031bsp-binary@V3.07.000-71-g4dc3d5af?file_path=Tool%2FHIDCtrlTransferTest%2FHIDCtrlTransferTest%2Fsetupapi.lib",
-      "hashes": [
-        {
-          "alg": "SHA-256",
-          "content": "7bf22e0bc1a833e598e6f9874fd0296e69100467451fe1519a88ab3f358d031a"
-        }
-      ],
-      "licenses": [
-        {
-          "expression": "LicenseRef-Unresolved-Pending-Evidence"
-        }
-      ],
-      "scope": "required",
-      "description": "Binary artifact distributed in the M031BSP test-sample scope.",
-      "properties": [
-        {
-          "name": "bsp:sbom-category",
-          "value": "test-sample"
-        },
-        {
-          "name": "bsp:component-origin",
-          "value": "first-party"
-        },
-        {
-          "name": "bsp:identity-basis",
-          "value": "exact distributed file path, SHA-256, and BSP release"
-        },
-        {
-          "name": "bsp:path",
-          "value": "Tool/HIDCtrlTransferTest/HIDCtrlTransferTest/setupapi.lib"
-        },
-        {
-          "name": "bsp:component-granularity",
-          "value": "file"
-        },
-        {
-          "name": "bsp:license-status",
-          "value": "unresolved"
-        },
-        {
-          "name": "bsp:license-evidence",
-          "value": "Document/SBOM/evidence/binary-license-database.json"
-        },
-        {
-          "name": "bsp:license-evidence-record",
-          "value": "artifact:7bf22e0bc1a833e598e6f9874fd0296e69100467451fe1519a88ab3f358d031a:4a677cf779241274"
-        },
-        {
-          "name": "bsp:artifact-binding",
-          "value": "SHA-256: 7bf22e0bc1a833e598e6f9874fd0296e69100467451fe1519a88ab3f358d031a"
-        },
-        {
-          "name": "bsp:release-blocker",
-          "value": "LIC-02"
-        },
-        {
-          "name": "bsp:license-evidence-sha256",
-          "value": "3f243a71cdfc76fc86b96f9d042ca3d99b243280452f62a69b5a0c3725d7809c"
-        },
-        {
-          "name": "bsp:producer-attribution-status",
-          "value": "pending-review"
-        },
-        {
-          "name": "bsp:producer-attribution-evidence",
-          "value": "Historical M031 Test Sample SBOM V3.07.000-71-g4dc3d5af: matching path and SHA-256; supplier provenance remains under review"
-        }
-      ],
-      "evidence": {
-        "occurrences": [
-          {
-            "location": "Tool/HIDCtrlTransferTest/HIDCtrlTransferTest/setupapi.lib"
-          }
-        ]
-      },
-      "supplier": {
-        "name": "Nuvoton Technology Corp.",
-        "url": [
-          "https://www.nuvoton.com"
         ]
       }
     },
@@ -4768,7 +3698,23 @@
         },
         {
           "name": "bsp:license-evidence-sha256",
-          "value": "3f243a71cdfc76fc86b96f9d042ca3d99b243280452f62a69b5a0c3725d7809c"
+          "value": "338d1478e7c7d592a2e2e873f0d0663602162e525b7329b45e309c7b18daca8f"
+        },
+        {
+          "name": "bsp:associated-artifact-evidence",
+          "value": "Document/SBOM/evidence/binary-license-database.json"
+        },
+        {
+          "name": "bsp:associated-artifact-evidence-sha256",
+          "value": "338d1478e7c7d592a2e2e873f0d0663602162e525b7329b45e309c7b18daca8f"
+        },
+        {
+          "name": "bsp:associated-artifact-scope",
+          "value": "1 distributed HID LIB files are associated with this tool; their exact hashes and unresolved license records remain in the evidence database."
+        },
+        {
+          "name": "bsp:license-scope-note",
+          "value": "The tool executable's Apache-2.0 claim does not establish the license of the associated LIB files or imply they are embedded in the executable."
         }
       ],
       "hashes": [
@@ -4782,93 +3728,6 @@
           {
             "location": "Tool/HIDTransferTest/HIDTransferTest.exe"
           }
-        ]
-      }
-    },
-    {
-      "type": "file",
-      "bom-ref": "artifact:22bcccaed9b092f4ab2aa12e1471959ed1847296f350bb6d7390b0718fdb5ca4:43e8a20b5287d05e",
-      "name": "Tool/HIDTransferTest/HIDTransferTest/hid.lib",
-      "version": "V3.07.000-71-g4dc3d5af",
-      "purl": "pkg:generic/nuvoton/m031bsp-binary@V3.07.000-71-g4dc3d5af?file_path=Tool%2FHIDTransferTest%2FHIDTransferTest%2Fhid.lib",
-      "hashes": [
-        {
-          "alg": "SHA-256",
-          "content": "22bcccaed9b092f4ab2aa12e1471959ed1847296f350bb6d7390b0718fdb5ca4"
-        }
-      ],
-      "licenses": [
-        {
-          "expression": "LicenseRef-Unresolved-Pending-Evidence"
-        }
-      ],
-      "scope": "required",
-      "description": "Binary artifact distributed in the M031BSP test-sample scope.",
-      "properties": [
-        {
-          "name": "bsp:sbom-category",
-          "value": "test-sample"
-        },
-        {
-          "name": "bsp:component-origin",
-          "value": "first-party"
-        },
-        {
-          "name": "bsp:identity-basis",
-          "value": "exact distributed file path, SHA-256, and BSP release"
-        },
-        {
-          "name": "bsp:path",
-          "value": "Tool/HIDTransferTest/HIDTransferTest/hid.lib"
-        },
-        {
-          "name": "bsp:component-granularity",
-          "value": "file"
-        },
-        {
-          "name": "bsp:license-status",
-          "value": "unresolved"
-        },
-        {
-          "name": "bsp:license-evidence",
-          "value": "Document/SBOM/evidence/binary-license-database.json"
-        },
-        {
-          "name": "bsp:license-evidence-record",
-          "value": "artifact:22bcccaed9b092f4ab2aa12e1471959ed1847296f350bb6d7390b0718fdb5ca4:43e8a20b5287d05e"
-        },
-        {
-          "name": "bsp:artifact-binding",
-          "value": "SHA-256: 22bcccaed9b092f4ab2aa12e1471959ed1847296f350bb6d7390b0718fdb5ca4"
-        },
-        {
-          "name": "bsp:release-blocker",
-          "value": "LIC-02"
-        },
-        {
-          "name": "bsp:license-evidence-sha256",
-          "value": "3f243a71cdfc76fc86b96f9d042ca3d99b243280452f62a69b5a0c3725d7809c"
-        },
-        {
-          "name": "bsp:producer-attribution-status",
-          "value": "pending-review"
-        },
-        {
-          "name": "bsp:producer-attribution-evidence",
-          "value": "Historical M031 Test Sample SBOM V3.07.000-71-g4dc3d5af: matching path and SHA-256; supplier provenance remains under review"
-        }
-      ],
-      "evidence": {
-        "occurrences": [
-          {
-            "location": "Tool/HIDTransferTest/HIDTransferTest/hid.lib"
-          }
-        ]
-      },
-      "supplier": {
-        "name": "Nuvoton Technology Corp.",
-        "url": [
-          "https://www.nuvoton.com"
         ]
       }
     }
@@ -4907,23 +3766,8 @@
         "artifact:911e4c166fe9b06c8e2e31ab46b56ef662c43cba208d2088ca1d41c6d584e183:a5f94c445c17f408",
         "artifact:ce0ed66a5db0a0c061fd92975939f48e93affad15f3f6e806d44b3e82078b3db:0834cff93a752b20",
         "artifact:76e4d01dbf17ca7525e3a9156bd7e6274c5db0fff88a25943c25c8d2bdd38d92:79d73c1470b69b8d",
-        "artifact:b6cce61a29d169b2ef1549edc4963e5a08e5e5c7386bd4f69ceb8d8e0e98ce68:0fa884fae9839441",
-        "artifact:bd9de867084d3c382e04778583d78d752584307eaf9532d02a8f3eb66f74bd6c:771e010d269de26b",
-        "artifact:86b4607a15ac351ad12fbce4c4e5a0776e747b3c299b7bfaaf2f7e122ca32a9a:f11bd164cd5c1aff",
-        "artifact:9bb5fbfb3a36bd9e012b60535a5438f2473567ace6613be7af6e9806cad6df25:6dac6fea35a98ebd",
-        "artifact:e95072664412099f5a2e3a9947590a151ad3859ab61d30ad25615e9ea00049ba:fa21ae18bde8ddf5",
-        "artifact:50e4d1c80e74127bd753d45e2ac2c75e2a4cb7661ac3a2fdd98b6fc97ed97915:6bef28defcd839f9",
-        "artifact:7f8f1004c4ff8a18eddf70c8cc2bcd36185dddea968be833006e513a68d72d13:d48f6c8ef0e968f5",
-        "artifact:13b95a7812ad24ee9f66a559aa449e4e640096a9f6838ed1f6c359a36bf8049c:ff9e5b938c467588",
-        "artifact:bac75c972b9aaa66b7b7b54a8894eeadaa32812c6db9c66fbfbcaac160b075ad:0e1f8b1e33a3d7b0",
-        "artifact:cda4cea4c922c19d5d9429fe3802efd5b5f8491b75b662a909c476defa72049d:9e592c992b33fd33",
         "artifact:9099be6e12479e50b0706e3dfe1828fa4fd62dcbcc0c2a462db1783b35ecac5f:78228f8aaa1ab4cb",
-        "artifact:3f80f3213b65a99268cc19e38b1378cf381e8cb92730290ed4fce9c3e55dc756:d82c4a2c407f62ac",
-        "artifact:8b8721bf4e19b875082e5c0bbcdd191fc00442ca755f66947e5b21a8862ad3d4:275f308d9b6e7762",
-        "artifact:00912ceec31d6c7ae453f0323068ef29919fe2677d9d94bae20e2d6562dc82fb:4c7e6d49554252f4",
-        "artifact:7bf22e0bc1a833e598e6f9874fd0296e69100467451fe1519a88ab3f358d031a:4a677cf779241274",
-        "artifact:24bdd0baadd8ee6632b40757d2f599f391f9b87b87e23f8fb30324c8c873e747:2c03afe34af981e7",
-        "artifact:22bcccaed9b092f4ab2aa12e1471959ed1847296f350bb6d7390b0718fdb5ca4:43e8a20b5287d05e"
+        "artifact:24bdd0baadd8ee6632b40757d2f599f391f9b87b87e23f8fb30324c8c873e747:2c03afe34af981e7"
       ]
     },
     {
@@ -5047,72 +3891,23 @@
       "dependsOn": []
     },
     {
-      "ref": "artifact:b6cce61a29d169b2ef1549edc4963e5a08e5e5c7386bd4f69ceb8d8e0e98ce68:0fa884fae9839441",
-      "dependsOn": []
-    },
-    {
-      "ref": "artifact:bd9de867084d3c382e04778583d78d752584307eaf9532d02a8f3eb66f74bd6c:771e010d269de26b",
-      "dependsOn": []
-    },
-    {
-      "ref": "artifact:86b4607a15ac351ad12fbce4c4e5a0776e747b3c299b7bfaaf2f7e122ca32a9a:f11bd164cd5c1aff",
-      "dependsOn": []
-    },
-    {
-      "ref": "artifact:9bb5fbfb3a36bd9e012b60535a5438f2473567ace6613be7af6e9806cad6df25:6dac6fea35a98ebd",
-      "dependsOn": []
-    },
-    {
-      "ref": "artifact:e95072664412099f5a2e3a9947590a151ad3859ab61d30ad25615e9ea00049ba:fa21ae18bde8ddf5",
-      "dependsOn": []
-    },
-    {
-      "ref": "artifact:50e4d1c80e74127bd753d45e2ac2c75e2a4cb7661ac3a2fdd98b6fc97ed97915:6bef28defcd839f9",
-      "dependsOn": []
-    },
-    {
-      "ref": "artifact:7f8f1004c4ff8a18eddf70c8cc2bcd36185dddea968be833006e513a68d72d13:d48f6c8ef0e968f5",
-      "dependsOn": []
-    },
-    {
-      "ref": "artifact:13b95a7812ad24ee9f66a559aa449e4e640096a9f6838ed1f6c359a36bf8049c:ff9e5b938c467588",
-      "dependsOn": []
-    },
-    {
-      "ref": "artifact:bac75c972b9aaa66b7b7b54a8894eeadaa32812c6db9c66fbfbcaac160b075ad:0e1f8b1e33a3d7b0",
-      "dependsOn": []
-    },
-    {
-      "ref": "artifact:cda4cea4c922c19d5d9429fe3802efd5b5f8491b75b662a909c476defa72049d:9e592c992b33fd33",
-      "dependsOn": []
-    },
-    {
       "ref": "artifact:9099be6e12479e50b0706e3dfe1828fa4fd62dcbcc0c2a462db1783b35ecac5f:78228f8aaa1ab4cb",
-      "dependsOn": []
-    },
-    {
-      "ref": "artifact:3f80f3213b65a99268cc19e38b1378cf381e8cb92730290ed4fce9c3e55dc756:d82c4a2c407f62ac",
-      "dependsOn": []
-    },
-    {
-      "ref": "artifact:8b8721bf4e19b875082e5c0bbcdd191fc00442ca755f66947e5b21a8862ad3d4:275f308d9b6e7762",
-      "dependsOn": []
-    },
-    {
-      "ref": "artifact:00912ceec31d6c7ae453f0323068ef29919fe2677d9d94bae20e2d6562dc82fb:4c7e6d49554252f4",
-      "dependsOn": []
-    },
-    {
-      "ref": "artifact:7bf22e0bc1a833e598e6f9874fd0296e69100467451fe1519a88ab3f358d031a:4a677cf779241274",
       "dependsOn": []
     },
     {
       "ref": "artifact:24bdd0baadd8ee6632b40757d2f599f391f9b87b87e23f8fb30324c8c873e747:2c03afe34af981e7",
       "dependsOn": []
-    },
-    {
-      "ref": "artifact:22bcccaed9b092f4ab2aa12e1471959ed1847296f350bb6d7390b0718fdb5ca4:43e8a20b5287d05e",
-      "dependsOn": []
     }
-  ]
+  ],
+  "signature": {
+    "algorithm": "ES256",
+    "keyId": "M031BSP-internal-test",
+    "publicKey": {
+      "kty": "EC",
+      "crv": "P-256",
+      "x": "K5qm2IwKBj0LyPh_gOiRy4REyOjZLiQ5Q6GWYljOBuA",
+      "y": "bwPbMuGwSo0gstksq0G1UOkzXy1TlznFYAznyf_DUxo"
+    },
+    "value": "buQ5UXvCLJDhgaLgpl-LvE5hG63WOdMVyiSHjWFleagKlVRoLQBN3XfXdVAsSnCYIVeeOEnc1VigQGqu8fiAHw"
+  }
 }
