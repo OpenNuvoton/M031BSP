@@ -1,0 +1,535 @@
+{
+  "$schema": "http://cyclonedx.org/schema/bom-1.6.schema.json",
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.6",
+  "serialNumber": "urn:uuid:fd00e9cc-213a-51cf-86be-0a5eaa2c626e",
+  "version": 1,
+  "metadata": {
+    "timestamp": "2026-12-15T08:40:44Z",
+    "tools": {
+      "components": [
+        {
+          "type": "application",
+          "author": "anchore",
+          "name": "syft",
+          "version": "1.45.1"
+        }
+      ]
+    },
+    "component": {
+      "bom-ref": "6aec29427ee362d1",
+      "type": "library",
+      "name": "MCU Driver",
+      "version": "V3.07.000-71-g4dc3d5af",
+      "supplier": {
+        "name": "Nuvoton Technology Corp.",
+        "url": [
+          "https://www.nuvoton.com"
+        ]
+      },
+      "purl": "pkg:generic/nuvoton/mcu-driver@V3.07.000-71-g4dc3d5af",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0",
+            "acknowledgement": "declared"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "bsp:scope",
+          "value": "Components included in, linked with, deployed to, or reasonably expected to be integrated into final product firmware/software."
+        },
+        {
+          "name": "bsp:scope-policy-file",
+          "value": "product-scope.yaml"
+        },
+        {
+          "name": "bsp:runtime-scope",
+          "value": "true"
+        },
+        {
+          "name": "bsp:included-in-product-firmware",
+          "value": "true"
+        },
+        {
+          "name": "bsp:third-party-components",
+          "value": "Third-party component status is represented by component-level bsp:component-origin properties and manual SCA evidence."
+        },
+        {
+          "name": "bsp:product-scope-include-path",
+          "value": "Library/CMSIS"
+        },
+        {
+          "name": "bsp:product-scope-include-path",
+          "value": "Library/Device"
+        },
+        {
+          "name": "bsp:product-scope-include-path",
+          "value": "Library/StdDriver"
+        },
+        {
+          "name": "bsp:product-scope-exclude-path",
+          "value": "Document/"
+        },
+        {
+          "name": "bsp:product-scope-exclude-path",
+          "value": "SampleCode/"
+        },
+        {
+          "name": "bsp:product-scope-exclude-path",
+          "value": "ThirdParty/"
+        },
+        {
+          "name": "bsp:product-scope-exclude-path",
+          "value": "Tool/"
+        },
+        {
+          "name": "bsp:formal-source-commit",
+          "value": "4dc3d5af62330f8a4366d2392c3b2f773200b3ab"
+        },
+        {
+          "name": "bsp:sbom-sync-base-commit",
+          "value": "14039966eeb207be101a34d1de4942fc09864af3"
+        },
+        {
+          "name": "bsp:release-state",
+          "value": "pending"
+        },
+        {
+          "name": "bsp:distribution-state",
+          "value": "pending"
+        },
+        {
+          "name": "bsp:scan-status",
+          "value": "blocked-pending-identity"
+        },
+        {
+          "name": "bsp:vex-status",
+          "value": "not_assessed"
+        },
+        {
+          "name": "bsp:security-approval",
+          "value": "pending"
+        },
+        {
+          "name": "bsp:release-gate",
+          "value": "blocked"
+        },
+        {
+          "name": "bsp:sbom-category",
+          "value": "product"
+        },
+        {
+          "name": "bsp:license-evidence",
+          "value": "LICENSE"
+        },
+        {
+          "name": "bsp:license-evidence-sha256",
+          "value": "49bbe9114e49214df2ccc324cb3ac8d1d1aa1c3a0947f94c286765e86647b32e"
+        },
+        {
+          "name": "bsp:notice-evidence",
+          "value": "NOTICE"
+        },
+        {
+          "name": "bsp:notice-evidence-sha256",
+          "value": "2e0ea189389b3d07cdf25707d7e49c3938684a904b40d93fe1dbe2a52bf4d642"
+        },
+        {
+          "name": "bsp:spdx-sync:id",
+          "value": "SPDXRef-b904935daf528acf525ca6e523ad4ce5b9e71f0898c4d1738322d185697d99e1"
+        },
+        {
+          "name": "bsp:spdx-sync:license-concluded",
+          "value": "NOASSERTION"
+        },
+        {
+          "name": "bsp:spdx-sync:download-location",
+          "value": "NOASSERTION"
+        },
+        {
+          "name": "bsp:spdx-sync:license-declared",
+          "value": "Apache-2.0"
+        }
+      ]
+    },
+    "supplier": {
+      "name": "Nuvoton Technology Corp.",
+      "url": [
+        "https://www.nuvoton.com"
+      ]
+    },
+    "authors": [
+      {
+        "name": "Nuvoton Technology Corp."
+      }
+    ],
+    "lifecycles": [
+      {
+        "phase": "pre-build"
+      }
+    ],
+    "properties": [
+      {
+        "name": "bsp:spdx-sync:signed-source-signature-purpose",
+        "value": "Internal test only; not an approved release signing identity."
+      },
+      {
+        "name": "bsp:spdx-sync:status",
+        "value": "unsigned-review-candidate-not-release-approved"
+      },
+      {
+        "name": "bsp:spdx-sync:signed-source-file",
+        "value": "M031BSP_Product_SBOM_cdx.json"
+      },
+      {
+        "name": "bsp:spdx-sync:signed-source-sha256",
+        "value": "a6526deaf86e15692be4088688f51e756fe6da4321e5475eec07b20f9b7af30a"
+      },
+      {
+        "name": "bsp:spdx-sync:spdx-file",
+        "value": "M031BSP_Product_SBOM_spdx.json"
+      },
+      {
+        "name": "bsp:spdx-sync:spdx-sha256",
+        "value": "d4154c5a745743c1bbc5788ad47ea09c63efca7ab30d30866484f3f9cc4664c6"
+      },
+      {
+        "name": "bsp:spdx-sync:license-semantics",
+        "value": "SPDX fields below are copied as review information, not additional license conclusions. Extracted license texts remain in the hash-bound SPDX document."
+      }
+    ]
+  },
+  "components": [
+    {
+      "type": "library",
+      "bom-ref": "m031bsp:product-component:library-device",
+      "name": "M031 Device",
+      "version": "V3.07.000-71-g4dc3d5af",
+      "supplier": {
+        "name": "Nuvoton Technology Corp.",
+        "url": [
+          "https://www.nuvoton.com"
+        ]
+      },
+      "purl": "pkg:generic/nuvoton/library-device@V3.07.000-71-g4dc3d5af",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "b843d31e3b80e639fd93e8bdeb6e2688baf9757768c7fa6252e7dd214bd4cc4e"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0",
+            "acknowledgement": "declared"
+          }
+        }
+      ],
+      "scope": "required",
+      "description": "Directory-level first-party BSP product component included from product scope path Library/Device",
+      "properties": [
+        {
+          "name": "bsp:sbom-category",
+          "value": "product"
+        },
+        {
+          "name": "bsp:component-origin",
+          "value": "first-party"
+        },
+        {
+          "name": "bsp:component-granularity",
+          "value": "directory"
+        },
+        {
+          "name": "bsp:scope-policy-file",
+          "value": "product-scope.yaml"
+        },
+        {
+          "name": "bsp:runtime-scope",
+          "value": "true"
+        },
+        {
+          "name": "bsp:included-in-product-firmware",
+          "value": "true"
+        },
+        {
+          "name": "bsp:license-evidence",
+          "value": "LICENSE"
+        },
+        {
+          "name": "bsp:license-evidence-sha256",
+          "value": "49bbe9114e49214df2ccc324cb3ac8d1d1aa1c3a0947f94c286765e86647b32e"
+        },
+        {
+          "name": "bsp:notice-evidence",
+          "value": "NOTICE"
+        },
+        {
+          "name": "bsp:notice-evidence-sha256",
+          "value": "2e0ea189389b3d07cdf25707d7e49c3938684a904b40d93fe1dbe2a52bf4d642"
+        },
+        {
+          "name": "bsp:path",
+          "value": "Library/Device"
+        },
+        {
+          "name": "bsp:component-hash-algorithm",
+          "value": "sha256-path-nul-content-nul-v1"
+        },
+        {
+          "name": "bsp:component-hash-file-count",
+          "value": "44"
+        },
+        {
+          "name": "bsp:spdx-sync:id",
+          "value": "SPDXRef-a134b5e759af89af652e0a7589495dcd06d95c243f4881af5cdf76964965f854"
+        },
+        {
+          "name": "bsp:spdx-sync:license-concluded",
+          "value": "NOASSERTION"
+        },
+        {
+          "name": "bsp:spdx-sync:download-location",
+          "value": "git+https://github.com/OpenNuvoton/M031BSP.git@4863e57ba6b9339fb8dc10eb21bcd91c29b121ad#Library/Device"
+        },
+        {
+          "name": "bsp:spdx-sync:license-declared",
+          "value": "Apache-2.0"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "m031bsp:product-component:library-stddriver",
+      "name": "M031 StdDriver",
+      "version": "V3.07.000-71-g4dc3d5af",
+      "supplier": {
+        "name": "Nuvoton Technology Corp.",
+        "url": [
+          "https://www.nuvoton.com"
+        ]
+      },
+      "purl": "pkg:generic/nuvoton/library-stddriver@V3.07.000-71-g4dc3d5af",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "4963c5edeed2ccc4f12d771c8379037ea62b17dcb7e950bce81bbbe9c4b2371e"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0",
+            "acknowledgement": "declared"
+          }
+        },
+        {
+          "license": {
+            "id": "Apache-2.0",
+            "acknowledgement": "concluded"
+          }
+        }
+      ],
+      "scope": "required",
+      "description": "Directory-level first-party BSP product component included from product scope path Library/StdDriver\nLicense review: All 48 StdDriver source and header files carry Apache-2.0 identifiers; the reviewed path-and-content digest is 84701cfd2bc3e8e0e6052abf985d2b5e0faf852e09cf0b8247460b98e2f46ca1.",
+      "properties": [
+        {
+          "name": "bsp:sbom-category",
+          "value": "product"
+        },
+        {
+          "name": "bsp:component-origin",
+          "value": "first-party"
+        },
+        {
+          "name": "bsp:component-granularity",
+          "value": "directory"
+        },
+        {
+          "name": "bsp:scope-policy-file",
+          "value": "product-scope.yaml"
+        },
+        {
+          "name": "bsp:runtime-scope",
+          "value": "true"
+        },
+        {
+          "name": "bsp:included-in-product-firmware",
+          "value": "true"
+        },
+        {
+          "name": "bsp:license-evidence",
+          "value": "LICENSE"
+        },
+        {
+          "name": "bsp:license-evidence-sha256",
+          "value": "49bbe9114e49214df2ccc324cb3ac8d1d1aa1c3a0947f94c286765e86647b32e"
+        },
+        {
+          "name": "bsp:notice-evidence",
+          "value": "NOTICE"
+        },
+        {
+          "name": "bsp:notice-evidence-sha256",
+          "value": "2e0ea189389b3d07cdf25707d7e49c3938684a904b40d93fe1dbe2a52bf4d642"
+        },
+        {
+          "name": "bsp:path",
+          "value": "Library/StdDriver"
+        },
+        {
+          "name": "bsp:component-hash-algorithm",
+          "value": "sha256-path-nul-content-nul-v1"
+        },
+        {
+          "name": "bsp:component-hash-file-count",
+          "value": "48"
+        },
+        {
+          "name": "bsp:spdx-sync:id",
+          "value": "SPDXRef-f1c97b4577bb8d343fed2247f909393b65881bb7335466c455dab76f9cec3e58"
+        },
+        {
+          "name": "bsp:spdx-sync:license-concluded",
+          "value": "Apache-2.0"
+        },
+        {
+          "name": "bsp:spdx-sync:download-location",
+          "value": "git+https://github.com/OpenNuvoton/M031BSP.git@4863e57ba6b9339fb8dc10eb21bcd91c29b121ad#Library/StdDriver"
+        },
+        {
+          "name": "bsp:spdx-sync:copyright-text",
+          "value": "* @copyright (C) 2018 Nuvoton Technology Corp. All rights reserved.\n* @copyright (C) 2020 Nuvoton Technology Corp. All rights reserved.\n* Copyright (C) 2018 Nuvoton Technology Corp. All rights reserved.\n* copyright (C) 2018 Nuvoton Technology Corp. All rights reserved.\n/*** (C) COPYRIGHT 2016 Nuvoton Technology Corp. ***/\n/*** (C) COPYRIGHT 2017 Nuvoton Technology Corp. ***/\n/*** (C) COPYRIGHT 2018 Nuvoton Technology Corp. ***/"
+        },
+        {
+          "name": "bsp:spdx-sync:license-declared",
+          "value": "Apache-2.0"
+        },
+        {
+          "name": "bsp:spdx-sync:license-comments",
+          "value": "All 48 StdDriver source and header files carry Apache-2.0 identifiers; the reviewed path-and-content digest is 84701cfd2bc3e8e0e6052abf985d2b5e0faf852e09cf0b8247460b98e2f46ca1."
+        }
+      ],
+      "copyright": "* @copyright (C) 2018 Nuvoton Technology Corp. All rights reserved.\n* @copyright (C) 2020 Nuvoton Technology Corp. All rights reserved.\n* Copyright (C) 2018 Nuvoton Technology Corp. All rights reserved.\n* copyright (C) 2018 Nuvoton Technology Corp. All rights reserved.\n/*** (C) COPYRIGHT 2016 Nuvoton Technology Corp. ***/\n/*** (C) COPYRIGHT 2017 Nuvoton Technology Corp. ***/\n/*** (C) COPYRIGHT 2018 Nuvoton Technology Corp. ***/"
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:generic/cmsis@6.1.0?source=vendored&path=Library/CMSIS",
+      "name": "CMSIS",
+      "version": "6.1.0",
+      "scope": "required",
+      "author": "Arm Ltd.",
+      "supplier": {
+        "name": "Arm Ltd."
+      },
+      "purl": "pkg:generic/cmsis@6.1.0",
+      "description": "Arm Cortex Microcontroller Software Interface Standard (CMSIS) framework used by M031 BSP.",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0",
+            "acknowledgement": "declared"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "src_path",
+          "value": "Library/CMSIS"
+        },
+        {
+          "name": "integration",
+          "value": "vendored_source"
+        },
+        {
+          "name": "bsp:component-origin",
+          "value": "third-party"
+        },
+        {
+          "name": "bsp:component-source",
+          "value": "Arm Ltd."
+        },
+        {
+          "name": "bsp:upstream-repository",
+          "value": "https://github.com/ARM-software/CMSIS_6"
+        },
+        {
+          "name": "bsp:evidence-file",
+          "value": "Document/SBOM/components/ProductView/sca_cmsis.json"
+        },
+        {
+          "name": "bsp:evidence-path",
+          "value": "Library/CMSIS"
+        },
+        {
+          "name": "bsp:version-evidence",
+          "value": "Library/CMSIS/Core/Include/cmsis_version.h"
+        },
+        {
+          "name": "bsp:license-evidence",
+          "value": "LICENSE"
+        },
+        {
+          "name": "bsp:license-evidence-sha256",
+          "value": "49bbe9114e49214df2ccc324cb3ac8d1d1aa1c3a0947f94c286765e86647b32e"
+        },
+        {
+          "name": "bsp:notice-evidence",
+          "value": "NOTICE"
+        },
+        {
+          "name": "bsp:notice-evidence-sha256",
+          "value": "2e0ea189389b3d07cdf25707d7e49c3938684a904b40d93fe1dbe2a52bf4d642"
+        },
+        {
+          "name": "bsp:spdx-sync:id",
+          "value": "SPDXRef-7dc47ce7b8e1fa7cd9ee0f8c344aedf8628eb5f88b9677ccb66112ec5fbcd020"
+        },
+        {
+          "name": "bsp:spdx-sync:license-concluded",
+          "value": "NOASSERTION"
+        },
+        {
+          "name": "bsp:spdx-sync:download-location",
+          "value": "git+https://github.com/OpenNuvoton/M031BSP.git@4863e57ba6b9339fb8dc10eb21bcd91c29b121ad#Library/CMSIS"
+        },
+        {
+          "name": "bsp:spdx-sync:license-declared",
+          "value": "Apache-2.0"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "3b9195c5373a2a4dbfd968b083b3d7f5f446f9ec2e126f75928ac1ff4356b91e"
+        }
+      ]
+    }
+  ],
+  "dependencies": [
+    {
+      "ref": "6aec29427ee362d1",
+      "dependsOn": [
+        "m031bsp:product-component:library-device",
+        "m031bsp:product-component:library-stddriver",
+        "pkg:generic/cmsis@6.1.0?source=vendored&path=Library/CMSIS"
+      ]
+    },
+    {
+      "ref": "m031bsp:product-component:library-device",
+      "dependsOn": []
+    },
+    {
+      "ref": "m031bsp:product-component:library-stddriver",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:generic/cmsis@6.1.0?source=vendored&path=Library/CMSIS",
+      "dependsOn": []
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "description": "Runtime archive identities and retained members observed in maps for the eight FMC IAP BINs. The archives themselves were not retained as build-time inputs, so no archive checksum is asserted.",
+  "evidence": "Document/SBOM/evidence/fmc-iap-license-follow-up.md",
+  "mapArchives": {
+    "M031-FMC-IAP-rebuilt-candidates.zip": "45a491986dcff43bc7d70cf44219e790c3027b598d0b76052ceea8f1ad540e93",
+    "M031-FMC-IAP-size-optimized-evidence.zip": "8a74da6903a1d9d533a5140e2567149f39ad860cb573f0dcec0863b03c10f455",
+    "M031-FMC-IAP-IAR-map-audit.zip": "475cb9b0f74c955f03de68bd3d14d7e243e6b6a37dcd9fac9f5d4265fb9a7f1a"
+  },
+  "runtimes": {
+    "gnu-libgcc": {
+      "name": "Arm GNU libgcc.a",
+      "toolchain": "Arm GNU GCC 14.3.1; currently installed toolchain identifies as 14.3.Rel1",
+      "members": ["_udivsi3.o", "_dvmd_tls.o"],
+      "notice": "The release's lib1funcs.S is a source candidate for the two members and identifies GPL-3.0-or-later with GCC Runtime Library Exception 3.1; the source-to-build-object match and exception conditions are not independently established.",
+      "references": ["https://gnu.googlesource.com/gcc/+/c6ee55bf5766d1d38e57d92e3a757fde4722d55d/libgcc/config/arm/lib1funcs.S", "https://www.gnu.org/licenses/gcc-exception-3.1.en.html"]
+    },
+    "gnu-newlib": {
+      "name": "Arm GNU newlib libc_nano.a",
+      "toolchain": "Arm GNU GCC 14.3.1; currently installed toolchain identifies as 14.3.Rel1",
+      "members": ["libc_a-exit.o", "libc_a-findfp.o", "libc_a-init.o", "libc_a-memset.o"],
+      "notice": "Arm's release notes identify Newlib revision 2f43c4b625a1f72dc794144c799bfa4d9e812716. The findfp.c and init.c notices require preservation and include additional conditions; the applicable exit.c and memset.c default notices are not uniquely established. The member-to-source match is map-based rather than a build-object hash proof.",
+      "references": ["https://gitlab.arm.com/tooling/gnu-toolchains-for-arm/-/raw/releases/14.3.rel1/release_notes.md", "https://raw.githubusercontent.com/RTEMS/sourceware-mirror-newlib-cygwin/2f43c4b625a1f72dc794144c799bfa4d9e812716/newlib/libc/stdio/findfp.c", "https://raw.githubusercontent.com/RTEMS/sourceware-mirror-newlib-cygwin/2f43c4b625a1f72dc794144c799bfa4d9e812716/newlib/libc/misc/init.c", "https://raw.githubusercontent.com/RTEMS/sourceware-mirror-newlib-cygwin/2f43c4b625a1f72dc794144c799bfa4d9e812716/COPYING.NEWLIB"]
+    },
+    "gnu-libnosys": {
+      "name": "Arm GNU libnosys.a",
+      "toolchain": "Arm GNU GCC 14.3.1; currently installed toolchain identifies as 14.3.Rel1",
+      "members": ["_exit.o"],
+      "notice": "The candidate _exit.c has no file-specific license notice. COPYING.LIBGLOSS contains multiple notices with differing scope; the applicable notices have not been uniquely determined.",
+      "references": ["https://raw.githubusercontent.com/RTEMS/sourceware-mirror-newlib-cygwin/2f43c4b625a1f72dc794144c799bfa4d9e812716/libgloss/libnosys/_exit.c", "https://raw.githubusercontent.com/RTEMS/sourceware-mirror-newlib-cygwin/2f43c4b625a1f72dc794144c799bfa4d9e812716/COPYING.LIBGLOSS"]
+    },
+    "iar-dlib": {
+      "name": "IAR dl6M_tlf.a",
+      "toolchain": "IAR Embedded Workbench for Arm 8.42.1",
+      "members": ["exit.o", "low_level_init.o"],
+      "notice": "A later relink produced byte-identical BINs; its maps show these members. The user confirmed company licensing and BIN distribution rights. Installed IAR source terms cover some low-level source but do not by themselves establish all archive-member terms.",
+      "references": ["https://www.iar.com/support/software-license-agreement"]
+    },
+    "iar-runtime": {
+      "name": "IAR rt6M_tl.a",
+      "toolchain": "IAR Embedded Workbench for Arm 8.42.1",
+      "members": ["I32DivModFast.o", "IntDivZer.o", "cexit.o", "cmain.o", "copy_init3.o", "cstartup_M.o", "data_init.o"],
+      "notice": "A later relink produced byte-identical BINs; its maps show these members. The user confirmed company licensing and BIN distribution rights. The exact member-level terms and applicable notices remain unidentified.",
+      "references": ["https://www.iar.com/support/software-license-agreement"]
+    },
+    "iar-shb": {
+      "name": "IAR shb_l.a",
+      "toolchain": "IAR Embedded Workbench for Arm 8.42.1",
+      "members": ["exit.o"],
+      "notice": "A later relink produced byte-identical BINs; its maps show this member. The user confirmed company licensing and BIN distribution rights. The exact member-level terms and applicable notices remain unidentified.",
+      "references": ["https://www.iar.com/support/software-license-agreement"]
+    },
+    "keil-microlib": {
+      "name": "Arm Microlib mc_p.l",
+      "toolchain": "Arm Compiler for Embedded 6.22",
+      "members": ["entry2.o", "entry5.o", "entry9a.o", "handlers.o", "init.o", "uidiv_div0.o"],
+      "notice": "The size-optimized maps show nonzero code from these members. Installed Arm target-library terms restrict redistribution to qualifying linked applications and include notice, processor, marketing and downstream conditions. User confirmed the Keil purchase and BIN delivery with the BSP; exact applicable edition and notice compliance remain unverified.",
+      "references": ["https://support.arm.com/documentation/101454/0108/License-Agreements-and-Terminologies/License-Agreement-MDK-v5-40-and-above/Redistributables"]
+    }
+  },
+  "builds": {
+    "RegBased/GCC": {"mapArchive": "M031-FMC-IAP-rebuilt-candidates.zip", "mapPath": "maps/RegBased-GCC.map", "mapSha256": "a5b88780b78c39b2a8c5a9510d6004a3263961b41dc598f34ecb4dae7d1fc152", "basis": "original candidate build map; GCC/Eclipse build was a manual reconstruction", "runtimes": ["gnu-libgcc", "gnu-newlib", "gnu-libnosys"]},
+    "RegBased/VSCode": {"mapArchive": "M031-FMC-IAP-rebuilt-candidates.zip", "mapPath": "maps/RegBased-VSCode.map", "mapSha256": "e3348b13d509a5efc42212a80837df774c5d3463845870139209be729537946c", "basis": "original candidate build map", "runtimes": ["gnu-libgcc", "gnu-newlib", "gnu-libnosys"]},
+    "StdDriver/GCC": {"mapArchive": "M031-FMC-IAP-rebuilt-candidates.zip", "mapPath": "maps/StdDriver-GCC.map", "mapSha256": "e0e14538dbdc2ad641787bbd29590ee1af8290b2a2170f42bb469c41c57a2a2d", "basis": "original candidate build map; GCC/Eclipse build was a manual reconstruction", "runtimes": ["gnu-libgcc", "gnu-newlib", "gnu-libnosys"]},
+    "StdDriver/VSCode": {"mapArchive": "M031-FMC-IAP-size-optimized-evidence.zip", "mapPath": "StdDriver-VSCode/map.map", "mapSha256": "9abbeefffb0f0b7d0f564b4c2dd600f838dfac31e1bd322dbcbbf54d28db3f2e", "basis": "size-optimized candidate build map", "runtimes": ["gnu-libgcc", "gnu-newlib", "gnu-libnosys"]},
+    "RegBased/IAR": {"mapArchive": "M031-FMC-IAP-IAR-map-audit.zip", "mapPath": "RegBased.map", "mapSha256": "118c3f19222a00f69687dc5748cbacc0c430314fab72e6a6a477f59978d71c9d", "basis": "subsequent relink map; resulting BIN was reported byte-identical, not an original build map", "runtimes": ["iar-dlib", "iar-runtime", "iar-shb"]},
+    "StdDriver/IAR": {"mapArchive": "M031-FMC-IAP-IAR-map-audit.zip", "mapPath": "StdDriver.map", "mapSha256": "233067a32fd70b4f85b466704960127eae598e56a9a5813871098bf57b07cda7", "basis": "subsequent relink map; resulting BIN was reported byte-identical, not an original build map", "runtimes": ["iar-dlib", "iar-runtime", "iar-shb"]},
+    "RegBased/KEIL": {"mapArchive": "M031-FMC-IAP-size-optimized-evidence.zip", "mapPath": "RegBased-KEIL/map.map", "mapSha256": "99d618235afd8f8ccaf086192ab4040afdd46f3f2af6b6187860b0f07e674388", "basis": "size-optimized candidate build map", "runtimes": ["keil-microlib"]},
+    "StdDriver/KEIL": {"mapArchive": "M031-FMC-IAP-size-optimized-evidence.zip", "mapPath": "StdDriver-KEIL/map.map", "mapSha256": "b7461cbf0f672e7cf9d974a0f6ce332be44d099fa2cdf1c35a65b6bce3304d7e", "basis": "size-optimized candidate build map", "runtimes": ["keil-microlib"]}
+  }
+}

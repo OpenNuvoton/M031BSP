@@ -225,6 +225,30 @@
       }
     }
   ],
+  "cycloneDxReviewCandidates": {
+    "specVersion": "1.6",
+    "status": "unsigned-review-candidate-not-release-approved",
+    "regenerationCheck": "python Document/SBOM/generate_cyclonedx_candidates.py --check",
+    "description": "Separate unsigned review candidates synchronize SPDX evidence without modifying the signed internal-test snapshots. Component licenses still under review are preserved as explicit candidate properties rather than asserted licenses.",
+    "artifacts": [
+      {
+        "fileName": "M031BSP_Product_SBOM_cdx_review_candidate.json",
+        "sha256": "b1b16e845da9f4398301cde9febfa42110873d92338734aeedc25233c1206b69",
+        "sourceCycloneDX": "M031BSP_Product_SBOM_cdx.json",
+        "sourceSha256": "a6526deaf86e15692be4088688f51e756fe6da4321e5475eec07b20f9b7af30a",
+        "sourceSpdx": "M031BSP_Product_SBOM_spdx.json",
+        "sourceSpdxSha256": "d4154c5a745743c1bbc5788ad47ea09c63efca7ab30d30866484f3f9cc4664c6"
+      },
+      {
+        "fileName": "M031BSP_TestSample_SBOM_cdx_review_candidate.json",
+        "sha256": "7dfca38fdf770624dfdae2566a88fd5e0ce67837b0d103d046e0356619ed14d7",
+        "sourceCycloneDX": "M031BSP_TestSample_SBOM_cdx.json",
+        "sourceSha256": "800135cfb7b32e7d1249fcacf75d10d2408a6eb09fc3746d156c9863cb007e8a",
+        "sourceSpdx": "M031BSP_TestSample_SBOM_spdx.json",
+        "sourceSpdxSha256": "ec4acca3d227d5fdc33a13cab3d8be34ffd80bae5fca9561cbcf89b5183a0c7a"
+      }
+    ]
+  },
   "spdxAlternatives": {
     "specVersion": "SPDX-2.3",
     "status": "unsigned-review-candidate",
@@ -232,13 +256,13 @@
     "artifacts": [
       {
         "fileName": "M031BSP_Product_SBOM_spdx.json",
-        "sha256": "42d5d37c53f107daa07ba76ae36d0bebf43621fe353ad77591df6235860d47b9",
+        "sha256": "d4154c5a745743c1bbc5788ad47ea09c63efca7ab30d30866484f3f9cc4664c6",
         "sourceCycloneDX": "M031BSP_Product_SBOM_cdx.json",
         "sourceSha256": "a6526deaf86e15692be4088688f51e756fe6da4321e5475eec07b20f9b7af30a"
       },
       {
         "fileName": "M031BSP_TestSample_SBOM_spdx.json",
-        "sha256": "39617d1624e2b464ac4d113235042d8eb0c783757771ea258dda5757f728a1c6",
+        "sha256": "ec4acca3d227d5fdc33a13cab3d8be34ffd80bae5fca9561cbcf89b5183a0c7a",
         "sourceCycloneDX": "M031BSP_TestSample_SBOM_cdx.json",
         "sourceSha256": "800135cfb7b32e7d1249fcacf75d10d2408a6eb09fc3746d156c9863cb007e8a"
       }
@@ -263,8 +287,19 @@
     "Eight FMC IAP BINs were rebuilt from the baseline source with retained build evidence and differ from the original release artifacts. Licensing review and final release approval remain pending.",
     "The user reports all-model hardware tests passed in the context of the three size-optimized FMC IAP candidates and confirmed that all eight displayed workspace hashes match the flashed files. The agent has not independently verified this; individual test coverage for the other five binaries, licensing and release approval remain unconfirmed.",
     "FMC IAP source, runtime and redistribution evidence is documented in Document/SBOM/evidence/fmc-iap-license-investigation.md; the investigation is not an approval and all eight binary license decisions remain unresolved.",
+    "Later FMC IAP notice-source and Keil redistribution-condition review is in Document/SBOM/evidence/fmc-iap-license-follow-up.md (SHA-256 51536867f4bf85c7fb5bd3db4a2d28fb8ccd9d4de587814de36edd10dd34709b); this unsigned follow-up does not alter the evidence referenced by the signed CycloneDX snapshots or establish a complete distribution notice bundle.",
+    "The Test Sample SPDX adds seven archive-level runtime packages and 20 STATIC_LINK relationships from eight FMC BINs; the unsigned CycloneDX review candidate mirrors them with explicitly static-link properties. Document/SBOM/evidence/fmc-iap-runtime-links.json (SHA-256 fd94baba9242e95f3cf89146e66b74fab80c01aa9a0e5399e79cb7b176f3197e) records map hashes, retained members, source and notice links, and limitations; the map archives are external session artifacts and the IAR maps are subsequent relinks, not original build maps. No build-time archive checksum or whole-archive license is asserted.",
+    "Nu_DFU.cat signature verification and published same-hash SBOM comparison are documented in Document/SBOM/evidence/dfu-cat-signature-audit.md (SHA-256 720991986a2b475de14afb9e938b3c98ba99d1ebaa8825d05641bbbadf33b5d0); no Microsoft signer or WHQL-specific signing EKU was observed.",
     "Five HID LIB files are associated with the relevant HID tool components rather than listed individually; their exact paths, hashes and unresolved license evidence remain in the evidence database.",
-    "CycloneDX signatures are for internal testing only; the signing identity is not approved for release. SPDX alternatives remain unsigned. Release readiness and license review remain blocked."
+    "The original CycloneDX snapshots retain internal-test signatures only; the signing identity is not approved for release. Separate synchronized CycloneDX review candidates and SPDX alternatives are unsigned. Release readiness and license review remain blocked.",
+    "The synchronized CycloneDX candidates preserve all original component identities, paths, hashes and dependencies. Package declarations and conclusions are synchronized; where CycloneDX permits only one expression, its native entry is marked concluded and the SPDX declaration is retained as a review property. Original file license expressions remain as historical candidate properties. At the user's direction Nu_DFU.cat concludes the Nuvoton Software License Agreement in SPDX and the unsigned CycloneDX candidate, following the published NUC126 SPDX for the same SHA-256; licenseInfoInFiles remains NOASSERTION. The NUC126 extracted agreement matches the retained text apart from line endings and a final newline. The exact applicable agreement edition and compliance with distribution conditions remain unverified. Evidence: Document/SBOM/evidence/dfu-cat-nuc126-spdx.md (SHA-256 0f44481e7bc953f8761a79f0990c8c67994452da0dcddb45dc4d8e507b34d009). The user's ownership and delivery confirmations remain recorded, and the M031 README's Apache-2.0 default is preserved as context. The actual Nu_DFU.inf LGPL notice is also included as native license evidence. SPDX license conclusions, declarations, file notices and comments are represented as custom review properties with a hash-bound link to the full SPDX evidence; relevant license comments also appear in component descriptions.",
+    "Twenty-five SPDX package download locations and fifteen PE version-resource copyright notices are supported by Document/SBOM/evidence/spdx-package-source-locations.json (SHA-256 fb8db44ebcf4ea5f00954950969a5ee6294bfe90bee433f86b587c5c7c82ef74). M031 StdDriver's 48 reviewed files yield path-and-content SHA-256 84701cfd2bc3e8e0e6052abf985d2b5e0faf852e09cf0b8247460b98e2f46ca1; Nu_DFU.inf copyright is transcribed from its header.",
+    "The Test Sample SPDX candidate declares the existing CycloneDX license reference for the hash-bound NuvPos58 Driver using a byte-identical M55M1 driver and its accompanying license text; other artifacts do not inherit that declaration solely from the driver. Release and license review remain blocked.",
+    "Test Sample SPDX and unsigned CycloneDX license comments retain the FMC IAP candidate label, the user's confirmation of Nuvoton ownership and BSP delivery rights for all eight exact BINs, and the reported Keil and IAR license purchases and IAR distribution rights. Apache-2.0 is CDX license evidence for the Nuvoton sample portions, not a conclusion for each linked BIN; the complete applicable license expressions remain unidentified and all eight file license conclusions remain NOASSERTION.",
+    "Test Sample SPDX declares and concludes the Microsoft license reference for three exact co-installer paths using byte-identical files in the Microsoft WDF redistributable package. It also concludes the Nuvoton agreement for NuvPos58_Driver.exe based on the byte-identical M55M1 file and its adjacent agreement; separate third-party terms are not resolved by that conclusion. The two NUVPOS58 installers declare the Nuvoton agreement based on the byte-identical M251BSP files and accompanying agreement, and retain NOASSERTION conclusions. The user reports author authorization and confirms that the Microsoft DPInst and unidrv may be redistributed with the installers without an additional notice; terms for the exact embedded versions remain independently unverified. The two DFU files retain their original CycloneDX Microsoft candidate labels as historical review information; the CAT has a separate Nuvoton conclusion based on the user's direction and the same-hash NUC126 SPDX.",
+    "The Test Sample SPDX CAT license comment records the INF catalog reference, the locally verified Nuvoton signature, the user's account of a Zadig-generated DFU INF and CS00 signing, and the user's confirmations of Nuvoton ownership, customer delivery with the BSP or DFU driver, and an applicable license. The NUC126 same-hash SPDX supplies a concluded license and extracted agreement text, as documented in the CAT comparison evidence; the precise applicable edition remains unverified.",
+    "NUVPOS58 installer provenance and static content inspection are recorded in Document/SBOM/evidence/nuvpos58-installer-investigation.md (SHA-256 abe9a3b8d7545a9d2a864902683ecf97b6455d8c49dd97435e57a430c2919489); this is additional unsigned evidence and does not change the signed CycloneDX source.",
+    "Test Sample SPDX records the exact GNU LGPL notice found in Nu_DFU.inf without assuming a version or concluding its license. The separate CycloneDX Microsoft license candidate remains unresolved."
   ],
   "releaseReadiness": {
     "status": "blocked",
@@ -302,7 +337,12 @@
       "Document/SBOM/evidence/fmc-iap-rebuild-evidence.json",
       "Document/SBOM/evidence/fmc-iap-size-optimization-evidence.json",
       "Document/SBOM/evidence/fmc-iap-hardware-test-report.json",
-      "Document/SBOM/evidence/fmc-iap-license-investigation.md"
+      "Document/SBOM/evidence/fmc-iap-license-investigation.md",
+      "Document/SBOM/evidence/fmc-iap-license-follow-up.md",
+      "Document/SBOM/evidence/fmc-iap-runtime-links.json",
+      "Document/SBOM/evidence/dfu-cat-nuc126-spdx.md",
+      "Document/SBOM/evidence/spdx-package-source-locations.json",
+      "Document/SBOM/evidence/nuvpos58-installer-investigation.md"
     ]
   }
 }

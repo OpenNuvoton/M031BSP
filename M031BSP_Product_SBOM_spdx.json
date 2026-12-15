@@ -34,7 +34,7 @@
     {
       "SPDXID": "SPDXRef-a134b5e759af89af652e0a7589495dcd06d95c243f4881af5cdf76964965f854",
       "name": "M031 Device",
-      "downloadLocation": "NOASSERTION",
+      "downloadLocation": "git+https://github.com/OpenNuvoton/M031BSP.git@4863e57ba6b9339fb8dc10eb21bcd91c29b121ad#Library/Device",
       "filesAnalyzed": false,
       "licenseConcluded": "NOASSERTION",
       "licenseDeclared": "Apache-2.0",
@@ -54,11 +54,11 @@
     {
       "SPDXID": "SPDXRef-f1c97b4577bb8d343fed2247f909393b65881bb7335466c455dab76f9cec3e58",
       "name": "M031 StdDriver",
-      "downloadLocation": "NOASSERTION",
+      "downloadLocation": "git+https://github.com/OpenNuvoton/M031BSP.git@4863e57ba6b9339fb8dc10eb21bcd91c29b121ad#Library/StdDriver",
       "filesAnalyzed": false,
-      "licenseConcluded": "NOASSERTION",
+      "licenseConcluded": "Apache-2.0",
       "licenseDeclared": "Apache-2.0",
-      "copyrightText": "NOASSERTION",
+      "copyrightText": "* @copyright (C) 2018 Nuvoton Technology Corp. All rights reserved.\n* @copyright (C) 2020 Nuvoton Technology Corp. All rights reserved.\n* Copyright (C) 2018 Nuvoton Technology Corp. All rights reserved.\n* copyright (C) 2018 Nuvoton Technology Corp. All rights reserved.\n/*** (C) COPYRIGHT 2016 Nuvoton Technology Corp. ***/\n/*** (C) COPYRIGHT 2017 Nuvoton Technology Corp. ***/\n/*** (C) COPYRIGHT 2018 Nuvoton Technology Corp. ***/",
       "comment": "Original CycloneDX component (JSON): {\"bom-ref\":\"m031bsp:product-component:library-stddriver\",\"description\":\"Directory-level first-party BSP product component included from product scope path Library/StdDriver\",\"hashes\":[{\"alg\":\"SHA-256\",\"content\":\"4963c5edeed2ccc4f12d771c8379037ea62b17dcb7e950bce81bbbe9c4b2371e\"}],\"licenses\":[{\"license\":{\"id\":\"Apache-2.0\"}}],\"name\":\"M031 StdDriver\",\"properties\":[{\"name\":\"bsp:sbom-category\",\"value\":\"product\"},{\"name\":\"bsp:component-origin\",\"value\":\"first-party\"},{\"name\":\"bsp:component-granularity\",\"value\":\"directory\"},{\"name\":\"bsp:scope-policy-file\",\"value\":\"product-scope.yaml\"},{\"name\":\"bsp:runtime-scope\",\"value\":\"true\"},{\"name\":\"bsp:included-in-product-firmware\",\"value\":\"true\"},{\"name\":\"bsp:license-evidence\",\"value\":\"LICENSE\"},{\"name\":\"bsp:license-evidence-sha256\",\"value\":\"49bbe9114e49214df2ccc324cb3ac8d1d1aa1c3a0947f94c286765e86647b32e\"},{\"name\":\"bsp:notice-evidence\",\"value\":\"NOTICE\"},{\"name\":\"bsp:notice-evidence-sha256\",\"value\":\"2e0ea189389b3d07cdf25707d7e49c3938684a904b40d93fe1dbe2a52bf4d642\"},{\"name\":\"bsp:path\",\"value\":\"Library/StdDriver\"},{\"name\":\"bsp:component-hash-algorithm\",\"value\":\"sha256-path-nul-content-nul-v1\"},{\"name\":\"bsp:component-hash-file-count\",\"value\":\"48\"}],\"purl\":\"pkg:generic/nuvoton/library-stddriver@V3.07.000-71-g4dc3d5af\",\"scope\":\"required\",\"supplier\":{\"name\":\"Nuvoton Technology Corp.\",\"url\":[\"https://www.nuvoton.com\"]},\"type\":\"library\",\"version\":\"V3.07.000-71-g4dc3d5af\"}",
       "versionInfo": "V3.07.000-71-g4dc3d5af",
       "description": "Directory-level first-party BSP product component included from product scope path Library/StdDriver",
@@ -69,12 +69,13 @@
           "referenceType": "purl",
           "referenceLocator": "pkg:generic/nuvoton/library-stddriver@V3.07.000-71-g4dc3d5af"
         }
-      ]
+      ],
+      "licenseComments": "All 48 StdDriver source and header files carry Apache-2.0 identifiers; the reviewed path-and-content digest is 84701cfd2bc3e8e0e6052abf985d2b5e0faf852e09cf0b8247460b98e2f46ca1."
     },
     {
       "SPDXID": "SPDXRef-7dc47ce7b8e1fa7cd9ee0f8c344aedf8628eb5f88b9677ccb66112ec5fbcd020",
       "name": "CMSIS",
-      "downloadLocation": "NOASSERTION",
+      "downloadLocation": "git+https://github.com/OpenNuvoton/M031BSP.git@4863e57ba6b9339fb8dc10eb21bcd91c29b121ad#Library/CMSIS",
       "filesAnalyzed": false,
       "licenseConcluded": "NOASSERTION",
       "licenseDeclared": "Apache-2.0",
