@@ -80,3 +80,21 @@ The five HID LIB paths are no longer individual SBOM components; their unresolve
 The SPDX declaration and conclusion for `SampleCode/StdDriver/USBD_Micro_Printer/Windows driver/NuvPos58_Driver.exe` use `LicenseRef-Nuvoton-Software-License-Agreement`: M55M1 provides a byte-identical executable (SHA-256 `911e4c166fe9b06c8e2e31ab46b56ef662c43cba208d2088ca1d41c6d584e183`) beside its `LICENSE.md`. The exact license text is preserved at `Document/SBOM/evidence/licenses/nuvpos58-m55m1-LICENSE.md` (SHA-256 `aa736bbf56948b7e7b4cd667a1d277b828545cde427a27bc772c2598b8547f10`). This conclusion does not resolve separate third-party obligations. The M031 directory itself does not contain the license file asserted by the earlier evidence. Other artifacts do not inherit this conclusion.
 
 The M55M1 source paths were `SampleCode/StdDriver/USBD_MicroPrinter/Windows driver/NuvPos58_Driver.exe` and its sibling `LICENSE.md`; both were tracked and unmodified at observed M55M1 HEAD `9655e29deaeba90d412f452685f8445e56961b3f`. The license text differs from the agreement in the M031 SVN package.
+
+Separate SPDX directory candidates inventory the tracked Product and Test Sample
+directories at base commit `cffe0b11505ac9e576e3058a7eaf4e4c22820ab6`. Their
+SHA-1 verification codes and individual SHA-256 values describe those tracked
+files, not a released archive. Directory license defaults are review
+assumptions, with identified exceptions and CMSIS documentation evidence in
+`Document/SBOM/evidence/cmsis-documentation-license-evidence.json`. A single-file
+package with a `NOASSERTION` or `NONE` conclusion retains that conclusion,
+even when another source declares a license. Known single-file conclusions
+require matching source, CycloneDX, path, SHA-256 and license evidence.
+Check reproducibility with
+`python Document/SBOM/generate_spdx_directory_candidates.py --check` in a clean
+checkout. The accompanying detached ES256 signatures use the internal-test
+key, not a release-approved signing identity. They are base64-encoded DER
+ECDSA signatures over the exact JSON bytes using SHA-256 and P-256; the public
+key is `Document/SBOM/m031bsp-internal-test-public.pem`. Independently verify
+the public key's identity before trusting a signature. Neither these candidates nor their
+signatures authorize a release; the other blockers above remain applicable.

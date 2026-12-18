@@ -1,0 +1,829 @@
+{
+  "description": "Path- and content-bound CMSIS documentation license evidence. Unlisted assets remain NOASSERTION. No independent legal review claimed.",
+  "upstreamCommit": "b0bbb0423b278ca632cfe1474eb227961d835fd2",
+  "upstreamSourceTree": "https://api.github.com/repos/ARM-software/CMSIS_6/git/trees/b0bbb0423b278ca632cfe1474eb227961d835fd2?recursive=1",
+  "upstreamSourceLicense": "https://github.com/ARM-software/CMSIS_6/blob/b0bbb0423b278ca632cfe1474eb227961d835fd2/LICENSE",
+  "upstreamPackDescriptor": "https://github.com/ARM-software/CMSIS_6/blob/b0bbb0423b278ca632cfe1474eb227961d835fd2/ARM.CMSIS.pdsc",
+  "releasePack": "https://github.com/ARM-software/CMSIS_6/releases/download/v6.1.0/ARM.CMSIS.6.1.0.pack",
+  "releasePackSha256": "dc17a0fb64d02d71319790bf566badad784cc5bcf60ed05644259dc6a832693a",
+  "jqueryCoreSource": "https://github.com/jquery/jquery/blob/3.6.0/dist/jquery.min.js",
+  "jqueryCoreSha256": "ff1523fb7389539c84c65aba19260648793bb4f5e29329d2ee8804bc37a3fe6e",
+  "jqueryLicense": "https://github.com/jquery/jquery/blob/3.6.0/LICENSE.txt",
+  "records": [
+    {
+      "sourcePath": "CMSIS/Documentation/Doxygen/Compiler/src/images/cmsis_compiler_overview.png",
+      "gitBlobSha1": "f9540083646e1479b10c2335d275e9093eb46bc6",
+      "sha256": "4f2536074595bd5e0655a58a2807805b635295c9ec749816edfb3f33272e0857",
+      "license": "Apache-2.0",
+      "comment": "Exact source-blob match to CMSIS 6.1.0 CMSIS/Documentation/Doxygen/Compiler/src/images/cmsis_compiler_overview.png; upstream CMSIS source and pack declare Apache-2.0; no distinct in-file license was found. See Document/SBOM/evidence/cmsis-documentation-license-evidence.json.",
+      "paths": [
+        "Library/CMSIS/Documentation/html/Compiler/cmsis_compiler_overview.png"
+      ]
+    },
+    {
+      "sourcePath": "CMSIS/Documentation/Doxygen/Core/src/images/CMSIS_CORE_Files.png",
+      "gitBlobSha1": "23fb7a131fc24a94f9959cc80e33e02fca39cba9",
+      "sha256": "a828c92bec7095966f98f888d124332809b6d8be5a2661ddbd2db98b2debae78",
+      "license": "Apache-2.0",
+      "comment": "Exact source-blob match to CMSIS 6.1.0 CMSIS/Documentation/Doxygen/Core/src/images/CMSIS_CORE_Files.png; upstream CMSIS source and pack declare Apache-2.0; no distinct in-file license was found. See Document/SBOM/evidence/cmsis-documentation-license-evidence.json.",
+      "paths": [
+        "Library/CMSIS/Documentation/html/Core/CMSIS_CORE_Files.png"
+      ]
+    },
+    {
+      "sourcePath": "CMSIS/Documentation/Doxygen/Core/src/images/CMSIS_CORE_Files_USER.png",
+      "gitBlobSha1": "726c2964673d819f020a568bc96295b45f099fc2",
+      "sha256": "118c69513502c88ec38878be7ead2a5b11f250aef2221551122d54bdc9f6df71",
+      "license": "Apache-2.0",
+      "comment": "Exact source-blob match to CMSIS 6.1.0 CMSIS/Documentation/Doxygen/Core/src/images/CMSIS_CORE_Files_USER.png; upstream CMSIS source and pack declare Apache-2.0; no distinct in-file license was found. See Document/SBOM/evidence/cmsis-documentation-license-evidence.json.",
+      "paths": [
+        "Library/CMSIS/Documentation/html/Core/CMSIS_CORE_Files_USER.png"
+      ]
+    },
+    {
+      "sourcePath": "CMSIS/Documentation/Doxygen/Core/src/images/CMSIS_TZ_files.png",
+      "gitBlobSha1": "61649a1b5bf9a7ea4082d490c2b2f33bb4791381",
+      "sha256": "a9fc3f667be7e5348acc025a81623178ce5d437d1127701cb397f3844cf14ab1",
+      "license": "Apache-2.0",
+      "comment": "Exact source-blob match to CMSIS 6.1.0 CMSIS/Documentation/Doxygen/Core/src/images/CMSIS_TZ_files.png; upstream CMSIS source and pack declare Apache-2.0; no distinct in-file license was found. See Document/SBOM/evidence/cmsis-documentation-license-evidence.json.",
+      "paths": [
+        "Library/CMSIS/Documentation/html/Core/CMSIS_TZ_files.png"
+      ]
+    },
+    {
+      "sourcePath": "CMSIS/Documentation/Doxygen/Core/src/images/MemoryMap_NS.png",
+      "gitBlobSha1": "35e3e6abc95a424e498268645cb27cdf92c54c6c",
+      "sha256": "1c0bd481a27d382b92d19db74c09ae8f8719b0ea1e75f16a89e8506dffe9ea51",
+      "license": "Apache-2.0",
+      "comment": "Exact source-blob match to CMSIS 6.1.0 CMSIS/Documentation/Doxygen/Core/src/images/MemoryMap_NS.png; upstream CMSIS source and pack declare Apache-2.0; no distinct in-file license was found. See Document/SBOM/evidence/cmsis-documentation-license-evidence.json.",
+      "paths": [
+        "Library/CMSIS/Documentation/html/Core/MemoryMap_NS.png"
+      ]
+    },
+    {
+      "sourcePath": "CMSIS/Documentation/Doxygen/Core/src/images/MemoryMap_S.png",
+      "gitBlobSha1": "62d7ffe58f964e8efbd91a5469583540e98138a5",
+      "sha256": "ffa9b41761f6ee6db3b3b2cfac3fa0ff9c4e33fb919c1a2333b5a95fa67b1a35",
+      "license": "Apache-2.0",
+      "comment": "Exact source-blob match to CMSIS 6.1.0 CMSIS/Documentation/Doxygen/Core/src/images/MemoryMap_S.png; upstream CMSIS source and pack declare Apache-2.0; no distinct in-file license was found. See Document/SBOM/evidence/cmsis-documentation-license-evidence.json.",
+      "paths": [
+        "Library/CMSIS/Documentation/html/Core/MemoryMap_S.png"
+      ]
+    },
+    {
+      "sourcePath": "CMSIS/Documentation/Doxygen/Core/src/images/Registers.png",
+      "gitBlobSha1": "b67775a0effc7dbfc998910e4685204f9c7c0236",
+      "sha256": "f97875acd480711df1425763feb0525878b53e1ee6a41d5d5137a5cf609c7144",
+      "license": "Apache-2.0",
+      "comment": "Exact source-blob match to CMSIS 6.1.0 CMSIS/Documentation/Doxygen/Core/src/images/Registers.png; upstream CMSIS source and pack declare Apache-2.0; no distinct in-file license was found. See Document/SBOM/evidence/cmsis-documentation-license-evidence.json.",
+      "paths": [
+        "Library/CMSIS/Documentation/html/Core/Registers.png"
+      ]
+    },
+    {
+      "sourcePath": "CMSIS/Documentation/Doxygen/Core/src/images/SimpleUseCase.png",
+      "gitBlobSha1": "e8173359e58754893e377318d5dae0008c3ae64a",
+      "sha256": "060ce66f18d2db7c8234529f3dac59224309caa56a1044d6778941174e08cc06",
+      "license": "Apache-2.0",
+      "comment": "Exact source-blob match to CMSIS 6.1.0 CMSIS/Documentation/Doxygen/Core/src/images/SimpleUseCase.png; upstream CMSIS source and pack declare Apache-2.0; no distinct in-file license was found. See Document/SBOM/evidence/cmsis-documentation-license-evidence.json.",
+      "paths": [
+        "Library/CMSIS/Documentation/html/Core/SimpleUseCase.png"
+      ]
+    },
+    {
+      "sourcePath": "CMSIS/Documentation/Doxygen/Core/src/images/TZ_context.png",
+      "gitBlobSha1": "a58c447033e38b1af1ebfa57c0e56ebae30f6b64",
+      "sha256": "db850b6bf04a39439e812e88f7948a31f8fa6a6a4c93be174b0125ebd0db5759",
+      "license": "Apache-2.0",
+      "comment": "Exact source-blob match to CMSIS 6.1.0 CMSIS/Documentation/Doxygen/Core/src/images/TZ_context.png; upstream CMSIS source and pack declare Apache-2.0; no distinct in-file license was found. See Document/SBOM/evidence/cmsis-documentation-license-evidence.json.",
+      "paths": [
+        "Library/CMSIS/Documentation/html/Core/TZ_context.png"
+      ]
+    },
+    {
+      "sourcePath": "CMSIS/Documentation/Doxygen/Core_A/src/images/CMSIS_CORE_A_Files_user.png",
+      "gitBlobSha1": "d72b31273a65a122db47164bd7d15d33fc548c30",
+      "sha256": "200657c457e47cae601bd1911cbf1f1bd78a62129b5fcf3d752797516d203b1f",
+      "license": "Apache-2.0",
+      "comment": "Exact source-blob match to CMSIS 6.1.0 CMSIS/Documentation/Doxygen/Core_A/src/images/CMSIS_CORE_A_Files_user.png; upstream CMSIS source and pack declare Apache-2.0; no distinct in-file license was found. See Document/SBOM/evidence/cmsis-documentation-license-evidence.json.",
+      "paths": [
+        "Library/CMSIS/Documentation/html/Core_A/CMSIS_CORE_A_Files_user.png"
+      ]
+    },
+    {
+      "sourcePath": "CMSIS/Documentation/Doxygen/DAP/src/images/cmsis_dap_interface.png",
+      "gitBlobSha1": "f48c8e6cf5b52dbaae11e3abafb258677e7a1a2e",
+      "sha256": "4d3e73268d0c0c1f0e64875541724013656a395f38611835bac7da88300d414d",
+      "license": "Apache-2.0",
+      "comment": "Exact source-blob match to CMSIS 6.1.0 CMSIS/Documentation/Doxygen/DAP/src/images/cmsis_dap_interface.png; upstream CMSIS source and pack declare Apache-2.0; no distinct in-file license was found. See Document/SBOM/evidence/cmsis-documentation-license-evidence.json.",
+      "paths": [
+        "Library/CMSIS/Documentation/html/DAP/cmsis_dap_interface.png"
+      ]
+    },
+    {
+      "sourcePath": "CMSIS/Documentation/Doxygen/Driver/src/images/CAN_Bit_Timing.png",
+      "gitBlobSha1": "25eaddb87d1f655bce6297e64667d61e9ee7d636",
+      "sha256": "ce80d83f5672b33185d08a243b097d2e683e700f5488dcc867d46f63057f700a",
+      "license": "Apache-2.0",
+      "comment": "Exact source-blob match to CMSIS 6.1.0 CMSIS/Documentation/Doxygen/Driver/src/images/CAN_Bit_Timing.png; upstream CMSIS source and pack declare Apache-2.0; no distinct in-file license was found. See Document/SBOM/evidence/cmsis-documentation-license-evidence.json.",
+      "paths": [
+        "Library/CMSIS/Documentation/html/Driver/CAN_Bit_Timing.png"
+      ]
+    },
+    {
+      "sourcePath": "CMSIS/Documentation/Doxygen/Driver/src/images/CAN_Node.png",
+      "gitBlobSha1": "b16699ca5e82920718ecda008c85767dd8c2dc35",
+      "sha256": "186f9093c9e241fb8938316aa052a20d02deb8f0c78c57ed89ef304af5344574",
+      "license": "Apache-2.0",
+      "comment": "Exact source-blob match to CMSIS 6.1.0 CMSIS/Documentation/Doxygen/Driver/src/images/CAN_Node.png; upstream CMSIS source and pack declare Apache-2.0; no distinct in-file license was found. See Document/SBOM/evidence/cmsis-documentation-license-evidence.json.",
+      "paths": [
+        "Library/CMSIS/Documentation/html/Driver/CAN_Node.png"
+      ]
+    },
+    {
+      "sourcePath": "CMSIS/Documentation/Doxygen/Driver/src/images/EthernetSchematic.png",
+      "gitBlobSha1": "6db8a039e4223193a4a12d65d449027c170ac96b",
+      "sha256": "a11b30d19fece8dd4d09c00f3d4fea62639b4407c66fe7ebb5c2ac2d8113c4dc",
+      "license": "Apache-2.0",
+      "comment": "Exact source-blob match to CMSIS 6.1.0 CMSIS/Documentation/Doxygen/Driver/src/images/EthernetSchematic.png; upstream CMSIS source and pack declare Apache-2.0; no distinct in-file license was found. See Document/SBOM/evidence/cmsis-documentation-license-evidence.json.",
+      "paths": [
+        "Library/CMSIS/Documentation/html/Driver/EthernetSchematic.png"
+      ]
+    },
+    {
+      "sourcePath": "CMSIS/Documentation/Doxygen/Driver/src/images/I2C_BlockDiagram.png",
+      "gitBlobSha1": "9a7cd65239de188ec1a2fa6b1c30d3120a37e10a",
+      "sha256": "ec8317774d8c4591652e4aed9af37db06eecaf8bedd6c7862743b01f851f98ff",
+      "license": "Apache-2.0",
+      "comment": "Exact source-blob match to CMSIS 6.1.0 CMSIS/Documentation/Doxygen/Driver/src/images/I2C_BlockDiagram.png; upstream CMSIS source and pack declare Apache-2.0; no distinct in-file license was found. See Document/SBOM/evidence/cmsis-documentation-license-evidence.json.",
+      "paths": [
+        "Library/CMSIS/Documentation/html/Driver/I2C_BlockDiagram.png"
+      ]
+    },
+    {
+      "sourcePath": "CMSIS/Documentation/Doxygen/Driver/src/images/NAND_Schematics.png",
+      "gitBlobSha1": "651524c33474691c58adb637c8e6687ce4650e8d",
+      "sha256": "8cd308e711c625c443c614a1c0575552e72a100fb5a6c73090b691ba25b43b6f",
+      "license": "Apache-2.0",
+      "comment": "Exact source-blob match to CMSIS 6.1.0 CMSIS/Documentation/Doxygen/Driver/src/images/NAND_Schematics.png; upstream CMSIS source and pack declare Apache-2.0; no distinct in-file license was found. See Document/SBOM/evidence/cmsis-documentation-license-evidence.json.",
+      "paths": [
+        "Library/CMSIS/Documentation/html/Driver/NAND_Schematics.png"
+      ]
+    },
+    {
+      "sourcePath": "CMSIS/Documentation/Doxygen/Driver/src/images/Non_blocking_transmit_small.png",
+      "gitBlobSha1": "4fccbaff82f049659402eb4d1ba6c41ff5c978b5",
+      "sha256": "b996969e86677b8cd6a761da5560188d03df9764a2dab59669a5f479aae613a4",
+      "license": "Apache-2.0",
+      "comment": "Exact source-blob match to CMSIS 6.1.0 CMSIS/Documentation/Doxygen/Driver/src/images/Non_blocking_transmit_small.png; upstream CMSIS source and pack declare Apache-2.0; no distinct in-file license was found. See Document/SBOM/evidence/cmsis-documentation-license-evidence.json.",
+      "paths": [
+        "Library/CMSIS/Documentation/html/Driver/Non_blocking_transmit_small.png"
+      ]
+    },
+    {
+      "sourcePath": "CMSIS/Documentation/Doxygen/Driver/src/images/SAI_Schematics.png",
+      "gitBlobSha1": "35e8e6f79ba461d26c88cdae6646d2c873893bef",
+      "sha256": "ae25bcd3b115cb82fe9e3b7df4919ee0355515af741260cab0eb4d0738419279",
+      "license": "Apache-2.0",
+      "comment": "Exact source-blob match to CMSIS 6.1.0 CMSIS/Documentation/Doxygen/Driver/src/images/SAI_Schematics.png; upstream CMSIS source and pack declare Apache-2.0; no distinct in-file license was found. See Document/SBOM/evidence/cmsis-documentation-license-evidence.json.",
+      "paths": [
+        "Library/CMSIS/Documentation/html/Driver/SAI_Schematics.png"
+      ]
+    },
+    {
+      "sourcePath": "CMSIS/Documentation/Doxygen/Driver/src/images/SD_1BitBusMode.png",
+      "gitBlobSha1": "7cdace88709e722fa749359d1d632c65094ad7b4",
+      "sha256": "f7b6c85bd265946c236e16d4a5e0b1d9ca568da191ea289dd602f72d7ed29af1",
+      "license": "Apache-2.0",
+      "comment": "Exact source-blob match to CMSIS 6.1.0 CMSIS/Documentation/Doxygen/Driver/src/images/SD_1BitBusMode.png; upstream CMSIS source and pack declare Apache-2.0; no distinct in-file license was found. See Document/SBOM/evidence/cmsis-documentation-license-evidence.json.",
+      "paths": [
+        "Library/CMSIS/Documentation/html/Driver/SD_1BitBusMode.png"
+      ]
+    },
+    {
+      "sourcePath": "CMSIS/Documentation/Doxygen/Driver/src/images/SD_4BitBusMode.png",
+      "gitBlobSha1": "7f3944d774f420b8705d403e3a9d08fdef9a585e",
+      "sha256": "1d912bace1a5a11123df76336317066e1a6b9e768e52d31795fc3a93baa715b6",
+      "license": "Apache-2.0",
+      "comment": "Exact source-blob match to CMSIS 6.1.0 CMSIS/Documentation/Doxygen/Driver/src/images/SD_4BitBusMode.png; upstream CMSIS source and pack declare Apache-2.0; no distinct in-file license was found. See Document/SBOM/evidence/cmsis-documentation-license-evidence.json.",
+      "paths": [
+        "Library/CMSIS/Documentation/html/Driver/SD_4BitBusMode.png"
+      ]
+    },
+    {
+      "sourcePath": "CMSIS/Documentation/Doxygen/Driver/src/images/SPI_BusMode.png",
+      "gitBlobSha1": "fbb7e41529f7d4128c83307145d33c0155735480",
+      "sha256": "62cb0927d8b9062df11f24fd342494168087a1ef0e8ee384524684d427732dd6",
+      "license": "Apache-2.0",
+      "comment": "Exact source-blob match to CMSIS 6.1.0 CMSIS/Documentation/Doxygen/Driver/src/images/SPI_BusMode.png; upstream CMSIS source and pack declare Apache-2.0; no distinct in-file license was found. See Document/SBOM/evidence/cmsis-documentation-license-evidence.json.",
+      "paths": [
+        "Library/CMSIS/Documentation/html/Driver/SPI_BusMode.png"
+      ]
+    },
+    {
+      "sourcePath": "CMSIS/Documentation/Doxygen/Driver/src/images/SPI_Master1Slaves.png",
+      "gitBlobSha1": "45fb9641766b38cc3ce8e0873b2247f881ba2cda",
+      "sha256": "adf8de53c8a5c8f3443cf0e1f0d0c75ac8d05339dc402da574a5eef1e33b2ccd",
+      "license": "Apache-2.0",
+      "comment": "Exact source-blob match to CMSIS 6.1.0 CMSIS/Documentation/Doxygen/Driver/src/images/SPI_Master1Slaves.png; upstream CMSIS source and pack declare Apache-2.0; no distinct in-file license was found. See Document/SBOM/evidence/cmsis-documentation-license-evidence.json.",
+      "paths": [
+        "Library/CMSIS/Documentation/html/Driver/SPI_Master1Slaves.png"
+      ]
+    },
+    {
+      "sourcePath": "CMSIS/Documentation/Doxygen/Driver/src/images/SPI_Master3Slaves.png",
+      "gitBlobSha1": "6a268bddc7c28c2fb7f1e080fc128b322599a864",
+      "sha256": "345940898c83c961e20616981c500506c2ba024d0c7119df893880f37fa2f5f3",
+      "license": "Apache-2.0",
+      "comment": "Exact source-blob match to CMSIS 6.1.0 CMSIS/Documentation/Doxygen/Driver/src/images/SPI_Master3Slaves.png; upstream CMSIS source and pack declare Apache-2.0; no distinct in-file license was found. See Document/SBOM/evidence/cmsis-documentation-license-evidence.json.",
+      "paths": [
+        "Library/CMSIS/Documentation/html/Driver/SPI_Master3Slaves.png"
+      ]
+    },
+    {
+      "sourcePath": "CMSIS/Documentation/Doxygen/Driver/src/images/USB_Schematics.png",
+      "gitBlobSha1": "dcfe569a20ee47a4eccd8dc77ac22c876c6a3ccf",
+      "sha256": "78cee2591220ebd69cad57ec0fa1a3be48f51193b05ffd42c928a1a09c1696a0",
+      "license": "Apache-2.0",
+      "comment": "Exact source-blob match to CMSIS 6.1.0 CMSIS/Documentation/Doxygen/Driver/src/images/USB_Schematics.png; upstream CMSIS source and pack declare Apache-2.0; no distinct in-file license was found. See Document/SBOM/evidence/cmsis-documentation-license-evidence.json.",
+      "paths": [
+        "Library/CMSIS/Documentation/html/Driver/USB_Schematics.png"
+      ]
+    },
+    {
+      "sourcePath": "CMSIS/Documentation/Doxygen/Driver/src/images/WiFi.png",
+      "gitBlobSha1": "380c2abe2f90c47351146bea649a94057742ef1b",
+      "sha256": "a8546af95ee2ba8a3f1ca3664d6a1ec67c92a98c2bc15ab0b8cd71a7944765f5",
+      "license": "Apache-2.0",
+      "comment": "Exact source-blob match to CMSIS 6.1.0 CMSIS/Documentation/Doxygen/Driver/src/images/WiFi.png; upstream CMSIS source and pack declare Apache-2.0; no distinct in-file license was found. See Document/SBOM/evidence/cmsis-documentation-license-evidence.json.",
+      "paths": [
+        "Library/CMSIS/Documentation/html/Driver/WiFi.png"
+      ]
+    },
+    {
+      "sourcePath": "CMSIS/Documentation/Doxygen/Driver/src/images/driver.png",
+      "gitBlobSha1": "0405bcb26cfb5e985d2ad7502fc18bbd7cd8f09e",
+      "sha256": "13826bb012ba34c8063e2812982272df174e0f9a02cec0f07a8e07aab1b1de12",
+      "license": "Apache-2.0",
+      "comment": "Exact source-blob match to CMSIS 6.1.0 CMSIS/Documentation/Doxygen/Driver/src/images/driver.png; upstream CMSIS source and pack declare Apache-2.0; no distinct in-file license was found. See Document/SBOM/evidence/cmsis-documentation-license-evidence.json.",
+      "paths": [
+        "Library/CMSIS/Documentation/html/Driver/driver.png"
+      ]
+    },
+    {
+      "sourcePath": "CMSIS/Documentation/Doxygen/Driver/src/images/driver_sai_i2s.png",
+      "gitBlobSha1": "1f408c15b6517a8298cc4baf18bfb74205e37a17",
+      "sha256": "701ed60729964c5394983507a669276c246aaabb2c1be3798c5c2cfb7834122a",
+      "license": "Apache-2.0",
+      "comment": "Exact source-blob match to CMSIS 6.1.0 CMSIS/Documentation/Doxygen/Driver/src/images/driver_sai_i2s.png; upstream CMSIS source and pack declare Apache-2.0; no distinct in-file license was found. See Document/SBOM/evidence/cmsis-documentation-license-evidence.json.",
+      "paths": [
+        "Library/CMSIS/Documentation/html/Driver/driver_sai_i2s.png"
+      ]
+    },
+    {
+      "sourcePath": "CMSIS/Documentation/Doxygen/Driver/src/images/driver_sai_lsb.png",
+      "gitBlobSha1": "402198be0820463c40681a8deddb944c406db486",
+      "sha256": "d62a905eff894b8740c57f0791462b0d0916e54c0a8bef65f7c882fcfcfc9fa1",
+      "license": "Apache-2.0",
+      "comment": "Exact source-blob match to CMSIS 6.1.0 CMSIS/Documentation/Doxygen/Driver/src/images/driver_sai_lsb.png; upstream CMSIS source and pack declare Apache-2.0; no distinct in-file license was found. See Document/SBOM/evidence/cmsis-documentation-license-evidence.json.",
+      "paths": [
+        "Library/CMSIS/Documentation/html/Driver/driver_sai_lsb.png"
+      ]
+    },
+    {
+      "sourcePath": "CMSIS/Documentation/Doxygen/Driver/src/images/driver_sai_msb.png",
+      "gitBlobSha1": "7da0b707e874cb22ff8d5017f189ecb82d2d2527",
+      "sha256": "686f531c75cf5576f0a85672226b26082803c6e1a7e531bd563b48750de49607",
+      "license": "Apache-2.0",
+      "comment": "Exact source-blob match to CMSIS 6.1.0 CMSIS/Documentation/Doxygen/Driver/src/images/driver_sai_msb.png; upstream CMSIS source and pack declare Apache-2.0; no distinct in-file license was found. See Document/SBOM/evidence/cmsis-documentation-license-evidence.json.",
+      "paths": [
+        "Library/CMSIS/Documentation/html/Driver/driver_sai_msb.png"
+      ]
+    },
+    {
+      "sourcePath": "CMSIS/Documentation/Doxygen/Driver/src/images/driver_sai_pcm.png",
+      "gitBlobSha1": "eed41608191ff3b7d44e29b8c3bf212082d7b09a",
+      "sha256": "8ee9d1572526a8b1c62831aa9098482ac06b17caa1118bfade211f2907f55bfb",
+      "license": "Apache-2.0",
+      "comment": "Exact source-blob match to CMSIS 6.1.0 CMSIS/Documentation/Doxygen/Driver/src/images/driver_sai_pcm.png; upstream CMSIS source and pack declare Apache-2.0; no distinct in-file license was found. See Document/SBOM/evidence/cmsis-documentation-license-evidence.json.",
+      "paths": [
+        "Library/CMSIS/Documentation/html/Driver/driver_sai_pcm.png"
+      ]
+    },
+    {
+      "sourcePath": "CMSIS/Documentation/Doxygen/Driver/src/images/driver_sai_user.png",
+      "gitBlobSha1": "c0ee2b5e9b4fb5ff8ed622b3d8723f4be36f4925",
+      "sha256": "ba8739845cd9c086e573985d2404670e6287865909eca13e387ac05cd5517a20",
+      "license": "Apache-2.0",
+      "comment": "Exact source-blob match to CMSIS 6.1.0 CMSIS/Documentation/Doxygen/Driver/src/images/driver_sai_user.png; upstream CMSIS source and pack declare Apache-2.0; no distinct in-file license was found. See Document/SBOM/evidence/cmsis-documentation-license-evidence.json.",
+      "paths": [
+        "Library/CMSIS/Documentation/html/Driver/driver_sai_user.png"
+      ]
+    },
+    {
+      "sourcePath": "CMSIS/Documentation/Doxygen/Driver/src/images/image006.png",
+      "gitBlobSha1": "857f04069a75971984b1f899818c17e508f08bd7",
+      "sha256": "0c4a4efe09f09ab268b669d2edb5cbada299573b04267728840d236116a67ba0",
+      "license": "Apache-2.0",
+      "comment": "Exact source-blob match to CMSIS 6.1.0 CMSIS/Documentation/Doxygen/Driver/src/images/image006.png; upstream CMSIS source and pack declare Apache-2.0; no distinct in-file license was found. See Document/SBOM/evidence/cmsis-documentation-license-evidence.json.",
+      "paths": [
+        "Library/CMSIS/Documentation/html/Driver/image006.png"
+      ]
+    },
+    {
+      "sourcePath": "CMSIS/Documentation/Doxygen/Driver/src/images/storage_sw_stack.png",
+      "gitBlobSha1": "6d8c30d2fb68f746c3c0678dad0475ca27f5f45a",
+      "sha256": "e5bfeced9479ec426d1702602e47d0b017e2fdc79ef116c926d055f9f3098f29",
+      "license": "Apache-2.0",
+      "comment": "Exact source-blob match to CMSIS 6.1.0 CMSIS/Documentation/Doxygen/Driver/src/images/storage_sw_stack.png; upstream CMSIS source and pack declare Apache-2.0; no distinct in-file license was found. See Document/SBOM/evidence/cmsis-documentation-license-evidence.json.",
+      "paths": [
+        "Library/CMSIS/Documentation/html/Driver/storage_sw_stack.png"
+      ]
+    },
+    {
+      "sourcePath": "CMSIS/Documentation/Doxygen/Driver/src/images/vioComponentViewer.png",
+      "gitBlobSha1": "86252b7bb421b0df3ef598d17a10b3552368a3a5",
+      "sha256": "92ac55b7ab11c5c5e50d52089227d978f2e8edc1863815c4328d0fdd9c182a74",
+      "license": "Apache-2.0",
+      "comment": "Exact source-blob match to CMSIS 6.1.0 CMSIS/Documentation/Doxygen/Driver/src/images/vioComponentViewer.png; upstream CMSIS source and pack declare Apache-2.0; no distinct in-file license was found. See Document/SBOM/evidence/cmsis-documentation-license-evidence.json.",
+      "paths": [
+        "Library/CMSIS/Documentation/html/Driver/vioComponentViewer.png"
+      ]
+    },
+    {
+      "sourcePath": "CMSIS/Documentation/Doxygen/Driver/src/images/vioRationale.png",
+      "gitBlobSha1": "cfc181cae17a83e174bcb2436fc88f0087f20560",
+      "sha256": "41abb56ffcd8b2a190e34b0481782284804952e039336d82d5e4cceb673ade8e",
+      "license": "Apache-2.0",
+      "comment": "Exact source-blob match to CMSIS 6.1.0 CMSIS/Documentation/Doxygen/Driver/src/images/vioRationale.png; upstream CMSIS source and pack declare Apache-2.0; no distinct in-file license was found. See Document/SBOM/evidence/cmsis-documentation-license-evidence.json.",
+      "paths": [
+        "Library/CMSIS/Documentation/html/Driver/vioRationale.png"
+      ]
+    },
+    {
+      "sourcePath": "CMSIS/Documentation/Doxygen/General/src/images/cmsis6introwebinar.png",
+      "gitBlobSha1": "d78a25c691714644e3c3af335c195c57431fbf47",
+      "sha256": "39e60530e9f850308b8df2197e34539a9bc027d451a4b210dc5053c683b50c1e",
+      "license": "Apache-2.0",
+      "comment": "Exact source-blob match to CMSIS 6.1.0 CMSIS/Documentation/Doxygen/General/src/images/cmsis6introwebinar.png; upstream CMSIS source and pack declare Apache-2.0; no distinct in-file license was found. See Document/SBOM/evidence/cmsis-documentation-license-evidence.json.",
+      "paths": [
+        "Library/CMSIS/Documentation/images/cmsis6introwebinar.png"
+      ]
+    },
+    {
+      "sourcePath": "CMSIS/Documentation/Doxygen/General/src/images/cmsis_components.png",
+      "gitBlobSha1": "daff6ccd0f437685d6eedc109a6544884b1dccd4",
+      "sha256": "786151e9179c21320d5b6f9fb24c62c0e696b476ca161f75cac7496abaa561d2",
+      "license": "Apache-2.0",
+      "comment": "Exact source-blob match to CMSIS 6.1.0 CMSIS/Documentation/Doxygen/General/src/images/cmsis_components.png; upstream CMSIS source and pack declare Apache-2.0; no distinct in-file license was found. See Document/SBOM/evidence/cmsis-documentation-license-evidence.json.",
+      "paths": [
+        "Library/CMSIS/Documentation/html/General/cmsis_components.png",
+        "Library/CMSIS/Documentation/images/cmsis_components.png"
+      ]
+    },
+    {
+      "sourcePath": "CMSIS/Documentation/Doxygen/NN/src/images/cmsis-nn-overview.png",
+      "gitBlobSha1": "83545cbb1cedb7c1da9de0f57fa547e4a94efb02",
+      "sha256": "c1d2ddbca10f692f4ac37aceb883c2ea002edbc856b0ac333e5c3852702d9143",
+      "license": "Apache-2.0",
+      "comment": "Exact source-blob match to CMSIS 6.1.0 CMSIS/Documentation/Doxygen/NN/src/images/cmsis-nn-overview.png; upstream CMSIS source and pack declare Apache-2.0; no distinct in-file license was found. See Document/SBOM/evidence/cmsis-documentation-license-evidence.json.",
+      "paths": [
+        "Library/CMSIS/Documentation/html/NN/cmsis-nn-overview.png"
+      ]
+    },
+    {
+      "sourcePath": "CMSIS/Documentation/Doxygen/RTOS2/src/images/CMSIS_RTOS_Files.png",
+      "gitBlobSha1": "326400212bb811c024bb6e07143755826e23ee70",
+      "sha256": "13ffc689a740137f91641fd3e510ec68095d4a759247582e2b3e773ace1cfaa2",
+      "license": "Apache-2.0",
+      "comment": "Exact source-blob match to CMSIS 6.1.0 CMSIS/Documentation/Doxygen/RTOS2/src/images/CMSIS_RTOS_Files.png; upstream CMSIS source and pack declare Apache-2.0; no distinct in-file license was found. See Document/SBOM/evidence/cmsis-documentation-license-evidence.json.",
+      "paths": [
+        "Library/CMSIS/Documentation/html/RTOS2/CMSIS_RTOS_Files.png"
+      ]
+    },
+    {
+      "sourcePath": "CMSIS/Documentation/Doxygen/RTOS2/src/images/MessageQueue.png",
+      "gitBlobSha1": "6f013dcafb9a9bcd08b877f4ed1ab4e6d1365fbf",
+      "sha256": "c557626a3b5a2d72f650c71aba2e84c880517508993609a147cc209b1434898f",
+      "license": "Apache-2.0",
+      "comment": "Exact source-blob match to CMSIS 6.1.0 CMSIS/Documentation/Doxygen/RTOS2/src/images/MessageQueue.png; upstream CMSIS source and pack declare Apache-2.0; no distinct in-file license was found. See Document/SBOM/evidence/cmsis-documentation-license-evidence.json.",
+      "paths": [
+        "Library/CMSIS/Documentation/html/RTOS2/MessageQueue.png"
+      ]
+    },
+    {
+      "sourcePath": "CMSIS/Documentation/Doxygen/RTOS2/src/images/Mutex.png",
+      "gitBlobSha1": "56deb26477ffed8616a75a29a070a13f6306a183",
+      "sha256": "b9112fb0e20f5d7cb9e672a37197b756987107b878c9adc9aa68e85c0ff6a5c8",
+      "license": "Apache-2.0",
+      "comment": "Exact source-blob match to CMSIS 6.1.0 CMSIS/Documentation/Doxygen/RTOS2/src/images/Mutex.png; upstream CMSIS source and pack declare Apache-2.0; no distinct in-file license was found. See Document/SBOM/evidence/cmsis-documentation-license-evidence.json.",
+      "paths": [
+        "Library/CMSIS/Documentation/html/RTOS2/Mutex.png"
+      ]
+    },
+    {
+      "sourcePath": "CMSIS/Documentation/Doxygen/RTOS2/src/images/Semaphore.png",
+      "gitBlobSha1": "77718c627b7296eac579bf61216c2b7dfad8b3e9",
+      "sha256": "1faf9a9ad36fbc3f6273470d3394225f8d74a65797a77897124a06ed48318b87",
+      "license": "Apache-2.0",
+      "comment": "Exact source-blob match to CMSIS 6.1.0 CMSIS/Documentation/Doxygen/RTOS2/src/images/Semaphore.png; upstream CMSIS source and pack declare Apache-2.0; no distinct in-file license was found. See Document/SBOM/evidence/cmsis-documentation-license-evidence.json.",
+      "paths": [
+        "Library/CMSIS/Documentation/html/RTOS2/Semaphore.png"
+      ]
+    },
+    {
+      "sourcePath": "CMSIS/Documentation/Doxygen/RTOS2/src/images/ThreadStatus.png",
+      "gitBlobSha1": "db6d3c53782aecf73de01d5184cf35d114d5f784",
+      "sha256": "98301f51cb7d30165831219ff0f512770e12f06439f937452c9075cf3c058900",
+      "license": "Apache-2.0",
+      "comment": "Exact source-blob match to CMSIS 6.1.0 CMSIS/Documentation/Doxygen/RTOS2/src/images/ThreadStatus.png; upstream CMSIS source and pack declare Apache-2.0; no distinct in-file license was found. See Document/SBOM/evidence/cmsis-documentation-license-evidence.json.",
+      "paths": [
+        "Library/CMSIS/Documentation/html/RTOS2/ThreadStatus.png"
+      ]
+    },
+    {
+      "sourcePath": "CMSIS/Documentation/Doxygen/RTOS2/src/images/Timer.png",
+      "gitBlobSha1": "63c666be5b172c058a59376dc64daabd9f13de3c",
+      "sha256": "379ccf75300ed8ff74a30cbc130a6dc7c32c80ee3453772bf0d5087de738d268",
+      "license": "Apache-2.0",
+      "comment": "Exact source-blob match to CMSIS 6.1.0 CMSIS/Documentation/Doxygen/RTOS2/src/images/Timer.png; upstream CMSIS source and pack declare Apache-2.0; no distinct in-file license was found. See Document/SBOM/evidence/cmsis-documentation-license-evidence.json.",
+      "paths": [
+        "Library/CMSIS/Documentation/html/RTOS2/Timer.png"
+      ]
+    },
+    {
+      "sourcePath": "CMSIS/Documentation/Doxygen/RTOS2/src/images/TimerValues.png",
+      "gitBlobSha1": "b5db92f04013a6abb937b73589cadc9d5d4e7742",
+      "sha256": "8bc675c26c1a67b597824972679ccc3d5ae0b04b68d4252f7cc9a2ea11053a06",
+      "license": "Apache-2.0",
+      "comment": "Exact source-blob match to CMSIS 6.1.0 CMSIS/Documentation/Doxygen/RTOS2/src/images/TimerValues.png; upstream CMSIS source and pack declare Apache-2.0; no distinct in-file license was found. See Document/SBOM/evidence/cmsis-documentation-license-evidence.json.",
+      "paths": [
+        "Library/CMSIS/Documentation/html/RTOS2/TimerValues.png"
+      ]
+    },
+    {
+      "sourcePath": "CMSIS/Documentation/Doxygen/RTOS2/src/images/cmsis_rtos2_overview.png",
+      "gitBlobSha1": "07338dffed8cc41985d83f5835bb60100f6ec13c",
+      "sha256": "7e66eabfc1daf51e1774327e8ff58a8b49f9e6af0b885b54123773a448c36f0c",
+      "license": "Apache-2.0",
+      "comment": "Exact source-blob match to CMSIS 6.1.0 CMSIS/Documentation/Doxygen/RTOS2/src/images/cmsis_rtos2_overview.png; upstream CMSIS source and pack declare Apache-2.0; no distinct in-file license was found. See Document/SBOM/evidence/cmsis-documentation-license-evidence.json.",
+      "paths": [
+        "Library/CMSIS/Documentation/html/RTOS2/cmsis_rtos2_overview.png"
+      ]
+    },
+    {
+      "sourcePath": "CMSIS/Documentation/Doxygen/RTOS2/src/images/mempool.png",
+      "gitBlobSha1": "506fb42fab73b3eecb3755fc424fc4b18bbec80b",
+      "sha256": "964865fb7e8f7c83e2648c8f7730ee472e75bee45c03891285d0dfaca297e5a4",
+      "license": "Apache-2.0",
+      "comment": "Exact source-blob match to CMSIS 6.1.0 CMSIS/Documentation/Doxygen/RTOS2/src/images/mempool.png; upstream CMSIS source and pack declare Apache-2.0; no distinct in-file license was found. See Document/SBOM/evidence/cmsis-documentation-license-evidence.json.",
+      "paths": [
+        "Library/CMSIS/Documentation/html/RTOS2/mempool.png"
+      ]
+    },
+    {
+      "sourcePath": "CMSIS/Documentation/Doxygen/RTOS2/src/images/mutex_states.png",
+      "gitBlobSha1": "5c10fd6bc7bdbf149f3e170cca6b25635b9b5e57",
+      "sha256": "6b8e64eee003181c7f22d48bfcb33e4408f7ea792442e6ba3a984158e09d0d60",
+      "license": "Apache-2.0",
+      "comment": "Exact source-blob match to CMSIS 6.1.0 CMSIS/Documentation/Doxygen/RTOS2/src/images/mutex_states.png; upstream CMSIS source and pack declare Apache-2.0; no distinct in-file license was found. See Document/SBOM/evidence/cmsis-documentation-license-evidence.json.",
+      "paths": [
+        "Library/CMSIS/Documentation/html/RTOS2/mutex_states.png"
+      ]
+    },
+    {
+      "sourcePath": "CMSIS/Documentation/Doxygen/RTOS2/src/images/rtos_mpu.png",
+      "gitBlobSha1": "14eeb6ad667c5e5e9a17a26c57c4ec688df8220c",
+      "sha256": "ff20a218e0275789010e8d692b835fffdeafb2e79e6fc46a37671ede42c9afbc",
+      "license": "Apache-2.0",
+      "comment": "Exact source-blob match to CMSIS 6.1.0 CMSIS/Documentation/Doxygen/RTOS2/src/images/rtos_mpu.png; upstream CMSIS source and pack declare Apache-2.0; no distinct in-file license was found. See Document/SBOM/evidence/cmsis-documentation-license-evidence.json.",
+      "paths": [
+        "Library/CMSIS/Documentation/html/RTOS2/rtos_mpu.png"
+      ]
+    },
+    {
+      "sourcePath": "CMSIS/Documentation/Doxygen/RTOS2/src/images/semaphore_states.png",
+      "gitBlobSha1": "ce21c1937e5ca04d4bb9149da88997dc2947e94a",
+      "sha256": "d93766561c9cf87bb54fd68af6b95ffbc45a4f67f9386b5c0e86943f41f52a1a",
+      "license": "Apache-2.0",
+      "comment": "Exact source-blob match to CMSIS 6.1.0 CMSIS/Documentation/Doxygen/RTOS2/src/images/semaphore_states.png; upstream CMSIS source and pack declare Apache-2.0; no distinct in-file license was found. See Document/SBOM/evidence/cmsis-documentation-license-evidence.json.",
+      "paths": [
+        "Library/CMSIS/Documentation/html/RTOS2/semaphore_states.png"
+      ]
+    },
+    {
+      "sourcePath": "CMSIS/Documentation/Doxygen/RTOS2/src/images/simple_signal.png",
+      "gitBlobSha1": "a0305e470ca7c14589a7f748bb68edb318ffc831",
+      "sha256": "607fab85f4593e7728c140e3fff64a7e9e24459bf16f451fef903cd4b8f51873",
+      "license": "Apache-2.0",
+      "comment": "Exact source-blob match to CMSIS 6.1.0 CMSIS/Documentation/Doxygen/RTOS2/src/images/simple_signal.png; upstream CMSIS source and pack declare Apache-2.0; no distinct in-file license was found. See Document/SBOM/evidence/cmsis-documentation-license-evidence.json.",
+      "paths": [
+        "Library/CMSIS/Documentation/html/RTOS2/simple_signal.png"
+      ]
+    },
+    {
+      "sourcePath": "CMSIS/Documentation/Doxygen/RTOS2/src/images/thread_watchdogs.png",
+      "gitBlobSha1": "1240e439f4bd0e775c1d5fcced1c44b30a2e5f50",
+      "sha256": "78b9653bc9f47f2afd185450e44e93c88c0594c252ee3ddf9db72ac616875a77",
+      "license": "Apache-2.0",
+      "comment": "Exact source-blob match to CMSIS 6.1.0 CMSIS/Documentation/Doxygen/RTOS2/src/images/thread_watchdogs.png; upstream CMSIS source and pack declare Apache-2.0; no distinct in-file license was found. See Document/SBOM/evidence/cmsis-documentation-license-evidence.json.",
+      "paths": [
+        "Library/CMSIS/Documentation/html/RTOS2/thread_watchdogs.png"
+      ]
+    },
+    {
+      "sourcePath": "CMSIS/Documentation/Doxygen/Stream/src/images/Compute-Graph-Sample.png",
+      "gitBlobSha1": "7db9a80fd10c2ec7cfaf7bcc1b0023d028031763",
+      "sha256": "c5a91208bb87f4186771477d3a89a5dbb966068d91ef621fee0cbd8cbe42a1ce",
+      "license": "Apache-2.0",
+      "comment": "Exact source-blob match to CMSIS 6.1.0 CMSIS/Documentation/Doxygen/Stream/src/images/Compute-Graph-Sample.png; upstream CMSIS source and pack declare Apache-2.0; no distinct in-file license was found. See Document/SBOM/evidence/cmsis-documentation-license-evidence.json.",
+      "paths": [
+        "Library/CMSIS/Documentation/html/Stream/Compute-Graph-Sample.png"
+      ]
+    },
+    {
+      "sourcePath": "CMSIS/Documentation/Doxygen/Stream/src/images/ML-Stack.png",
+      "gitBlobSha1": "fe040ce27ae9b59e613d4c34b780e54abc6c2e6f",
+      "sha256": "f543263e310ae548020a119e5e94c6a2b47780f4604a37435aa9d4dc466e776f",
+      "license": "Apache-2.0",
+      "comment": "Exact source-blob match to CMSIS 6.1.0 CMSIS/Documentation/Doxygen/Stream/src/images/ML-Stack.png; upstream CMSIS source and pack declare Apache-2.0; no distinct in-file license was found. See Document/SBOM/evidence/cmsis-documentation-license-evidence.json.",
+      "paths": [
+        "Library/CMSIS/Documentation/html/Stream/ML-Stack.png"
+      ]
+    },
+    {
+      "sourcePath": "CMSIS/Documentation/Doxygen/Toolbox/src/images/tool-overview.png",
+      "gitBlobSha1": "e31077b69d368f77be437597e5deecb518ac7ebf",
+      "sha256": "ceb805614912e07ca9e2926b974e7359b52b58a49ae68d66c827c1559b8563d9",
+      "license": "Apache-2.0",
+      "comment": "Exact source-blob match to CMSIS 6.1.0 CMSIS/Documentation/Doxygen/Toolbox/src/images/tool-overview.png; upstream CMSIS source and pack declare Apache-2.0; no distinct in-file license was found. See Document/SBOM/evidence/cmsis-documentation-license-evidence.json.",
+      "paths": [
+        "Library/CMSIS/Documentation/html/Toolbox/tool-overview.png"
+      ]
+    },
+    {
+      "sourcePath": "CMSIS/Documentation/Doxygen/style_template/cmsis_logo_white_small.png",
+      "gitBlobSha1": "0f3d64fe1afb1fe91759f36cd4cfc69b4fc3d8d5",
+      "sha256": "ef59ec5ee77d42f8bd7995434b4733d2caac7135142810e79c86daa38ecfc1f3",
+      "license": "Apache-2.0",
+      "comment": "Exact source-blob match to CMSIS 6.1.0 CMSIS/Documentation/Doxygen/style_template/cmsis_logo_white_small.png; upstream CMSIS source and pack declare Apache-2.0; no distinct in-file license was found. See Document/SBOM/evidence/cmsis-documentation-license-evidence.json.",
+      "paths": [
+        "Library/CMSIS/Documentation/html/Compiler/cmsis_logo_white_small.png",
+        "Library/CMSIS/Documentation/html/Core/cmsis_logo_white_small.png",
+        "Library/CMSIS/Documentation/html/Core_A/cmsis_logo_white_small.png",
+        "Library/CMSIS/Documentation/html/DAP/cmsis_logo_white_small.png",
+        "Library/CMSIS/Documentation/html/DSP/cmsis_logo_white_small.png",
+        "Library/CMSIS/Documentation/html/Driver/cmsis_logo_white_small.png",
+        "Library/CMSIS/Documentation/html/General/cmsis_logo_white_small.png",
+        "Library/CMSIS/Documentation/html/NN/cmsis_logo_white_small.png",
+        "Library/CMSIS/Documentation/html/RTOS2/cmsis_logo_white_small.png",
+        "Library/CMSIS/Documentation/html/Stream/cmsis_logo_white_small.png",
+        "Library/CMSIS/Documentation/html/Toolbox/cmsis_logo_white_small.png",
+        "Library/CMSIS/Documentation/html/View/cmsis_logo_white_small.png",
+        "Library/CMSIS/Documentation/html/Zone/cmsis_logo_white_small.png"
+      ]
+    },
+    {
+      "sourcePath": "CMSIS/Documentation/Doxygen/style_template/darkmode_toggle.js",
+      "gitBlobSha1": "b2bd94f1c191a88037116fe763e47356d8208802",
+      "sha256": "af262efb6644b6817ce8ed115499162b4852bb241653d2327dec1f6effcf81fe",
+      "license": "MIT",
+      "comment": "Exact source-blob match to CMSIS 6.1.0 CMSIS/Documentation/Doxygen/style_template/darkmode_toggle.js; file contains MIT notice. See Document/SBOM/evidence/cmsis-documentation-license-evidence.json.",
+      "paths": [
+        "Library/CMSIS/Documentation/html/Compiler/darkmode_toggle.js",
+        "Library/CMSIS/Documentation/html/Core/darkmode_toggle.js",
+        "Library/CMSIS/Documentation/html/Core_A/darkmode_toggle.js",
+        "Library/CMSIS/Documentation/html/DAP/darkmode_toggle.js",
+        "Library/CMSIS/Documentation/html/DSP/darkmode_toggle.js",
+        "Library/CMSIS/Documentation/html/Driver/darkmode_toggle.js",
+        "Library/CMSIS/Documentation/html/General/darkmode_toggle.js",
+        "Library/CMSIS/Documentation/html/NN/darkmode_toggle.js",
+        "Library/CMSIS/Documentation/html/RTOS2/darkmode_toggle.js",
+        "Library/CMSIS/Documentation/html/Stream/darkmode_toggle.js",
+        "Library/CMSIS/Documentation/html/Toolbox/darkmode_toggle.js",
+        "Library/CMSIS/Documentation/html/View/darkmode_toggle.js",
+        "Library/CMSIS/Documentation/html/Zone/darkmode_toggle.js"
+      ]
+    },
+    {
+      "sourcePath": "CMSIS/Documentation/Doxygen/style_template/dropdown.png",
+      "gitBlobSha1": "6ff29b588f6f5741ec9dd67ff6906cb5f4973a0f",
+      "sha256": "d6d9ac748ba4e1949541e293116ee22a7c37ce9f8c2803d63b491a9d36bd308e",
+      "license": "Apache-2.0",
+      "comment": "Exact source-blob match to CMSIS 6.1.0 CMSIS/Documentation/Doxygen/style_template/dropdown.png; upstream CMSIS source and pack declare Apache-2.0; no distinct in-file license was found. See Document/SBOM/evidence/cmsis-documentation-license-evidence.json.",
+      "paths": [
+        "Library/CMSIS/Documentation/html/Compiler/dropdown.png",
+        "Library/CMSIS/Documentation/html/Core/dropdown.png",
+        "Library/CMSIS/Documentation/html/Core_A/dropdown.png",
+        "Library/CMSIS/Documentation/html/DAP/dropdown.png",
+        "Library/CMSIS/Documentation/html/DSP/dropdown.png",
+        "Library/CMSIS/Documentation/html/Driver/dropdown.png",
+        "Library/CMSIS/Documentation/html/General/dropdown.png",
+        "Library/CMSIS/Documentation/html/NN/dropdown.png",
+        "Library/CMSIS/Documentation/html/RTOS2/dropdown.png",
+        "Library/CMSIS/Documentation/html/Stream/dropdown.png",
+        "Library/CMSIS/Documentation/html/Toolbox/dropdown.png",
+        "Library/CMSIS/Documentation/html/View/dropdown.png",
+        "Library/CMSIS/Documentation/html/Zone/dropdown.png"
+      ]
+    },
+    {
+      "sourcePath": "CMSIS/Documentation/Doxygen/style_template/extra_navtree.css",
+      "gitBlobSha1": "87272cc4b8ad341a4a9953eefc6a82a7ca37209d",
+      "sha256": "3133a0c7b267e6b7be48978d62494077a09d1a1e44f6dedb0c39a5ca598bd530",
+      "license": "Apache-2.0",
+      "comment": "Exact source-blob match to CMSIS 6.1.0 CMSIS/Documentation/Doxygen/style_template/extra_navtree.css; upstream CMSIS source and pack declare Apache-2.0; no distinct in-file license was found. See Document/SBOM/evidence/cmsis-documentation-license-evidence.json.",
+      "paths": [
+        "Library/CMSIS/Documentation/html/Compiler/extra_navtree.css",
+        "Library/CMSIS/Documentation/html/Core/extra_navtree.css",
+        "Library/CMSIS/Documentation/html/Core_A/extra_navtree.css",
+        "Library/CMSIS/Documentation/html/DAP/extra_navtree.css",
+        "Library/CMSIS/Documentation/html/DSP/extra_navtree.css",
+        "Library/CMSIS/Documentation/html/Driver/extra_navtree.css",
+        "Library/CMSIS/Documentation/html/General/extra_navtree.css",
+        "Library/CMSIS/Documentation/html/NN/extra_navtree.css",
+        "Library/CMSIS/Documentation/html/RTOS2/extra_navtree.css",
+        "Library/CMSIS/Documentation/html/Stream/extra_navtree.css",
+        "Library/CMSIS/Documentation/html/Toolbox/extra_navtree.css",
+        "Library/CMSIS/Documentation/html/View/extra_navtree.css",
+        "Library/CMSIS/Documentation/html/Zone/extra_navtree.css"
+      ]
+    },
+    {
+      "sourcePath": "CMSIS/Documentation/Doxygen/style_template/extra_search.css",
+      "gitBlobSha1": "58f12de9bb52c200ca7ea3239b17102c71a198d5",
+      "sha256": "71ae7ef94b85feeade88d07d8fa1dad2d06d3e18ad69a81472b9f6daa54e431b",
+      "license": "Apache-2.0",
+      "comment": "Exact source-blob match to CMSIS 6.1.0 CMSIS/Documentation/Doxygen/style_template/extra_search.css; upstream CMSIS source and pack declare Apache-2.0; no distinct in-file license was found. See Document/SBOM/evidence/cmsis-documentation-license-evidence.json.",
+      "paths": [
+        "Library/CMSIS/Documentation/html/Compiler/extra_search.css",
+        "Library/CMSIS/Documentation/html/Core/extra_search.css",
+        "Library/CMSIS/Documentation/html/Core_A/extra_search.css",
+        "Library/CMSIS/Documentation/html/DAP/extra_search.css",
+        "Library/CMSIS/Documentation/html/DSP/extra_search.css",
+        "Library/CMSIS/Documentation/html/Driver/extra_search.css",
+        "Library/CMSIS/Documentation/html/General/extra_search.css",
+        "Library/CMSIS/Documentation/html/NN/extra_search.css",
+        "Library/CMSIS/Documentation/html/RTOS2/extra_search.css",
+        "Library/CMSIS/Documentation/html/Stream/extra_search.css",
+        "Library/CMSIS/Documentation/html/Toolbox/extra_search.css",
+        "Library/CMSIS/Documentation/html/View/extra_search.css",
+        "Library/CMSIS/Documentation/html/Zone/extra_search.css"
+      ]
+    },
+    {
+      "sourcePath": "CMSIS/Documentation/Doxygen/style_template/extra_stylesheet.css",
+      "gitBlobSha1": "b84f7d10f2d3bda280d5bffc7b64811efb399ea9",
+      "sha256": "d10bd9510a4cb00ae5141c53a6c69cce7da884a8f30dee8b2fd8b4859c1a2610",
+      "license": "Apache-2.0",
+      "comment": "Exact source-blob match to CMSIS 6.1.0 CMSIS/Documentation/Doxygen/style_template/extra_stylesheet.css; upstream CMSIS source and pack declare Apache-2.0; no distinct in-file license was found. See Document/SBOM/evidence/cmsis-documentation-license-evidence.json.",
+      "paths": [
+        "Library/CMSIS/Documentation/html/Compiler/extra_stylesheet.css",
+        "Library/CMSIS/Documentation/html/Core/extra_stylesheet.css",
+        "Library/CMSIS/Documentation/html/Core_A/extra_stylesheet.css",
+        "Library/CMSIS/Documentation/html/DAP/extra_stylesheet.css",
+        "Library/CMSIS/Documentation/html/DSP/extra_stylesheet.css",
+        "Library/CMSIS/Documentation/html/Driver/extra_stylesheet.css",
+        "Library/CMSIS/Documentation/html/General/extra_stylesheet.css",
+        "Library/CMSIS/Documentation/html/NN/extra_stylesheet.css",
+        "Library/CMSIS/Documentation/html/RTOS2/extra_stylesheet.css",
+        "Library/CMSIS/Documentation/html/Stream/extra_stylesheet.css",
+        "Library/CMSIS/Documentation/html/Toolbox/extra_stylesheet.css",
+        "Library/CMSIS/Documentation/html/View/extra_stylesheet.css",
+        "Library/CMSIS/Documentation/html/Zone/extra_stylesheet.css"
+      ]
+    },
+    {
+      "sourcePath": "CMSIS/Documentation/Doxygen/style_template/extra_tabs.css",
+      "gitBlobSha1": "20084463a1145df3f64f97d7e9a66c5129509c30",
+      "sha256": "245339df162f8e96d0e7c1443d8873443718b2cb19d9a3e5cb95fb1c17f21a6f",
+      "license": "Apache-2.0",
+      "comment": "Exact source-blob match to CMSIS 6.1.0 CMSIS/Documentation/Doxygen/style_template/extra_tabs.css; upstream CMSIS source and pack declare Apache-2.0; no distinct in-file license was found. See Document/SBOM/evidence/cmsis-documentation-license-evidence.json.",
+      "paths": [
+        "Library/CMSIS/Documentation/html/Compiler/extra_tabs.css",
+        "Library/CMSIS/Documentation/html/Core/extra_tabs.css",
+        "Library/CMSIS/Documentation/html/Core_A/extra_tabs.css",
+        "Library/CMSIS/Documentation/html/DAP/extra_tabs.css",
+        "Library/CMSIS/Documentation/html/DSP/extra_tabs.css",
+        "Library/CMSIS/Documentation/html/Driver/extra_tabs.css",
+        "Library/CMSIS/Documentation/html/General/extra_tabs.css",
+        "Library/CMSIS/Documentation/html/NN/extra_tabs.css",
+        "Library/CMSIS/Documentation/html/RTOS2/extra_tabs.css",
+        "Library/CMSIS/Documentation/html/Stream/extra_tabs.css",
+        "Library/CMSIS/Documentation/html/Toolbox/extra_tabs.css",
+        "Library/CMSIS/Documentation/html/View/extra_tabs.css",
+        "Library/CMSIS/Documentation/html/Zone/extra_tabs.css"
+      ]
+    },
+    {
+      "sourcePath": "CMSIS/Documentation/Doxygen/style_template/search.css",
+      "gitBlobSha1": "9ca12c5c40a9cdc680aa7c3c9fd0b415df113687",
+      "sha256": "b7c4e3bd8707e1d0570f2222bd46f176653f4b98d7cb28acabd60493695b0dbc",
+      "license": "Apache-2.0",
+      "comment": "Exact source-blob match to CMSIS 6.1.0 CMSIS/Documentation/Doxygen/style_template/search.css; upstream CMSIS source and pack declare Apache-2.0; no distinct in-file license was found. See Document/SBOM/evidence/cmsis-documentation-license-evidence.json.",
+      "paths": [
+        "Library/CMSIS/Documentation/html/Compiler/search/search.css",
+        "Library/CMSIS/Documentation/html/Core/search/search.css",
+        "Library/CMSIS/Documentation/html/Core_A/search/search.css",
+        "Library/CMSIS/Documentation/html/DAP/search/search.css",
+        "Library/CMSIS/Documentation/html/DSP/search/search.css",
+        "Library/CMSIS/Documentation/html/Driver/search/search.css",
+        "Library/CMSIS/Documentation/html/General/search/search.css",
+        "Library/CMSIS/Documentation/html/NN/search/search.css",
+        "Library/CMSIS/Documentation/html/RTOS2/search/search.css",
+        "Library/CMSIS/Documentation/html/Stream/search/search.css",
+        "Library/CMSIS/Documentation/html/Toolbox/search/search.css",
+        "Library/CMSIS/Documentation/html/View/search/search.css",
+        "Library/CMSIS/Documentation/html/Zone/search/search.css"
+      ]
+    },
+    {
+      "sourcePath": "CMSIS/Documentation/Doxygen/style_template/tab_b.png",
+      "gitBlobSha1": "6aaf98e9d20ca9cde306dbfdc108d75d5d9ded17",
+      "sha256": "df0ad5a0ced1542c9c371f7ac83b3fc00223b47725833be615f81d94dbc6457c",
+      "license": "Apache-2.0",
+      "comment": "Exact source-blob match to CMSIS 6.1.0 CMSIS/Documentation/Doxygen/style_template/tab_b.png; upstream CMSIS source and pack declare Apache-2.0; no distinct in-file license was found. See Document/SBOM/evidence/cmsis-documentation-license-evidence.json.",
+      "paths": [
+        "Library/CMSIS/Documentation/html/Compiler/tab_b.png",
+        "Library/CMSIS/Documentation/html/Core/tab_b.png",
+        "Library/CMSIS/Documentation/html/Core_A/tab_b.png",
+        "Library/CMSIS/Documentation/html/DAP/tab_b.png",
+        "Library/CMSIS/Documentation/html/DSP/tab_b.png",
+        "Library/CMSIS/Documentation/html/Driver/tab_b.png",
+        "Library/CMSIS/Documentation/html/General/tab_b.png",
+        "Library/CMSIS/Documentation/html/NN/tab_b.png",
+        "Library/CMSIS/Documentation/html/RTOS2/tab_b.png",
+        "Library/CMSIS/Documentation/html/Stream/tab_b.png",
+        "Library/CMSIS/Documentation/html/Toolbox/tab_b.png",
+        "Library/CMSIS/Documentation/html/View/tab_b.png",
+        "Library/CMSIS/Documentation/html/Zone/tab_b.png"
+      ]
+    },
+    {
+      "sourcePath": "CMSIS/Documentation/Doxygen/style_template/tabs.js",
+      "gitBlobSha1": "644e791932a4af5f764fd6b8dcee5016e4ae35ea",
+      "sha256": "cf1cd21c06b9b5e39deaf5788ff3380f9e1e34c5b2bec46bf5505fda1a071e6c",
+      "license": "Apache-2.0",
+      "comment": "Exact source-blob match to CMSIS 6.1.0 CMSIS/Documentation/Doxygen/style_template/tabs.js; upstream CMSIS source and pack declare Apache-2.0; no distinct in-file license was found. See Document/SBOM/evidence/cmsis-documentation-license-evidence.json.",
+      "paths": [
+        "Library/CMSIS/Documentation/html/Compiler/tabs.js",
+        "Library/CMSIS/Documentation/html/Core/tabs.js",
+        "Library/CMSIS/Documentation/html/Core_A/tabs.js",
+        "Library/CMSIS/Documentation/html/DAP/tabs.js",
+        "Library/CMSIS/Documentation/html/DSP/tabs.js",
+        "Library/CMSIS/Documentation/html/Driver/tabs.js",
+        "Library/CMSIS/Documentation/html/General/tabs.js",
+        "Library/CMSIS/Documentation/html/NN/tabs.js",
+        "Library/CMSIS/Documentation/html/RTOS2/tabs.js",
+        "Library/CMSIS/Documentation/html/Stream/tabs.js",
+        "Library/CMSIS/Documentation/html/Toolbox/tabs.js",
+        "Library/CMSIS/Documentation/html/View/tabs.js",
+        "Library/CMSIS/Documentation/html/Zone/tabs.js"
+      ]
+    },
+    {
+      "sourcePath": "CMSIS/Documentation/Doxygen/style_template/version.css",
+      "gitBlobSha1": "31cc37a4d11da755109958227a8012c719860dce",
+      "sha256": "f0f37a93cde5522e8eb4758d1f32ee628e8c9273fd6695278cc59c9782e414bc",
+      "license": "Apache-2.0",
+      "comment": "Exact source-blob match to CMSIS 6.1.0 CMSIS/Documentation/Doxygen/style_template/version.css; upstream CMSIS source and pack declare Apache-2.0; no distinct in-file license was found. See Document/SBOM/evidence/cmsis-documentation-license-evidence.json.",
+      "paths": [
+        "Library/CMSIS/Documentation/html/Compiler/version.css",
+        "Library/CMSIS/Documentation/html/Core/version.css",
+        "Library/CMSIS/Documentation/html/Core_A/version.css",
+        "Library/CMSIS/Documentation/html/DAP/version.css",
+        "Library/CMSIS/Documentation/html/DSP/version.css",
+        "Library/CMSIS/Documentation/html/Driver/version.css",
+        "Library/CMSIS/Documentation/html/General/version.css",
+        "Library/CMSIS/Documentation/html/NN/version.css",
+        "Library/CMSIS/Documentation/html/RTOS2/version.css",
+        "Library/CMSIS/Documentation/html/Stream/version.css",
+        "Library/CMSIS/Documentation/html/Toolbox/version.css",
+        "Library/CMSIS/Documentation/html/View/version.css",
+        "Library/CMSIS/Documentation/html/Zone/version.css"
+      ]
+    },
+    {
+      "sourcePath": "CMSIS/Documentation/html/Core/jquery.js",
+      "gitBlobSha1": null,
+      "sha256": "cabf3b44e84335927ed33dcb7e2b0420d5da0d113b8bcbbb5bffa047e2a5a6fc",
+      "license": "MIT",
+      "comment": "MIT selected for the jQuery 3.6.0, jQuery UI 1.13.2, Ariel Flesler 2.1.2, PowerTip 1.3.1 and SmartMenus 1.1.0 bundle; Touch Punch 0.2.3 is MIT OR GPL-2.0. Exact CMSIS 6.1.0 release-pack bytes and bundled notices verified; jQuery core matches its 3.6.0 release. See Document/SBOM/evidence/cmsis-documentation-license-evidence.json.",
+      "paths": [
+        "Library/CMSIS/Documentation/html/Compiler/jquery.js",
+        "Library/CMSIS/Documentation/html/Core/jquery.js",
+        "Library/CMSIS/Documentation/html/Core_A/jquery.js",
+        "Library/CMSIS/Documentation/html/DAP/jquery.js",
+        "Library/CMSIS/Documentation/html/DSP/jquery.js",
+        "Library/CMSIS/Documentation/html/Driver/jquery.js",
+        "Library/CMSIS/Documentation/html/General/jquery.js",
+        "Library/CMSIS/Documentation/html/NN/jquery.js",
+        "Library/CMSIS/Documentation/html/RTOS2/jquery.js",
+        "Library/CMSIS/Documentation/html/Stream/jquery.js",
+        "Library/CMSIS/Documentation/html/Toolbox/jquery.js",
+        "Library/CMSIS/Documentation/html/View/jquery.js",
+        "Library/CMSIS/Documentation/html/Zone/jquery.js"
+      ]
+    }
+  ]
+}
