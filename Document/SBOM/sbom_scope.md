@@ -81,20 +81,36 @@ The SPDX declaration and conclusion for `SampleCode/StdDriver/USBD_Micro_Printer
 
 The M55M1 source paths were `SampleCode/StdDriver/USBD_MicroPrinter/Windows driver/NuvPos58_Driver.exe` and its sibling `LICENSE.md`; both were tracked and unmodified at observed M55M1 HEAD `9655e29deaeba90d412f452685f8445e56961b3f`. The license text differs from the agreement in the M031 SVN package.
 
-Separate SPDX directory candidates inventory the tracked Product and Test Sample
-directories at base commit `cffe0b11505ac9e576e3058a7eaf4e4c22820ab6`. Their
-SHA-1 verification codes and individual SHA-256 values describe those tracked
-files, not a released archive. Directory license defaults are review
-assumptions, with identified exceptions and CMSIS documentation evidence in
-`Document/SBOM/evidence/cmsis-documentation-license-evidence.json`. A single-file
-package with a `NOASSERTION` or `NONE` conclusion retains that conclusion,
-even when another source declares a license. Known single-file conclusions
-require matching source, CycloneDX, path, SHA-256 and license evidence.
-Check reproducibility with
-`python Document/SBOM/generate_spdx_directory_candidates.py --check` in a clean
-checkout. The accompanying detached ES256 signatures use the internal-test
-key, not a release-approved signing identity. They are base64-encoded DER
-ECDSA signatures over the exact JSON bytes using SHA-256 and P-256; the public
-key is `Document/SBOM/m031bsp-internal-test-public.pem`. Independently verify
-the public key's identity before trusting a signature. Neither these candidates nor their
-signatures authorize a release; the other blockers above remain applicable.
+Separate SPDX directory candidates derive from the original SPDX and CycloneDX
+snapshots; they do not replace them or describe a released archive. CMSIS,
+M031 Device, and M031 SampleCode use component-level representation with
+`filesAnalyzed: false`, rather than a complete File inventory. The identified
+jQuery copies are represented by a separate MIT package. Identified SampleCode
+exceptions remain File entries, including the eight FMC BINs; WS directed
+their Apache-2.0 conclusions, which are not inferred from the BINs or extended
+to linked runtimes. Two printer PDFs, ten VCOM files and a sample ISO remain
+in SampleCode scope but are not individually listed; their licenses remain
+unresolved. VCOM paths, hashes and unresolved status remain in
+`Document/SBOM/evidence/binary-license-database.json`.
+
+The Test Sample directory candidate omits seven runtime packages and their
+static-link relationships to align with the original CycloneDX scope. This
+does not imply those links are absent or resolve their licensing; the original
+SPDX and `Document/SBOM/evidence/fmc-iap-runtime-links.json` retain the
+evidence. The hash-verified FreeRTOS V7.4.0 sample `FreeRTOSConfig.h` and
+`ParTest.c` have manually assessed `GPL-2.0-only WITH freertos-exception-2.0`
+conclusions. The corresponding upstream release text differs from the SPDX
+exception by an apostrophe, so this is not a strict text match or legal
+approval; `licenseInfoInFiles` remains `NOASSERTION`. Each File comment records
+the evidence and limitation. The V10.0.0 sample `main.c` retains its separate
+MIT-style LicenseRef.
+
+Run `python Document/SBOM/generate_spdx_directory_candidates.py --check` in a
+clean checkout to verify exact reproducibility and manifest hashes of both
+candidates, signatures and the public key. This checks hashes, not the
+cryptographic signatures. The detached signatures are base64-encoded DER ECDSA
+P-256/SHA-256 over the exact JSON bytes. Verify them separately using the trusted
+public key `Document/SBOM/m031bsp-internal-test-public.pem`; independently
+confirm its identity before trusting a signature. A changed candidate needs a
+new signature and updated manifest hashes. These are internal-test signatures,
+not release approval; the other blockers above remain applicable.

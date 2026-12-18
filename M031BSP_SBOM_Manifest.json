@@ -268,6 +268,28 @@
       }
     ]
   },
+  "spdxDirectoryCandidates": {
+    "specVersion": "SPDX-2.3",
+    "status": "internal-test-only-not-release-approved",
+    "regenerationCheck": "python Document/SBOM/generate_spdx_directory_candidates.py --check",
+    "signatureFormat": "Base64-encoded DER ECDSA P-256 SHA-256 over exact JSON bytes",
+    "publicKey": "Document/SBOM/m031bsp-internal-test-public.pem",
+    "publicKeySha256": "5bbe466c739c4bcdfc94de5191ca0554c691966e2735afbb65f7ca49977d4147",
+    "artifacts": [
+      {
+        "fileName": "M031BSP_Product_SBOM_spdx_directory_candidate.json",
+        "sha256": "d00a978758f44eb2b5ac10afc5878b6664dc4962b975627734df4f0e64e85f90",
+        "signature": "M031BSP_Product_SBOM_spdx_directory_candidate.json.sig",
+        "signatureSha256": "4c6a3b08cb6057e02fec9f5cc0b5ad7f0ff5c998f619a894de8d72352d142fb6"
+      },
+      {
+        "fileName": "M031BSP_TestSample_SBOM_spdx_directory_candidate.json",
+        "sha256": "898c1789d81644c857d21d9dfb50a42462c81b1ff6d05d3729d11c197aab472b",
+        "signature": "M031BSP_TestSample_SBOM_spdx_directory_candidate.json.sig",
+        "signatureSha256": "535c9f2a18c2fd7ec4e10a9eaf90211aafff8d0f1cfc6eef4461e1f5e4e3576b"
+      }
+    ]
+  },
   "scopeRule": {
     "productSbom": "Use as the primary SBOM for product vulnerability assessment and CRA product component transparency.",
     "testSampleSbom": "Use only when sample, demo, validation, or test-only components are reused, executed, distributed, or integrated by the customer.",

@@ -9,6 +9,8 @@ import sys
 import uuid
 from pathlib import Path
 
+import map_cyclonedx_conclusions as conclusions
+
 
 ROOT = Path(__file__).resolve().parents[2]
 PAIRS = (
@@ -26,6 +28,41 @@ PAIRS = (
          ("FreeRTOS", "ThirdParty/FreeRTOS"),
      )),
 )
+RUNTIME_IDS = frozenset({
+    "SPDXRef-FMC-IAP-Runtime-gnu-libgcc",
+    "SPDXRef-FMC-IAP-Runtime-gnu-newlib",
+    "SPDXRef-FMC-IAP-Runtime-gnu-libnosys",
+    "SPDXRef-FMC-IAP-Runtime-iar-dlib",
+    "SPDXRef-FMC-IAP-Runtime-iar-runtime",
+    "SPDXRef-FMC-IAP-Runtime-iar-shb",
+    "SPDXRef-FMC-IAP-Runtime-keil-microlib",
+})
+
+
+def remove_runtime_packages(document, cyclone_bytes):
+    packages = [p for p in document["packages"] if p["SPDXID"] in RUNTIME_IDS]
+    if len(packages) != len(RUNTIME_IDS) or {p["SPDXID"] for p in packages} != RUNTIME_IDS:
+        raise ValueError("Expected exactly seven distinct runtime packages")
+    if cyclone_bytes is None:
+        raise ValueError("CycloneDX required to verify runtime package scope")
+    component_names = {c.get("name") for c in json.loads(cyclone_bytes)["components"]}
+    if any(p["name"] in component_names for p in packages):
+        raise ValueError("Runtime package exists in source CycloneDX")
+    removed = []
+    retained = []
+    for relation in document["relationships"]:
+        owner = relation["spdxElementId"]
+        target = relation["relatedSpdxElement"]
+        if owner in RUNTIME_IDS or target in RUNTIME_IDS:
+            if owner in RUNTIME_IDS or target not in RUNTIME_IDS or relation["relationshipType"] != "STATIC_LINK":
+                raise ValueError("Unexpected relationship to runtime package")
+            removed.append(relation)
+        else:
+            retained.append(relation)
+    if {r["relatedSpdxElement"] for r in removed} != RUNTIME_IDS:
+        raise ValueError("Missing runtime static-link relationships")
+    document["packages"] = [p for p in document["packages"] if p["SPDXID"] not in RUNTIME_IDS]
+    document["relationships"] = retained
 
 
 def sha1(data):
@@ -166,6 +203,8 @@ def build(source_bytes, source_name, directories, cyclone_bytes=None, evidence_b
     document = json.loads(source_bytes)
     if document.get("spdxVersion") != "SPDX-2.3":
         raise ValueError("Expected SPDX 2.3")
+    if source_name == "M031BSP_TestSample_SBOM_spdx.json":
+        remove_runtime_packages(document, cyclone_bytes)
     file_licenses = file_package_licenses(document, cyclone_bytes, evidence_bytes, directories)
     cmsis_licenses = cmsis_documentation_licenses(cmsis_evidence_bytes)
     packages = {package["name"]: package for package in document["packages"]}
@@ -280,12 +319,85 @@ def build(source_bytes, source_name, directories, cyclone_bytes=None, evidence_b
         document["creationInfo"]["comment"] += (
             f" CMSIS documentation license evidence SHA-256 {sha256(cmsis_evidence_bytes)}."
         )
+    if source_name == "M031BSP_TestSample_SBOM_spdx.json":
+        document["creationInfo"]["comment"] += (
+            " Seven runtime archive packages and their static-link edges are omitted "
+            "to match the source CycloneDX scope; this does not assert that the "
+            "links are absent. See Document/SBOM/evidence/fmc-iap-runtime-links.json."
+        )
     document["documentNamespace"] = "https://spdx.org/spdxdocs/m031bsp-directory-" + str(
         uuid.uuid5(uuid.NAMESPACE_URL, json.dumps(
             document, sort_keys=True, ensure_ascii=False, separators=(",", ":")
         ))
     )
     return document
+
+
+def finalize_candidate(document, cyclone_bytes, source_name):
+    cyclone = json.loads(cyclone_bytes)
+    if sha256(cyclone_bytes) not in document["creationInfo"]["comment"]:
+        raise ValueError(f"Candidate does not identify source CycloneDX: {source_name}")
+    changed = conclusions.apply_conclusions(document, cyclone)
+    scope = "Product" if source_name == PAIRS[0][0] else "TestSample"
+    packages = conclusions.apply_component_package_conclusions(
+        document, cyclone, ROOT, scope
+    )
+    if scope == "Product":
+        cmsis_changed = conclusions.apply_cmsis_package_conclusion(
+            document, cyclone,
+            (ROOT / "Library/CMSIS/Core/Include/cmsis_version.h").read_bytes(),
+        )
+        if changed != {"packages": [], "files": []} or not cmsis_changed:
+            raise ValueError("Unexpected Product conclusion mapping")
+        cmsis = conclusions.compact_cmsis_directory(
+            document,
+            (ROOT / "Document/SBOM/evidence/cmsis-documentation-license-evidence.json").read_bytes(),
+        )
+        if (cmsis["removedFileCount"], cmsis["removedRelationshipCount"],
+                cmsis["jqueryFileCount"]) != (2188, 2188, 13):
+            raise ValueError(f"Unexpected CMSIS compacting results: {cmsis}")
+        device = conclusions.compact_directory_package(
+            document, "M031 Device", "Library/Device", 44
+        )
+        if device != {"removedFileCount": 44, "removedRelationshipCount": 44}:
+            raise ValueError(f"Unexpected Device compacting results: {device}")
+        if packages != ["MCU Driver", "M031 Device"]:
+            raise ValueError(f"Unexpected Product package conclusions: {packages}")
+    else:
+        if len(changed["packages"]) != 16 or len(changed["files"]) != 15:
+            raise ValueError("Unexpected Test Sample exact file-component mapping counts")
+        fmc = conclusions.apply_ws_fmc_bin_conclusions(document, cyclone, ROOT)
+        if packages != ["MCU Test Sample", "M031 SampleCode", "FreeRTOS"] or len(fmc) != 8:
+            raise ValueError(f"Unexpected Test Sample package or FMC conclusions: {packages}, {fmc}")
+        samplecode = conclusions.compact_samplecode_directory(document)
+        if samplecode != {
+            "defaultFilesRemoved": 4764,
+            "pdfFilesRemoved": 2,
+            "exceptionFilesRetained": 42,
+            "containsRemoved": 4808,
+        }:
+            raise ValueError(f"Unexpected SampleCode compacting results: {samplecode}")
+        vcom = conclusions.aggregate_vcom_files(document, cyclone, ROOT)
+        if vcom != {"vcomFilesRemoved": 10, "relationshipsRemoved": 10}:
+            raise ValueError(f"Unexpected VCOM aggregation results: {vcom}")
+        freertos = conclusions.apply_freertos_sample_notices(document, ROOT)
+        if freertos != {"legacyConcluded": 2, "mitVariantConcluded": 1}:
+            raise ValueError(f"Unexpected FreeRTOS sample notices: {freertos}")
+        iso = conclusions.aggregate_sample_iso(document, ROOT)
+        if iso != {"isoFilesRemoved": 1, "relationshipsRemoved": 1}:
+            raise ValueError(f"Unexpected ISO aggregation results: {iso}")
+    return document
+
+
+def check_candidate_manifest(entry, target_name, candidate_bytes, signature_bytes):
+    expected = {
+        "fileName": target_name,
+        "sha256": sha256(candidate_bytes),
+        "signature": target_name + ".sig",
+        "signatureSha256": sha256(signature_bytes),
+    }
+    if entry != expected:
+        raise ValueError(f"Directory candidate manifest entry is stale: {target_name}")
 
 
 def main():
@@ -297,6 +409,15 @@ def main():
     try:
         if args.check and args.replace_expected_sha256:
             parser.error("--check cannot be combined with --replace-expected-sha256")
+        if args.check:
+            manifest = json.loads((ROOT / "M031BSP_SBOM_Manifest.json").read_bytes())
+            candidate_manifest = manifest["spdxDirectoryCandidates"]
+            entries = candidate_manifest["artifacts"]
+            if len(entries) != len(PAIRS):
+                raise ValueError("Unexpected directory candidate manifest entries")
+            public_key = ROOT / candidate_manifest["publicKey"]
+            if sha256(public_key.read_bytes()) != candidate_manifest["publicKeySha256"]:
+                raise ValueError("Directory candidate public key hash mismatch")
         if args.replace_expected_sha256:
             for (_, target_name, _), expected in zip(PAIRS, args.replace_expected_sha256):
                 if sha256((ROOT / target_name).read_bytes()) != expected.lower():
@@ -310,23 +431,28 @@ def main():
             if any(path == "Library/CMSIS" for _, path in directories):
                 cmsis_evidence = (ROOT / "Document/SBOM/evidence/"
                                   "cmsis-documentation-license-evidence.json").read_bytes()
+            cyclone_bytes = cyclone_path.read_bytes()
             result = build(source_path.read_bytes(), source_name, directories,
-                           cyclone_path.read_bytes(), evidence_path.read_bytes(), cmsis_evidence)
+                           cyclone_bytes, evidence_path.read_bytes(), cmsis_evidence)
+            result = finalize_candidate(result, cyclone_bytes, source_name)
             if args.check:
                 if not target_path.exists():
                     raise ValueError(f"Missing directory candidate: {target_name}")
-                existing = json.loads(target_path.read_text(encoding="utf-8"))
-                if existing != result:
+                candidate_bytes = target_path.read_bytes()
+                if candidate_bytes != conclusions.canonical_json(result):
                     raise ValueError(f"Directory candidate is stale: {target_name}")
+                matches = [entry for entry in entries if entry["fileName"] == target_name]
+                if len(matches) != 1:
+                    raise ValueError(f"Missing or duplicate manifest entry: {target_name}")
+                check_candidate_manifest(
+                    matches[0], target_name, candidate_bytes,
+                    (ROOT / (target_name + ".sig")).read_bytes(),
+                )
                 print(f"{target_name}: consistent")
             else:
                 if target_path.exists() and not args.replace_expected_sha256:
                     raise FileExistsError(f"Refusing to overwrite {target_name}")
-                target_path.write_text(
-                    json.dumps(result, indent=2, ensure_ascii=False) + "\n",
-                    encoding="utf-8",
-                    newline="\n",
-                )
+                target_path.write_bytes(conclusions.canonical_json(result))
                 print(f"{target_name}: created")
     except (OSError, ValueError, KeyError, TypeError) as exc:
         print(f"SPDX directory candidate failed: {exc}", file=sys.stderr)

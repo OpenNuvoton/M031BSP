@@ -8,6 +8,35 @@ import generate_spdx_directory_candidates as generator
 
 
 class SpdxDirectoryCandidateTest(unittest.TestCase):
+    def test_runtime_scope_removes_only_expected_packages_and_edges(self):
+        source = json.loads((generator.ROOT / "M031BSP_TestSample_SBOM_spdx.json").read_bytes())
+        cyclone = (generator.ROOT / "M031BSP_TestSample_SBOM_cdx.json").read_bytes()
+        original = json.loads(json.dumps(source))
+        generator.remove_runtime_packages(source, cyclone)
+        self.assertEqual(source["packages"], [
+            p for p in original["packages"] if p["SPDXID"] not in generator.RUNTIME_IDS])
+        self.assertEqual(source["relationships"], [
+            r for r in original["relationships"]
+            if r["relatedSpdxElement"] not in generator.RUNTIME_IDS])
+        self.assertEqual(len(original["packages"]) - len(source["packages"]), 7)
+        self.assertEqual(len(original["relationships"]) - len(source["relationships"]), 20)
+        unexpected = json.loads(json.dumps(original))
+        unexpected["relationships"].append({
+            "spdxElementId": next(iter(generator.RUNTIME_IDS)),
+            "relationshipType": "DEPENDS_ON", "relatedSpdxElement": "SPDXRef-DOCUMENT"})
+        with self.assertRaisesRegex(ValueError, "Unexpected relationship"):
+            generator.remove_runtime_packages(unexpected, cyclone)
+        altered_cdx = json.loads(cyclone)
+        altered_cdx["components"].append({"name": "Arm GNU libgcc.a"})
+        with self.assertRaisesRegex(ValueError, "exists in source CycloneDX"):
+            generator.remove_runtime_packages(
+                json.loads(json.dumps(original)), json.dumps(altered_cdx).encode())
+        missing = json.loads(json.dumps(original))
+        missing["packages"] = [p for p in missing["packages"]
+                               if p["SPDXID"] != "SPDXRef-FMC-IAP-Runtime-gnu-libgcc"]
+        with self.assertRaisesRegex(ValueError, "exactly seven"):
+            generator.remove_runtime_packages(missing, cyclone)
+
     def test_build_preserves_virtual_root_packages_and_adds_directory_files(self):
         source = {
             "spdxVersion": "SPDX-2.3",
@@ -117,6 +146,25 @@ class SpdxDirectoryCandidateTest(unittest.TestCase):
             else:
                 self.assertFalse(next(item for item in result["packages"]
                                       if item["name"] == "MCU Test Sample")["filesAnalyzed"])
+            final = generator.finalize_candidate(result, cyclone_bytes, source_name)
+            self.assertEqual(
+                generator.conclusions.canonical_json(final),
+                (generator.ROOT / target_name).read_bytes(),
+            )
+
+    def test_candidate_manifest_rejects_changed_signed_bytes(self):
+        candidate, signature = b"candidate", b"signature"
+        entry = {
+            "fileName": "candidate.json",
+            "sha256": generator.sha256(candidate),
+            "signature": "candidate.json.sig",
+            "signatureSha256": generator.sha256(signature),
+        }
+        generator.check_candidate_manifest(entry, "candidate.json", candidate, signature)
+        with self.assertRaisesRegex(ValueError, "manifest entry is stale"):
+            generator.check_candidate_manifest(entry, "candidate.json", b"changed", signature)
+        with self.assertRaisesRegex(ValueError, "manifest entry is stale"):
+            generator.check_candidate_manifest(entry, "candidate.json", candidate, b"changed")
 
     def test_file_licenses_use_verified_exceptions_and_preserve_existing(self):
         digest = hashlib.sha256(b"binary\0").hexdigest()
