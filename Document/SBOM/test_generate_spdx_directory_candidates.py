@@ -147,6 +147,28 @@ class SpdxDirectoryCandidateTest(unittest.TestCase):
                 self.assertFalse(next(item for item in result["packages"]
                                       if item["name"] == "MCU Test Sample")["filesAnalyzed"])
             final = generator.finalize_candidate(result, cyclone_bytes, source_name)
+            if source_name == generator.PAIRS[1][0]:
+                final_files = {
+                    item["fileName"].removeprefix("./"): item
+                    for item in final["files"]
+                }
+                inf = final_files["SampleCode/ISP/ISP_DFU/WindowsDriver/Nu_DFU.inf"]
+                self.assertEqual(inf["licenseConcluded"], "NOASSERTION")
+                self.assertEqual(
+                    inf["licenseInfoInFiles"],
+                    ["LicenseRef-libusbK-GNU-LGPL-version-unspecified"],
+                )
+                self.assertIn("unresolved", inf["licenseComments"])
+                for architecture in ("X64", "X86"):
+                    path = ("SampleCode/StdDriver/USBD_Printer_And_HID_Transfer/"
+                            f"Windows driver/NUVPOS58_{architecture}.exe")
+                    package = next(
+                        item for item in final["packages"]
+                        if item.get("packageFileName") == path
+                    )
+                    self.assertEqual(package["licenseConcluded"], "NOASSERTION")
+                    self.assertIn("not a complete license conclusion", package["licenseComments"])
+                    self.assertEqual(final_files[path]["licenseConcluded"], "NOASSERTION")
             self.assertEqual(
                 generator.conclusions.canonical_json(final),
                 (generator.ROOT / target_name).read_bytes(),

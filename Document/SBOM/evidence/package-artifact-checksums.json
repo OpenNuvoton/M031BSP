@@ -1,0 +1,44 @@
+{
+  "schema": "m031-package-artifact-checksums-v1",
+  "artifacts": [
+    {
+      "packageName": "CMSIS",
+      "version": "6.1.0",
+      "downloadLocation": "https://www.keil.com/pack/ARM.CMSIS.6.1.0.pack",
+      "artifactFileName": "ARM.CMSIS.6.1.0.pack",
+      "checksumAlgorithm": "SHA256",
+      "checksumValue": "dc17a0fb64d02d71319790bf566badad784cc5bcf60ed05644259dc6a832693a",
+      "identityEvidence": "The package PDSC identifies name CMSIS, vendor ARM, and release 6.1.0.",
+      "checksumScope": "SHA-256 of the downloaded ARM.CMSIS.6.1.0.pack archive only; not a digest of the BSP Library/CMSIS directory."
+    },
+    {
+      "packageName": "jQuery",
+      "version": "3.6.0",
+      "downloadLocation": "https://github.com/jquery/jquery/archive/refs/tags/3.6.0.zip",
+      "artifactFileName": "jquery-3.6.0.zip",
+      "checksumAlgorithm": "SHA256",
+      "checksumValue": "f1becef97ed6d96493d42f4dda5c0cce2b04126e4ac3ea1044cb274b1b8bd26a",
+      "identityEvidence": "The archive's package.json identifies package jquery version 3.6.0 with MIT license.",
+      "checksumScope": "SHA-256 of the upstream GitHub 3.6.0 source archive only; not a digest of a BSP directory."
+    }
+  ],
+  "notApplied": [
+    {
+      "packageName": "FreeRTOS",
+      "version": "10.4.3",
+      "artifactUrl": "https://github.com/FreeRTOS/FreeRTOS/archive/refs/tags/202012.00.zip",
+      "artifactSha256": "5d153775bc9456dac7cb1d3c6035930dda5df3913e6d29852fd87232e64d6e0b",
+      "reason": "The upstream archive is not an exact match for the SPDX package scope ThirdParty/FreeRTOS: only 5 of 87 compared paths were byte-identical, while 82 differed. Its checksum is therefore not assigned to the BSP vendor tree."
+    },
+    {
+      "packageNames": [
+        "MCU Driver",
+        "MCU Test Sample",
+        "M031 Device",
+        "M031 StdDriver",
+        "M031 SampleCode"
+      ],
+      "reason": "No independently verifiable package archive for these virtual-root or directory-scoped components was established. Repository directory inventory digests are not package artifact checksums and are not used."
+    }
+  ]
+}

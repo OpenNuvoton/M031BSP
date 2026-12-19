@@ -1,5 +1,65 @@
 # M031 BSP SBOM scope and release readiness
 
+The source identity and signed CycloneDX snapshots described below are
+historical. A separate internal-test review set uses BSP input commit
+`be9f9d339547866b3958f680a7b61a76cce7657f`
+(`V3.07.000-100-gbe9f9d33`); that input commit is not the eventual SBOM
+generation or release commit. The set is produced by
+`generate_aligned_delivery.py --output-dir <new-directory>` and indexed by
+`alignedInternalTestCandidates` in `M031BSP_SBOM_Manifest.json`. Check the
+repository copies with
+`python Document/SBOM/generate_aligned_delivery.py --check --output-dir .`.
+`--update --output-dir .` refreshes unsigned JSON candidates only; after
+using it, regenerate and verify signatures and update the manifest before
+considering the set consistent.
+It does not replace the historical files or assert release approval. The
+manifest itself is unsigned; the CycloneDX signatures and detached SPDX
+signatures use the existing internal-test key only. Generation writes
+unsigned candidates; `--check` compares content and indexed hashes but does
+not perform cryptographic signature verification. Verify both CycloneDX
+signatures and detached SPDX signatures separately with the listed public
+key.
+
+Giga `sbom-checker` v1.0.0 strict validation of the aligned SPDX candidates
+reports 3 errors and 0 warnings for each scope. Adding the source-backed
+Nuvoton organization creator and verified upstream CMSIS 6.1.0 and jQuery
+3.6.0 archive checksums removed the creator warning and those two package
+errors. The remaining errors are missing package checksums for `MCU Driver`,
+`M031 Device`, and `M031 StdDriver` in Product, and `MCU Test Sample`,
+`M031 SampleCode`, and `FreeRTOS` in TestSample. No verified package archive
+was established for those exact virtual or directory-scoped components.
+Directory inventory hashes are not substituted for package artifact
+checksums. The FreeRTOS upstream archive comparison is recorded as not
+applicable in `Document/SBOM/evidence/package-artifact-checksums.json`.
+Reports and checksum evidence are indexed in the manifest; report target
+paths are normalized to BOM basenames. These candidates remain
+checker-failed and are not release-approved.
+
+Local NTIA Conformance Checker 6.1.0 reported the Product SPDX candidate
+nonconformant and TestSample conformant to its 2021 NTIA profile; both were
+nonconformant to its FSCT3-min and BSI profiles. These profile results are
+not SPDX schema errors. The aligned candidates have not been tested or
+approved by WS, and the internal-test public key's owner has not been
+independently verified.
+
+The aligned candidates record the eight FMC BIN conclusions as Apache-2.0
+per the user's report of WS's instruction. For `Nu_DFU.inf`, they retain the
+header notice as `LicenseRef-libusbK-GNU-LGPL-version-unspecified` evidence
+and conclude `LGPL-2.1-or-later` at the user's direction, adopting the
+M2354BSP TestSample CycloneDX record for the same SHA-256. The M2354 SBOM's
+referenced evidence file was not found in its cited commit, so the version
+basis and applicable terms are not independently verified. The M2354 INF
+Git blob is UTF-8 and has a different hash from the M031 UTF-16 file, though
+their decoded text is identical. The two NUVPOS58 installer agreements
+remain declared, not concluded.
+
+Aligned directory hashes use SHA-256 over each sorted repository-relative
+UTF-8 path, NUL, the checked-out file bytes, and NUL. These are directory
+inventory digests, not checksums of a distributed archive. Checkout
+line-ending conversion affects byte-level hashes; a separate clean checkout
+with the same checkout configuration reproduced the review set. Final
+delivery-file checksums require the actual delivery files.
+
 - SBOM sync base: `14039966eeb207be101a34d1de4942fc09864af3`
 - Formal source: `4dc3d5af62330f8a4366d2392c3b2f773200b3ab` (`V3.07.000-71-g4dc3d5af`)
 - Release state: **blocked**
@@ -73,7 +133,7 @@ The three Microsoft co-installer packages declare and conclude the CycloneDX `Li
 
 The user stated that the x86 DLL in the `amd64` directory is not a problem and has been validated in practice. This is the user's reported result, not an independently performed test; the test environment was not provided. `Nu_DFU.inf` points its amd64 source entry to that directory and has a generic `.NT.CoInstallers` section, but no separate `.NTAMD64.CoInstallers` section. The selected installation path and any resulting runtime impact have not been independently tested; no failure is asserted and the DLL has not been replaced.
 
-The `Nu_DFU.inf` file itself contains the notice `; Copyright (c) 2011-2012 libusbK (GNU LGPL)`. SPDX `licenseInfoInFiles` records it as `LicenseRef-libusbK-GNU-LGPL-version-unspecified` with the exact notice as extracted text. The same notice appears in the upstream [libwdi 1.3.0 / Zadig 2.3 template](https://github.com/pbatard/libwdi/blob/v1.3.0/libwdi/libusbk.inf.in). Neither notice specifies an LGPL version; this is not a license conclusion, and the Microsoft candidate remains unresolved. It does not establish licensing for the CAT, co-installers or other package files.
+The `Nu_DFU.inf` file itself contains the notice `; Copyright (c) 2011-2012 libusbK (GNU LGPL)`. SPDX `licenseInfoInFiles` records it as `LicenseRef-libusbK-GNU-LGPL-version-unspecified` with the exact notice as extracted text. The same notice appears in the upstream [libwdi 1.3.0 / Zadig 2.3 template](https://github.com/pbatard/libwdi/blob/v1.3.0/libwdi/libusbk.inf.in); neither notice specifies an LGPL version. The aligned candidate's `LGPL-2.1-or-later` conclusion is explicitly adopted from the same-hash M2354 SBOM record at commit `6fa7006571493f6ed58cf8048e055902cdbdac57`, not inferred from the header. Its referenced evidence ID `windowsdriver-nu-dfu-inf.md-deae0defba8d8bf6fc3323953dca65edf951b79e17b2564a640be8b4fea91754` was not found in that commit tree, so the basis is not independently verified. The M2354 Git blob is UTF-8, SHA-256 `00d4a0a5cbaa3237052b50c5feeb398506b83f72d6ad53d6adf8420544dcfc96`; its decoded lines match the M031 UTF-16 file (SHA-256 `b432a5cc7275d15d3fd05050642b6184fff94a8b9140ccc80ca15aa375cdd869`). This decision applies only to the INF and not the CAT, co-installers, or other package files.
 
 The five HID LIB paths are no longer individual SBOM components; their unresolved, exact-path and hash-bound records are associated with the relevant HID tool component in the evidence database. Their `componentRef` identifies the former individual component; `sbomAggregateRef` identifies the associated tool. The association does not establish that the tool executable contains each library or that the executable's Apache-2.0 claim applies to the libraries. Microsoft SDK provenance and redistribution terms remain unconfirmed, and `LIC-02` remains blocking.
 
@@ -104,6 +164,15 @@ exception by an apostrophe, so this is not a strict text match or legal
 approval; `licenseInfoInFiles` remains `NOASSERTION`. Each File comment records
 the evidence and limitation. The V10.0.0 sample `main.c` retains its separate
 MIT-style LicenseRef.
+
+The standalone SPDX directory candidate preserves `NOASSERTION` for
+`Nu_DFU.inf` and its file-notice evidence. The separate aligned Product and
+TestSample pair adopts the M2354 same-hash `LGPL-2.1-or-later` conclusion
+for this INF only; the manifest and SPDX comment record that the cited
+evidence file was not found and the basis remains independently unverified.
+The original signed CycloneDX snapshot retains its historical Microsoft
+candidate label unchanged. The two NUVPOS58 X64/X86 installers retain
+`NOASSERTION` conclusions and declared-license comments.
 
 Run `python Document/SBOM/generate_spdx_directory_candidates.py --check` in a
 clean checkout to verify exact reproducibility and manifest hashes of both

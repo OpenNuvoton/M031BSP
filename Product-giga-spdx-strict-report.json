@@ -1,0 +1,39 @@
+{
+  "tool": "sbom-checker",
+  "version": "1.0.0",
+  "copyright": "Copyright (c) 2026 Giga Computing Technology",
+  "timestamp": "2026-12-18T13:54:14.9524106Z",
+  "target_file": "M031BSP_Product_SBOM_spdx_aligned_candidate.json",
+  "bom_format": "SPDX JSON SPDX-2.3",
+  "compliance_status": "FAILED",
+  "summary": {
+    "total_errors": 3,
+    "total_warnings": 0
+  },
+  "failures": [
+    {
+      "component": "MCU Driver",
+      "version": "V3.07.000-100-gbe9f9d33",
+      "severity": "ERROR",
+      "field": "package.checksums",
+      "message": "Missing SHA-256 or SHA-512 integrity verification cryptographic hash."
+    },
+    {
+      "component": "M031 Device",
+      "version": "V3.07.000-100-gbe9f9d33",
+      "severity": "ERROR",
+      "field": "package.checksums",
+      "message": "Missing SHA-256 or SHA-512 integrity verification cryptographic hash."
+    },
+    {
+      "component": "M031 StdDriver",
+      "version": "V3.07.000-100-gbe9f9d33",
+      "severity": "ERROR",
+      "field": "package.checksums",
+      "message": "Missing SHA-256 or SHA-512 integrity verification cryptographic hash."
+    }
+  ],
+  "warnings": [],
+  "supplier_name": "Nuvoton Technology Corp.",
+  "bom_created_date": "2026-12-18T11:22:08Z"
+}

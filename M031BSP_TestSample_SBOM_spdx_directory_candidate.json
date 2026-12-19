@@ -3,7 +3,7 @@
   "dataLicense": "CC0-1.0",
   "SPDXID": "SPDXRef-DOCUMENT",
   "name": "MCU Test Sample (SPDX conversion candidate)",
-  "documentNamespace": "https://spdx.org/spdxdocs/m031bsp-sample-iso-component-scope-7c72a2c4-b905-525b-b8e5-8c8b64f62fff",
+  "documentNamespace": "https://spdx.org/spdxdocs/m031bsp-sample-iso-component-scope-ea1ef1b9-8a6a-5569-b666-32e92031fb69",
   "creationInfo": {
     "created": "2026-12-15T07:13:41Z",
     "creators": [
@@ -588,7 +588,7 @@
       "name": "NUVPOS58",
       "downloadLocation": "git+https://github.com/OpenNuvoton/M031BSP.git@4863e57ba6b9339fb8dc10eb21bcd91c29b121ad#SampleCode/StdDriver/USBD_Printer_And_HID_Transfer/Windows%20driver/NUVPOS58_X64.exe",
       "filesAnalyzed": false,
-      "licenseConcluded": "LicenseRef-Nuvoton-Software-License-Agreement",
+      "licenseConcluded": "NOASSERTION",
       "licenseDeclared": "LicenseRef-Nuvoton-Software-License-Agreement",
       "copyrightText": "NOASSERTION",
       "comment": "Original CycloneDX component (JSON): {\"bom-ref\":\"artifact:ce0ed66a5db0a0c061fd92975939f48e93affad15f3f6e806d44b3e82078b3db:0834cff93a752b20\",\"cpe\":\"cpe:2.3:a:NUVPOS58:NUVPOS58:1.01:*:*:*:*:*:*:*\",\"evidence\":{\"occurrences\":[{\"location\":\"SampleCode/StdDriver/USBD_Printer_And_HID_Transfer/Windows driver/NUVPOS58_X64.exe\"}]},\"hashes\":[{\"alg\":\"SHA-256\",\"content\":\"ce0ed66a5db0a0c061fd92975939f48e93affad15f3f6e806d44b3e82078b3db\"}],\"licenses\":[{\"expression\":\"LicenseRef-Nuvoton-Software-License-Agreement\"}],\"name\":\"NUVPOS58\",\"properties\":[{\"name\":\"syft:package:foundBy\",\"value\":\"pe-binary-package-cataloger\"},{\"name\":\"syft:package:type\",\"value\":\"binary\"},{\"name\":\"syft:package:metadataType\",\"value\":\"pe-binary\"},{\"name\":\"syft:cpe23\",\"value\":\"cpe:2.3:a:NUVPOS58:NUVPOS:1.01:*:*:*:*:*:*:*\"},{\"name\":\"syft:cpe23\",\"value\":\"cpe:2.3:a:NUVPOS:NUVPOS58:1.01:*:*:*:*:*:*:*\"},{\"name\":\"syft:cpe23\",\"value\":\"cpe:2.3:a:NUVPOS:NUVPOS:1.01:*:*:*:*:*:*:*\"},{\"name\":\"bsp:component-origin\",\"value\":\"first-party\"},{\"name\":\"bsp:license-source\",\"value\":\"manual-binary-license-mapping\"},{\"name\":\"bsp:license-match-method\",\"value\":\"sha256\"},{\"name\":\"bsp:included-in-product-firmware\",\"value\":\"false\"},{\"name\":\"bsp:runtime-dependency\",\"value\":\"false\"},{\"name\":\"bsp:usage\",\"value\":\"host-side Windows printer driver installer\"},{\"name\":\"bsp:version-basis\",\"value\":\"BSP release identity when no PE version is available\"},{\"name\":\"bsp:path\",\"value\":\"SampleCode/StdDriver/USBD_Printer_And_HID_Transfer/Windows driver/NUVPOS58_X64.exe\"},{\"name\":\"bsp:component-granularity\",\"value\":\"file\"},{\"name\":\"bsp:license-status\",\"value\":\"identified-from-formal-hash-bound-evidence\"},{\"name\":\"bsp:license-evidence\",\"value\":\"Document/SBOM/evidence/binary-license-database.json\"},{\"name\":\"bsp:license-evidence-record\",\"value\":\"artifact:ce0ed66a5db0a0c061fd92975939f48e93affad15f3f6e806d44b3e82078b3db:0834cff93a752b20\"},{\"name\":\"bsp:artifact-binding\",\"value\":\"SHA-256: ce0ed66a5db0a0c061fd92975939f48e93affad15f3f6e806d44b3e82078b3db\"},{\"name\":\"bsp:license-evidence-sha256\",\"value\":\"338d1478e7c7d592a2e2e873f0d0663602162e525b7329b45e309c7b18daca8f\"}],\"purl\":\"pkg:generic/nuvoton/m031bsp-binary@V3.07.000-71-g4dc3d5af?file_path=SampleCode%2FStdDriver%2FUSBD_Printer_And_HID_Transfer%2FWindows%20driver%2FNUVPOS58_X64.exe\",\"supplier\":{\"name\":\"Nuvoton Technology Corp.\"},\"type\":\"application\",\"version\":\"1.01\"}",
@@ -613,14 +613,14 @@
           "checksumValue": "ce0ed66a5db0a0c061fd92975939f48e93affad15f3f6e806d44b3e82078b3db"
         }
       ],
-      "licenseComments": "CycloneDX component license matched by exact file path and SHA-256."
+      "licenseComments": "The source CycloneDX records LicenseRef-Nuvoton-Software-License-Agreement. OpenNuvoton M251BSP provides a byte-identical installer beside a Nuvoton agreement matching the extracted text apart from line endings. The forum sample also contains this exact installer. The user reports that the author authorized this installer, without specifying the terms. The user confirmed that the included Microsoft DPInst.exe and unidrv.dll may be redistributed with the installer without an additional notice; this has not been independently verified for those exact files. This is a declared license, not a complete license conclusion."
     },
     {
       "SPDXID": "SPDXRef-0d64562b08fda28d4108c7f8f39896cd1c372fb637c98538195dfbe24303b4fe",
       "name": "NUVPOS58",
       "downloadLocation": "git+https://github.com/OpenNuvoton/M031BSP.git@4863e57ba6b9339fb8dc10eb21bcd91c29b121ad#SampleCode/StdDriver/USBD_Printer_And_HID_Transfer/Windows%20driver/NUVPOS58_X86.exe",
       "filesAnalyzed": false,
-      "licenseConcluded": "LicenseRef-Nuvoton-Software-License-Agreement",
+      "licenseConcluded": "NOASSERTION",
       "licenseDeclared": "LicenseRef-Nuvoton-Software-License-Agreement",
       "copyrightText": "NOASSERTION",
       "comment": "Original CycloneDX component (JSON): {\"bom-ref\":\"artifact:76e4d01dbf17ca7525e3a9156bd7e6274c5db0fff88a25943c25c8d2bdd38d92:79d73c1470b69b8d\",\"cpe\":\"cpe:2.3:a:NUVPOS58:NUVPOS58:1.01:*:*:*:*:*:*:*\",\"evidence\":{\"occurrences\":[{\"location\":\"SampleCode/StdDriver/USBD_Printer_And_HID_Transfer/Windows driver/NUVPOS58_X86.exe\"}]},\"hashes\":[{\"alg\":\"SHA-256\",\"content\":\"76e4d01dbf17ca7525e3a9156bd7e6274c5db0fff88a25943c25c8d2bdd38d92\"}],\"licenses\":[{\"expression\":\"LicenseRef-Nuvoton-Software-License-Agreement\"}],\"name\":\"NUVPOS58\",\"properties\":[{\"name\":\"syft:package:foundBy\",\"value\":\"pe-binary-package-cataloger\"},{\"name\":\"syft:package:type\",\"value\":\"binary\"},{\"name\":\"syft:package:metadataType\",\"value\":\"pe-binary\"},{\"name\":\"syft:cpe23\",\"value\":\"cpe:2.3:a:NUVPOS58:NUVPOS:1.01:*:*:*:*:*:*:*\"},{\"name\":\"syft:cpe23\",\"value\":\"cpe:2.3:a:NUVPOS:NUVPOS58:1.01:*:*:*:*:*:*:*\"},{\"name\":\"syft:cpe23\",\"value\":\"cpe:2.3:a:NUVPOS:NUVPOS:1.01:*:*:*:*:*:*:*\"},{\"name\":\"bsp:component-origin\",\"value\":\"first-party\"},{\"name\":\"bsp:license-source\",\"value\":\"manual-binary-license-mapping\"},{\"name\":\"bsp:license-match-method\",\"value\":\"sha256\"},{\"name\":\"bsp:included-in-product-firmware\",\"value\":\"false\"},{\"name\":\"bsp:runtime-dependency\",\"value\":\"false\"},{\"name\":\"bsp:usage\",\"value\":\"host-side Windows printer driver installer\"},{\"name\":\"bsp:version-basis\",\"value\":\"BSP release identity when no PE version is available\"},{\"name\":\"bsp:path\",\"value\":\"SampleCode/StdDriver/USBD_Printer_And_HID_Transfer/Windows driver/NUVPOS58_X86.exe\"},{\"name\":\"bsp:component-granularity\",\"value\":\"file\"},{\"name\":\"bsp:license-status\",\"value\":\"identified-from-formal-hash-bound-evidence\"},{\"name\":\"bsp:license-evidence\",\"value\":\"Document/SBOM/evidence/binary-license-database.json\"},{\"name\":\"bsp:license-evidence-record\",\"value\":\"artifact:76e4d01dbf17ca7525e3a9156bd7e6274c5db0fff88a25943c25c8d2bdd38d92:79d73c1470b69b8d\"},{\"name\":\"bsp:artifact-binding\",\"value\":\"SHA-256: 76e4d01dbf17ca7525e3a9156bd7e6274c5db0fff88a25943c25c8d2bdd38d92\"},{\"name\":\"bsp:license-evidence-sha256\",\"value\":\"338d1478e7c7d592a2e2e873f0d0663602162e525b7329b45e309c7b18daca8f\"}],\"purl\":\"pkg:generic/nuvoton/m031bsp-binary@V3.07.000-71-g4dc3d5af?file_path=SampleCode%2FStdDriver%2FUSBD_Printer_And_HID_Transfer%2FWindows%20driver%2FNUVPOS58_X86.exe\",\"supplier\":{\"name\":\"Nuvoton Technology Corp.\"},\"type\":\"application\",\"version\":\"1.01\"}",
@@ -645,7 +645,7 @@
           "checksumValue": "76e4d01dbf17ca7525e3a9156bd7e6274c5db0fff88a25943c25c8d2bdd38d92"
         }
       ],
-      "licenseComments": "CycloneDX component license matched by exact file path and SHA-256."
+      "licenseComments": "The source CycloneDX records LicenseRef-Nuvoton-Software-License-Agreement. OpenNuvoton M251BSP provides a byte-identical installer beside a Nuvoton agreement matching the extracted text apart from line endings. The forum sample also contains this exact installer. The user reports that the author authorized this installer, without specifying the terms. The user confirmed that the included Microsoft DPInst.exe and unidrv.dll may be redistributed with the installer without an additional notice; this has not been independently verified for those exact files. This is a declared license, not a complete license conclusion."
     },
     {
       "SPDXID": "SPDXRef-4c8b494f57fac923e722c39f31e8d444ddd99209a4eaa73b097d4b1c34e9ad1c",
@@ -739,13 +739,13 @@
           "checksumValue": "8b66ddf56ec129f9363b1a3acc4a60bb4a1af336"
         }
       ],
-      "licenseConcluded": "LicenseRef-Microsoft-Software-License-Terms",
+      "licenseConcluded": "NOASSERTION",
       "licenseInfoInFiles": [
         "LicenseRef-libusbK-GNU-LGPL-version-unspecified"
       ],
       "copyrightText": "; Copyright (c) 2011-2012 libusbK (GNU LGPL)",
       "comment": "Original CycloneDX component (JSON): {\"bom-ref\":\"artifact:b432a5cc7275d15d3fd05050642b6184fff94a8b9140ccc80ca15aa375cdd869:fca43fa26cea158d\",\"description\":\"Git-tracked artifact distributed in the M031BSP test-sample scope.\",\"evidence\":{\"occurrences\":[{\"location\":\"SampleCode/ISP/ISP_DFU/WindowsDriver/Nu_DFU.inf\"}]},\"hashes\":[{\"alg\":\"SHA-256\",\"content\":\"b432a5cc7275d15d3fd05050642b6184fff94a8b9140ccc80ca15aa375cdd869\"}],\"licenses\":[{\"expression\":\"LicenseRef-Microsoft-Software-License-Terms\"}],\"name\":\"SampleCode/ISP/ISP_DFU/WindowsDriver/Nu_DFU.inf\",\"properties\":[{\"name\":\"bsp:path\",\"value\":\"SampleCode/ISP/ISP_DFU/WindowsDriver/Nu_DFU.inf\"},{\"name\":\"bsp:component-granularity\",\"value\":\"file\"},{\"name\":\"bsp:license-status\",\"value\":\"unresolved\"},{\"name\":\"bsp:license-evidence\",\"value\":\"Document/SBOM/evidence/binary-license-database.json\"},{\"name\":\"bsp:license-evidence-record\",\"value\":\"artifact:b432a5cc7275d15d3fd05050642b6184fff94a8b9140ccc80ca15aa375cdd869:fca43fa26cea158d\"},{\"name\":\"bsp:artifact-binding\",\"value\":\"SHA-256: b432a5cc7275d15d3fd05050642b6184fff94a8b9140ccc80ca15aa375cdd869\"},{\"name\":\"bsp:release-blocker\",\"value\":\"LIC-01\"},{\"name\":\"bsp:license-evidence-sha256\",\"value\":\"338d1478e7c7d592a2e2e873f0d0663602162e525b7329b45e309c7b18daca8f\"},{\"name\":\"bsp:producer-attribution-status\",\"value\":\"pending-review\"},{\"name\":\"bsp:producer-attribution-evidence\",\"value\":\"INF Provider declaration: SampleCode/ISP/ISP_DFU/WindowsDriver/Nu_DFU.inf\"},{\"name\":\"bsp:license-name\",\"value\":\"Microsoft Software License Terms\"}],\"purl\":\"pkg:generic/nuvoton/m031bsp-artifact@V3.07.000-71-g4dc3d5af?file_path=SampleCode%2FISP%2FISP_DFU%2FWindowsDriver%2FNu_DFU.inf\",\"scope\":\"required\",\"supplier\":{\"name\":\"libusbK\"},\"type\":\"file\",\"version\":\"V3.07.000-71-g4dc3d5af\"}",
-      "licenseComments": "CycloneDX component license matched by exact file path and SHA-256."
+      "licenseComments": "The source CycloneDX records the user-requested candidate LicenseRef-Microsoft-Software-License-Terms. Its applicability to this artifact is unresolved; signer and copyright information alone do not establish the license. The SPDX license is not concluded. The INF itself contains a libusbK GNU LGPL notice with no version specified. This observation does not establish a concluded license or apply to other driver package files."
     },
     {
       "SPDXID": "SPDXRef-3fcb0370d4165dba98719617ae94396b1ebeb55fd66b9cec5aabf66076c80ebf",
@@ -1308,11 +1308,11 @@
           "checksumValue": "ce0ed66a5db0a0c061fd92975939f48e93affad15f3f6e806d44b3e82078b3db"
         }
       ],
-      "licenseConcluded": "LicenseRef-Nuvoton-Software-License-Agreement",
+      "licenseConcluded": "NOASSERTION",
       "licenseInfoInFiles": [
         "NOASSERTION"
       ],
-      "licenseComments": "CycloneDX component license matched by exact file path and SHA-256.",
+      "licenseComments": "Source single-file package has no license conclusion.",
       "copyrightText": "NOASSERTION"
     },
     {
@@ -1328,11 +1328,11 @@
           "checksumValue": "76e4d01dbf17ca7525e3a9156bd7e6274c5db0fff88a25943c25c8d2bdd38d92"
         }
       ],
-      "licenseConcluded": "LicenseRef-Nuvoton-Software-License-Agreement",
+      "licenseConcluded": "NOASSERTION",
       "licenseInfoInFiles": [
         "NOASSERTION"
       ],
-      "licenseComments": "CycloneDX component license matched by exact file path and SHA-256.",
+      "licenseComments": "Source single-file package has no license conclusion.",
       "copyrightText": "NOASSERTION"
     },
     {

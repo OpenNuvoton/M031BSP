@@ -364,7 +364,7 @@ def finalize_candidate(document, cyclone_bytes, source_name):
         if packages != ["MCU Driver", "M031 Device"]:
             raise ValueError(f"Unexpected Product package conclusions: {packages}")
     else:
-        if len(changed["packages"]) != 16 or len(changed["files"]) != 15:
+        if len(changed["packages"]) != 14 or len(changed["files"]) != 12:
             raise ValueError("Unexpected Test Sample exact file-component mapping counts")
         fmc = conclusions.apply_ws_fmc_bin_conclusions(document, cyclone, ROOT)
         if packages != ["MCU Test Sample", "M031 SampleCode", "FreeRTOS"] or len(fmc) != 8:

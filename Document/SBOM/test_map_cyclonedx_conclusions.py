@@ -190,6 +190,32 @@ class CycloneDXConclusionMappingTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "SHA-256 mismatch"):
             apply_conclusions(document, self.cyclonedx)
 
+    def test_unresolved_candidate_does_not_replace_noassertion(self):
+        self.cyclonedx["components"][0]["properties"].append({
+            "name": "bsp:license-status", "value": "unresolved",
+        })
+        self.document["files"][0]["licenseComments"] = "Unresolved candidate."
+        changed = apply_conclusions(self.document, self.cyclonedx)
+        self.assertEqual(changed, {"packages": [], "files": []})
+        self.assertEqual(self.document["files"][0]["licenseConcluded"], "NOASSERTION")
+        self.assertEqual(self.document["files"][0]["licenseComments"], "Unresolved candidate.")
+
+    def test_explicit_unconcluded_package_protects_file_and_comment(self):
+        self.document["packages"][0]["licenseComments"] = "Declared, not concluded."
+        changed = apply_conclusions(self.document, self.cyclonedx)
+        self.assertEqual(changed, {"packages": [], "files": []})
+        self.assertEqual(self.document["packages"][0]["licenseComments"], "Declared, not concluded.")
+        self.assertEqual(self.document["packages"][0]["licenseConcluded"], "NOASSERTION")
+        self.assertEqual(self.document["files"][0]["licenseConcluded"], "NOASSERTION")
+
+    def test_conflicting_license_status_fails_closed(self):
+        self.cyclonedx["components"][0]["properties"].extend([
+            {"name": "bsp:license-status", "value": "declared"},
+            {"name": "bsp:license-status", "value": "concluded"},
+        ])
+        with self.assertRaisesRegex(ValueError, "Ambiguous CycloneDX license status"):
+            apply_conclusions(self.document, self.cyclonedx)
+
     def test_samplecode_compaction_preserves_special_files_and_scope(self):
         document = samplecode_inventory()
         original_special = copy.deepcopy(document["files"][4764:4806])

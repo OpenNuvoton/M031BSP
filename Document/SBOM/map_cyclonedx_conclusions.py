@@ -663,6 +663,11 @@ def _apply_one(item, path, checksums, components, extracted_license_ids):
         return False
 
     component = matches[0]
+    statuses = _properties(component).get("bsp:license-status", [])
+    if len(statuses) > 1:
+        raise ValueError(f"Ambiguous CycloneDX license status for {path}")
+    if "unresolved" in statuses:
+        return False
     license_value = _license(component, extracted_license_ids)
     if license_value is None:
         return False
@@ -683,6 +688,13 @@ def _apply_one(item, path, checksums, components, extracted_license_ids):
 
 def apply_conclusions(document, cyclonedx):
     components = _components_by_file_path(cyclonedx)
+    explicitly_unconcluded = {
+        package["packageFileName"].removeprefix("./")
+        for package in document.get("packages", [])
+        if package.get("packageFileName")
+        and package.get("licenseConcluded") == "NOASSERTION"
+        and package.get("licenseComments")
+    }
     extracted_license_ids = {
         item["licenseId"]
         for item in document.get("hasExtractedLicensingInfos", [])
@@ -694,6 +706,8 @@ def apply_conclusions(document, cyclonedx):
         if not path:
             continue
         path = path.removeprefix("./")
+        if path in explicitly_unconcluded:
+            continue
         if _apply_one(
             package, path, package.get("checksums", []), components, extracted_license_ids
         ):
@@ -701,6 +715,8 @@ def apply_conclusions(document, cyclonedx):
 
     for file_entry in document.get("files", []):
         path = file_entry["fileName"].removeprefix("./")
+        if path in explicitly_unconcluded:
+            continue
         if _apply_one(
             file_entry, path, file_entry.get("checksums", []), components, extracted_license_ids
         ):

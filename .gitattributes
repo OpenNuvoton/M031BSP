@@ -24,6 +24,7 @@
 *.json text eol=lf
 # Detached signatures are hash-indexed and must retain their exact bytes.
 M031BSP_*_SBOM_spdx_directory_candidate.json.sig -text
+M031BSP_*_SBOM_spdx_aligned_candidate.json.sig -text
 *.yaml text eol=lf
 *.yml text eol=lf
 *.md text eol=lf

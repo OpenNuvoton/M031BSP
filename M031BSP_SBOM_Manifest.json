@@ -4,6 +4,7 @@
   "serialNumber": "urn:uuid:76e1f39e-9a1d-4b3b-91d8-6e03f4c8e07b",
   "createdAt": "2026-12-14T06:26:32Z",
   "bsp": {
+    "scope": "Historical source identity for the original signed CycloneDX snapshots, not the current aligned internal-test candidates. See alignedInternalTestCandidates for their input snapshot.",
     "name": "M031BSP",
     "version": "V3.07.000-71-g4dc3d5af",
     "releaseIdentifierSource": "git describe --tags --always --long --abbrev=8 --dirty",
@@ -271,6 +272,7 @@
   "spdxDirectoryCandidates": {
     "specVersion": "SPDX-2.3",
     "status": "internal-test-only-not-release-approved",
+    "description": "Intermediate SPDX inputs for the aligned internal-test candidates; these are not the current paired CycloneDX/SPDX set.",
     "regenerationCheck": "python Document/SBOM/generate_spdx_directory_candidates.py --check",
     "signatureFormat": "Base64-encoded DER ECDSA P-256 SHA-256 over exact JSON bytes",
     "publicKey": "Document/SBOM/m031bsp-internal-test-public.pem",
@@ -284,11 +286,141 @@
       },
       {
         "fileName": "M031BSP_TestSample_SBOM_spdx_directory_candidate.json",
-        "sha256": "898c1789d81644c857d21d9dfb50a42462c81b1ff6d05d3729d11c197aab472b",
+        "sha256": "2d2f12ed291f4d9242f82c3d28240e6c1cb59f1b0207219fd06103a6c7e0bc24",
         "signature": "M031BSP_TestSample_SBOM_spdx_directory_candidate.json.sig",
-        "signatureSha256": "535c9f2a18c2fd7ec4e10a9eaf90211aafff8d0f1cfc6eef4461e1f5e4e3576b"
+        "signatureSha256": "3b763f5b95e7896dba03c2af8ff1317e8f568988a6cbfc95b1475ed2976196bd"
       }
     ]
+  },
+  "alignedInternalTestCandidates": {
+    "status": "internal-test-only-not-release-approved",
+    "description": "Current aligned Product and TestSample review candidates. The original signed CycloneDX snapshots and other historical candidates remain unchanged; no release or distribution approval is asserted.",
+    "inputCommit": "be9f9d339547866b3958f680a7b61a76cce7657f",
+    "inputVersion": "V3.07.000-100-gbe9f9d33",
+    "inputIdentity": "BSP input snapshot, not an SBOM generation, release or distribution commit.",
+    "regenerationCheck": "python Document/SBOM/generate_aligned_delivery.py --check --output-dir .",
+    "manifestSignatureStatus": "unsigned",
+    "signatureAlgorithm": "ES256",
+    "keyId": "M031BSP-internal-test",
+    "publicKey": "Document/SBOM/m031bsp-internal-test-public.pem",
+    "publicKeySha256": "5bbe466c739c4bcdfc94de5191ca0554c691966e2735afbb65f7ca49977d4147",
+    "spdxSignatureFormat": "Base64-encoded DER ECDSA P-256 SHA-256 over exact JSON bytes",
+    "limitations": [
+      "The Nu_DFU.inf versioned conclusion is adopted at user direction from the same-hash M2354 SBOM record; its cited evidence file was not found in that commit, so the version basis and applicable terms were not independently verified. The exact file notice remains version-unspecified.",
+      "Checkout bytes include line-ending conversion and can differ from Git blobs. File hashes describe the examined checkout; directory path-and-content inventory hashes are not delivery archive checksums.",
+      "No final BSP delivery file was supplied for checksum verification. This alignment is not a new complete SCA scan.",
+      "The manifest is not signed and the key is for internal testing only; release, distribution and remaining license/security decisions require separate approval.",
+      "Giga sbom-checker v1.0.0 strict validation of aligned SPDX reports 3 errors and 0 warnings per scope. The only remaining failures are missing package checksums for MCU Driver, M031 Device, M031 StdDriver, MCU Test Sample, M031 SampleCode, and FreeRTOS; no corresponding exact package artifact checksum was verified, and directory inventory hashes are not substituted."
+    ],
+    "artifacts": [
+      {
+        "scope": "Product",
+        "cycloneDxSigned": "M031BSP_Product_SBOM_cdx_aligned_internal_test_signed.json",
+        "cycloneDxSignedSha256": "1f9810996a7cc8a7572acb5af0878006d1330edd7009622c4b7c6339cff48ec6",
+        "cycloneDxUnsignedInput": "M031BSP_Product_SBOM_cdx_aligned_candidate.json",
+        "cycloneDxUnsignedInputSha256": "12aaf0036128107bc65e6157b902e18e8718a788fbda63376765a03f9f91f251",
+        "spdx": "M031BSP_Product_SBOM_spdx_aligned_candidate.json",
+        "spdxSha256": "e79bce3e099475d661f2a64c53812beb3cb18dd03afd40ea9daa29fdbc554227",
+        "spdxSignature": "M031BSP_Product_SBOM_spdx_aligned_candidate.json.sig",
+        "spdxSignatureSha256": "c3b821a30d2a1f4cc474831a65d90657d8a3409e95d8a75290e4abd1da94cd15",
+        "sourceCycloneDx": "M031BSP_Product_SBOM_cdx.json",
+        "sourceCycloneDxSha256": "a6526deaf86e15692be4088688f51e756fe6da4321e5475eec07b20f9b7af30a",
+        "sourceSpdx": "M031BSP_Product_SBOM_spdx_directory_candidate.json",
+        "sourceSpdxSha256": "d00a978758f44eb2b5ac10afc5878b6664dc4962b975627734df4f0e64e85f90"
+      },
+      {
+        "scope": "TestSample",
+        "cycloneDxSigned": "M031BSP_TestSample_SBOM_cdx_aligned_internal_test_signed.json",
+        "cycloneDxSignedSha256": "d8da054f3cee323895045e72a0ec17fdfe92c906f57202d22c3720c6b7d7f2e6",
+        "cycloneDxUnsignedInput": "M031BSP_TestSample_SBOM_cdx_aligned_candidate.json",
+        "cycloneDxUnsignedInputSha256": "2bfa713996c619c0ef37c866c3fe66af3e2b3b84725be76b78b2b2ea67fae66f",
+        "spdx": "M031BSP_TestSample_SBOM_spdx_aligned_candidate.json",
+        "spdxSha256": "0105307cac25a9238303c42df96177fe52771f1ef0ea6bd3f488383961f2dcc6",
+        "spdxSignature": "M031BSP_TestSample_SBOM_spdx_aligned_candidate.json.sig",
+        "spdxSignatureSha256": "922f73978d865b3e89b61776df40453c730288024c077568ad3cd696cab959be",
+        "sourceCycloneDx": "M031BSP_TestSample_SBOM_cdx.json",
+        "sourceCycloneDxSha256": "800135cfb7b32e7d1249fcacf75d10d2408a6eb09fc3746d156c9863cb007e8a",
+        "sourceSpdx": "M031BSP_TestSample_SBOM_spdx_directory_candidate.json",
+        "sourceSpdxSha256": "2d2f12ed291f4d9242f82c3d28240e6c1cb59f1b0207219fd06103a6c7e0bc24"
+      }
+    ],
+    "licenseDecision": {
+      "path": "SampleCode/ISP/ISP_DFU/WindowsDriver/Nu_DFU.inf",
+      "sha256": "b432a5cc7275d15d3fd05050642b6184fff94a8b9140ccc80ca15aa375cdd869",
+      "concluded": "LGPL-2.1-or-later",
+      "observedNotice": "; Copyright (c) 2011-2012 libusbK (GNU LGPL)",
+      "licenseInfoInFiles": "LicenseRef-libusbK-GNU-LGPL-version-unspecified",
+      "basis": "User-directed adoption of the M2354BSP TestSample CycloneDX component with the same artifact SHA-256.",
+      "m2354Commit": "6fa7006571493f6ed58cf8048e055902cdbdac57",
+      "m2354Sbom": "m2354bsp_TestSample_SBOM_cdx.json",
+      "m2354SbomSha256": "ae60e71747082a8f352f5da4531bb2b898f8904005e06efd4211489fd2f64609",
+      "m2354InfGitBlobSha256": "00d4a0a5cbaa3237052b50c5feeb398506b83f72d6ad53d6adf8420544dcfc96",
+      "m2354InfEncoding": "UTF-8; decoded 153 lines match M031 UTF-16 INF",
+      "m2354ReferencedEvidenceId": "windowsdriver-nu-dfu-inf.md-deae0defba8d8bf6fc3323953dca65edf951b79e17b2564a640be8b4fea91754",
+      "m2354ReferencedEvidenceFound": false,
+      "qualification": "The INF notice does not specify a version. The cited M2354 evidence file was not found in the cited commit tree; the basis and applicable terms were not independently verified."
+    },
+    "validation": {
+      "tool": "MS00 sbom-validator, strict mode",
+      "ms00Strict": [
+        {
+          "scope": "Product",
+          "fileName": "Product-ms00-strict-report.json",
+          "sha256": "4b53c14eb3cdc34b35fa7f6ad87e003563d7261e1f82436700f4465e08d39c8e",
+          "errors": 0,
+          "warnings": 0,
+          "signatureVerified": true
+        },
+        {
+          "scope": "TestSample",
+          "fileName": "TestSample-ms00-strict-report.json",
+          "sha256": "575a43fb8771e05745d58f8b7fea312015b0c92dbcf3df6e45a4e203d76c20af",
+          "errors": 0,
+          "warnings": 0,
+          "signatureVerified": true
+        }
+      ],
+      "gigaSpdxStrict": [
+        {
+          "scope": "Product",
+          "fileName": "Product-giga-spdx-strict-report.json",
+          "sha256": "fd1f45c028435e9f4a6a81b17a4c144d16db5bbae2feca5c2c85c8615c975201",
+          "errors": 3,
+          "warnings": 0,
+          "status": "FAILED",
+          "tool": "sbom-checker",
+          "toolVersion": "1.0.0",
+          "format": "SPDX JSON SPDX-2.3",
+          "failedPackages": [
+            "MCU Driver",
+            "M031 Device",
+            "M031 StdDriver"
+          ]
+        },
+        {
+          "scope": "TestSample",
+          "fileName": "TestSample-giga-spdx-strict-report.json",
+          "sha256": "23d9c730b7939571e8403ba88c521bcb42aa693a7b9b76a908b163fa30705a36",
+          "errors": 3,
+          "warnings": 0,
+          "status": "FAILED",
+          "tool": "sbom-checker",
+          "toolVersion": "1.0.0",
+          "format": "SPDX JSON SPDX-2.3",
+          "failedPackages": [
+            "MCU Test Sample",
+            "M031 SampleCode",
+            "FreeRTOS"
+          ]
+        }
+      ],
+      "reportTargetPathNormalization": "target_file stores only the BOM basename; findings and summaries are otherwise preserved."
+    },
+    "packageChecksumEvidence": {
+      "fileName": "Document/SBOM/evidence/package-artifact-checksums.json",
+      "sha256": "54b4ed3f6ee554f0e72be60d47b5948ae535cb2d42ecfe37c988988d59451491",
+      "scope": "Only CMSIS 6.1.0 and jQuery 3.6.0 upstream release archives; these are not BSP directory hashes."
+    }
   },
   "scopeRule": {
     "productSbom": "Use as the primary SBOM for product vulnerability assessment and CRA product component transparency.",
@@ -301,6 +433,7 @@
     "Components in the Test Sample SBOM are not considered product firmware/runtime dependencies unless explicitly integrated by the user."
   ],
   "notes": [
+    "Historical-source notes below describe their named snapshots or intermediate candidates; they do not override the alignedInternalTestCandidates section or the user-reported WS direction for the eight FMC BINs.",
     "This manifest is an index for the SBOM package; it is not a merged CycloneDX BOM.",
     "This index describes a BLE-removed derivative of the original Git baseline SBOM; the recorded formal source commit identifies the original source, not a newly verified release.",
     "Producer attribution for previously unresolved components is based on observed INF provider declarations, catalog signers, or same-path same-hash historical SBOM supplier claims; provenance and license decisions remain pending review. These SBOMs are not release approved.",
@@ -313,7 +446,7 @@
     "The Test Sample SPDX adds seven archive-level runtime packages and 20 STATIC_LINK relationships from eight FMC BINs; the unsigned CycloneDX review candidate mirrors them with explicitly static-link properties. Document/SBOM/evidence/fmc-iap-runtime-links.json (SHA-256 fd94baba9242e95f3cf89146e66b74fab80c01aa9a0e5399e79cb7b176f3197e) records map hashes, retained members, source and notice links, and limitations; the map archives are external session artifacts and the IAR maps are subsequent relinks, not original build maps. No build-time archive checksum or whole-archive license is asserted.",
     "Nu_DFU.cat signature verification and published same-hash SBOM comparison are documented in Document/SBOM/evidence/dfu-cat-signature-audit.md (SHA-256 720991986a2b475de14afb9e938b3c98ba99d1ebaa8825d05641bbbadf33b5d0); no Microsoft signer or WHQL-specific signing EKU was observed.",
     "Five HID LIB files are associated with the relevant HID tool components rather than listed individually; their exact paths, hashes and unresolved license evidence remain in the evidence database.",
-    "The original CycloneDX snapshots retain internal-test signatures only; the signing identity is not approved for release. Separate synchronized CycloneDX review candidates and SPDX alternatives are unsigned. Release readiness and license review remain blocked.",
+    "The original signed CycloneDX snapshots remain historical and unchanged. The separate aligned Product and TestSample internal-test candidates are signed with the unapproved internal-test key; their manifest is unsigned. Release readiness and remaining license/security review remain blocked.",
     "The synchronized CycloneDX candidates preserve all original component identities, paths, hashes and dependencies. Package declarations and conclusions are synchronized; where CycloneDX permits only one expression, its native entry is marked concluded and the SPDX declaration is retained as a review property. Original file license expressions remain as historical candidate properties. At the user's direction Nu_DFU.cat concludes the Nuvoton Software License Agreement in SPDX and the unsigned CycloneDX candidate, following the published NUC126 SPDX for the same SHA-256; licenseInfoInFiles remains NOASSERTION. The NUC126 extracted agreement matches the retained text apart from line endings and a final newline. The exact applicable agreement edition and compliance with distribution conditions remain unverified. Evidence: Document/SBOM/evidence/dfu-cat-nuc126-spdx.md (SHA-256 0f44481e7bc953f8761a79f0990c8c67994452da0dcddb45dc4d8e507b34d009). The user's ownership and delivery confirmations remain recorded, and the M031 README's Apache-2.0 default is preserved as context. The actual Nu_DFU.inf LGPL notice is also included as native license evidence. SPDX license conclusions, declarations, file notices and comments are represented as custom review properties with a hash-bound link to the full SPDX evidence; relevant license comments also appear in component descriptions.",
     "Twenty-five SPDX package download locations and fifteen PE version-resource copyright notices are supported by Document/SBOM/evidence/spdx-package-source-locations.json (SHA-256 fb8db44ebcf4ea5f00954950969a5ee6294bfe90bee433f86b587c5c7c82ef74). M031 StdDriver's 48 reviewed files yield path-and-content SHA-256 84701cfd2bc3e8e0e6052abf985d2b5e0faf852e09cf0b8247460b98e2f46ca1; Nu_DFU.inf copyright is transcribed from its header.",
     "The Test Sample SPDX candidate declares the existing CycloneDX license reference for the hash-bound NuvPos58 Driver using a byte-identical M55M1 driver and its accompanying license text; other artifacts do not inherit that declaration solely from the driver. Release and license review remain blocked.",
@@ -321,7 +454,7 @@
     "Test Sample SPDX declares and concludes the Microsoft license reference for three exact co-installer paths using byte-identical files in the Microsoft WDF redistributable package. It also concludes the Nuvoton agreement for NuvPos58_Driver.exe based on the byte-identical M55M1 file and its adjacent agreement; separate third-party terms are not resolved by that conclusion. The two NUVPOS58 installers declare the Nuvoton agreement based on the byte-identical M251BSP files and accompanying agreement, and retain NOASSERTION conclusions. The user reports author authorization and confirms that the Microsoft DPInst and unidrv may be redistributed with the installers without an additional notice; terms for the exact embedded versions remain independently unverified. The two DFU files retain their original CycloneDX Microsoft candidate labels as historical review information; the CAT has a separate Nuvoton conclusion based on the user's direction and the same-hash NUC126 SPDX.",
     "The Test Sample SPDX CAT license comment records the INF catalog reference, the locally verified Nuvoton signature, the user's account of a Zadig-generated DFU INF and CS00 signing, and the user's confirmations of Nuvoton ownership, customer delivery with the BSP or DFU driver, and an applicable license. The NUC126 same-hash SPDX supplies a concluded license and extracted agreement text, as documented in the CAT comparison evidence; the precise applicable edition remains unverified.",
     "NUVPOS58 installer provenance and static content inspection are recorded in Document/SBOM/evidence/nuvpos58-installer-investigation.md (SHA-256 abe9a3b8d7545a9d2a864902683ecf97b6455d8c49dd97435e57a430c2919489); this is additional unsigned evidence and does not change the signed CycloneDX source.",
-    "Test Sample SPDX records the exact GNU LGPL notice found in Nu_DFU.inf without assuming a version or concluding its license. The separate CycloneDX Microsoft license candidate remains unresolved."
+    "The aligned Test Sample SPDX records the exact version-unspecified GNU LGPL notice in Nu_DFU.inf as licenseInfoInFiles evidence and, at the user's direction, concludes LGPL-2.1-or-later by adopting the same-hash M2354BSP SBOM record. The referenced M2354 evidence ID was not found in that commit tree, so the conclusion basis is not independently verified. The historical signed CycloneDX Microsoft candidate remains unchanged."
   ],
   "releaseReadiness": {
     "status": "blocked",
