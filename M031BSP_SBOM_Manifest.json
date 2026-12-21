@@ -4,7 +4,7 @@
   "serialNumber": "urn:uuid:76e1f39e-9a1d-4b3b-91d8-6e03f4c8e07b",
   "createdAt": "2026-12-14T06:26:32Z",
   "bsp": {
-    "scope": "Historical source identity for the original signed CycloneDX snapshots, not the current aligned internal-test candidates. See alignedInternalTestCandidates for their input snapshot.",
+    "scope": "Historical source identity for the original signed CycloneDX snapshots, not the current internal-test delivery. See alignedInternalTestDelivery for the current input snapshot.",
     "name": "M031BSP",
     "version": "V3.07.000-71-g4dc3d5af",
     "releaseIdentifierSource": "git describe --tags --always --long --abbrev=8 --dirty",
@@ -370,7 +370,7 @@
     ],
     "sourceCommit": "44a3250050e6fe065ddc488835de69e5daf54541",
     "sourceDirectory": ".",
-    "reproducibility": "M031-specific tools are retained separately in the working session, not in this Git delivery; the updated tools have not been saved to SVN. Historical sources require the specified Git commit and matching inputs."
+    "reproducibility": "M031-specific tools and the four historic reports are archived in SVN r69 at V3.07.000-102-gfdd6bb89. Those reports describe the previous signed revision only. Historical sources require the specified Git commit and matching inputs."
   },
   "spdxAlternatives": {
     "specVersion": "SPDX-2.3",
@@ -392,7 +392,7 @@
     "description": "Historical input or intermediate files; names refer to the repository root at sourceCommit, not the current delivery files.",
     "sourceCommit": "44a3250050e6fe065ddc488835de69e5daf54541",
     "sourceDirectory": ".",
-    "reproducibility": "M031-specific tools are retained separately in the working session, not in this Git delivery; the updated tools have not been saved to SVN. Historical sources require the specified Git commit and matching inputs."
+    "reproducibility": "M031-specific tools and the four historic reports are archived in SVN r69 at V3.07.000-102-gfdd6bb89. Those reports describe the previous signed revision only. Historical sources require the specified Git commit and matching inputs."
   },
   "spdxDirectoryCandidates": {
     "specVersion": "SPDX-2.3",
@@ -417,11 +417,11 @@
     ],
     "sourceCommit": "44a3250050e6fe065ddc488835de69e5daf54541",
     "sourceDirectory": ".",
-    "reproducibility": "M031-specific tools are retained separately in the working session, not in this Git delivery; the updated tools have not been saved to SVN. Historical sources require the specified Git commit and matching inputs."
+    "reproducibility": "M031-specific tools and the four historic reports are archived in SVN r69 at V3.07.000-102-gfdd6bb89. Those reports describe the previous signed revision only. Historical sources require the specified Git commit and matching inputs."
   },
-  "alignedInternalTestCandidates": {
+  "alignedInternalTestDelivery": {
     "status": "internal-test-only-not-release-approved",
-    "description": "Current aligned Product and TestSample internal-test candidates. Evidence references were redirected to the archived SVN evidence and the candidates were re-signed; no release or distribution approval is asserted.",
+    "description": "Current aligned Product and TestSample internal-test delivery. The SPDX JSON files are unsigned and have no detached signature files; the unchanged CycloneDX files retain their embedded signatures. No release or distribution approval is asserted.",
     "inputCommit": "be9f9d339547866b3958f680a7b61a76cce7657f",
     "inputVersion": "V3.07.000-100-gbe9f9d33",
     "inputIdentity": "BSP input snapshot, not an SBOM generation, release or distribution commit.",
@@ -430,15 +430,14 @@
     "keyId": "M031BSP-internal-test",
     "publicKey": "Document/SBOM/M031BSP-public.pem",
     "publicKeySha256": "5bbe466c739c4bcdfc94de5191ca0554c691966e2735afbb65f7ca49977d4147",
-    "spdxSignatureFormat": "Base64-encoded DER ECDSA P-256 SHA-256 over exact JSON bytes",
     "limitations": [
       "The Nu_DFU.inf versioned conclusion is adopted at user direction from the same-hash M2354 SBOM record; its cited evidence file was not found in that commit, so the version basis and applicable terms were not independently verified. The exact file notice remains version-unspecified.",
       "Checkout bytes include line-ending conversion and can differ from Git blobs. File hashes describe the examined checkout; directory path-and-content inventory hashes are not delivery archive checksums.",
-      "No final BSP delivery file was supplied for checksum verification. This alignment is not a new complete SCA scan.",
+      "The archived validation reports belong to the previous signed revision and are not new validation results for this delivery. This is not a new complete SCA scan.",
       "The manifest is not signed and the key is for internal testing only; release, distribution and remaining license/security decisions require separate approval.",
       "Giga sbom-checker v1.0.0 strict validation of aligned SPDX reports 3 errors and 0 warnings per scope. The only remaining failures are missing package checksums for MCU Driver, M031 Device, M031 StdDriver, MCU Test Sample, M031 SampleCode, and FreeRTOS; no corresponding exact package artifact checksum was verified, and directory inventory hashes are not substituted.",
-      "Evidence URLs refer to an access-controlled SVN repository; revision 68 and the SHA-256 index in evidenceArchive identify the verified bytes. Signed SPDX source basenames refer to historicalSourceCommit, not current files.",
-      "The M031-specific tools used for this version are not included in Git and have not yet been saved to SVN; the MS00 generator alone does not reproduce the aligned SPDX outputs."
+      "Evidence URLs refer to an access-controlled SVN repository; revision 68 and the SHA-256 index in evidenceArchive identify the verified source bytes. Signed SPDX source basenames refer to historicalSourceCommit, not current files.",
+      "The M031-specific tools and four historical validation reports are preserved in SVN r69. The MS00 generator alone does not reproduce the aligned SPDX outputs."
     ],
     "artifacts": [
       {
@@ -449,12 +448,11 @@
         "cycloneDxUnsignedInputSha256": "12aaf0036128107bc65e6157b902e18e8718a788fbda63376765a03f9f91f251",
         "spdx": "M031BSP_Product_SBOM_spdx.json",
         "spdxSha256": "e98f460b6b80779823fe477e45610b447fab07c94d8d1b3f13d512f98bc9b28e",
-        "spdxSignature": "M031BSP_Product_SBOM_spdx.json.sig",
-        "spdxSignatureSha256": "5e13b2217a53ea1b3f3f5b0027760748efec4451aa70f465d9b84b1c75e93945",
         "sourceCycloneDx": "M031BSP_Product_SBOM_cdx.json",
         "sourceCycloneDxSha256": "a6526deaf86e15692be4088688f51e756fe6da4321e5475eec07b20f9b7af30a",
         "sourceSpdx": "M031BSP_Product_SBOM_spdx_directory_candidate.json",
-        "sourceSpdxSha256": "d00a978758f44eb2b5ac10afc5878b6664dc4962b975627734df4f0e64e85f90"
+        "sourceSpdxSha256": "d00a978758f44eb2b5ac10afc5878b6664dc4962b975627734df4f0e64e85f90",
+        "spdxDetachedSignatureStatus": "not-present"
       },
       {
         "scope": "TestSample",
@@ -464,12 +462,11 @@
         "cycloneDxUnsignedInputSha256": "2bfa713996c619c0ef37c866c3fe66af3e2b3b84725be76b78b2b2ea67fae66f",
         "spdx": "M031BSP_TestSample_SBOM_spdx.json",
         "spdxSha256": "ac031ba3bcfb5431184da9cf6e709ae39b8f11150404e1e5b3cc1e7587f4219d",
-        "spdxSignature": "M031BSP_TestSample_SBOM_spdx.json.sig",
-        "spdxSignatureSha256": "95c0b16e3e8c4f1fae10852c913f5ae968f6ad8a5ca6fc91de952f14126a327b",
         "sourceCycloneDx": "M031BSP_TestSample_SBOM_cdx.json",
         "sourceCycloneDxSha256": "800135cfb7b32e7d1249fcacf75d10d2408a6eb09fc3746d156c9863cb007e8a",
         "sourceSpdx": "M031BSP_TestSample_SBOM_spdx_directory_candidate.json",
-        "sourceSpdxSha256": "2d2f12ed291f4d9242f82c3d28240e6c1cb59f1b0207219fd06103a6c7e0bc24"
+        "sourceSpdxSha256": "2d2f12ed291f4d9242f82c3d28240e6c1cb59f1b0207219fd06103a6c7e0bc24",
+        "spdxDetachedSignatureStatus": "not-present"
       }
     ],
     "licenseDecision": {
@@ -543,7 +540,14 @@
         }
       ],
       "reportTargetPathNormalization": "target_file stores only the BOM basename; findings and summaries are otherwise preserved.",
-      "reportArchive": "The four reports are retained outside Git in the working session; they have not been saved to SVN. archiveFileName is not a repository path."
+      "reportArchive": "The four reports are preserved in SVN revision 69 at V3.07.000-102-gfdd6bb89/tools/reports/. They describe the signed previous revision only, not validation of this delivery. MS00 signatureVerified refers to the unchanged embedded CycloneDX signatures; no SPDX detached-signature verification is reported.",
+      "spdxDetachedSignatureValidation": {
+        "status": "not-applicable-removed",
+        "verified": false,
+        "reason": "The detached .sig files were removed. Prior signature-verification results apply only to the signed previous revision; no signature validity is claimed for this delivery."
+      },
+      "reportRevision": "V3.07.000-102-gfdd6bb89",
+      "reportGitCommit": "fdd6bb896d1e505ee9a6bdb242c077b4da58db3f"
     },
     "packageChecksumEvidence": {
       "fileName": "http://nthcrdvss01.nuvoton.com:9443/svn/SBOM/bsp/m031/V3.07.000-101-g44a32500/Document/SBOM/evidence/package-artifact-checksums.json",
@@ -551,7 +555,12 @@
       "scope": "Only CMSIS 6.1.0 and jQuery 3.6.0 upstream release archives; these are not BSP directory hashes."
     },
     "historicalSourceCommit": "44a3250050e6fe065ddc488835de69e5daf54541",
-    "reproducibility": "M031-specific tools are retained separately in the working session, not in this Git delivery; the updated tools have not been saved to SVN. Historical sources require the specified Git commit and matching inputs."
+    "reproducibility": "M031-specific tools and the four historic reports are archived in SVN r69 at V3.07.000-102-gfdd6bb89. Those reports describe the previous signed revision only. Historical sources require the specified Git commit and matching inputs.",
+    "spdxDetachedSignatureValidation": {
+      "status": "not-applicable-removed",
+      "verified": false,
+      "reason": "No SPDX detached signature files are included in this delivery; no SPDX signature verification is claimed."
+    }
   },
   "scopeRule": {
     "productSbom": "Use as the primary SBOM for product vulnerability assessment and CRA product component transparency.",
@@ -564,7 +573,7 @@
     "Components in the Test Sample SBOM are not considered product firmware/runtime dependencies unless explicitly integrated by the user."
   ],
   "notes": [
-    "Historical-source notes below describe their named snapshots or intermediate candidates; they do not override the alignedInternalTestCandidates section or the user-reported WS direction for the eight FMC BINs.",
+    "Historical-source notes below describe their named snapshots or intermediate candidates; they do not override the alignedInternalTestDelivery section or the user-reported WS direction for the eight FMC BINs.",
     "This manifest is an index for the SBOM package; it is not a merged CycloneDX BOM.",
     "This index describes a BLE-removed derivative of the original Git baseline SBOM; the recorded formal source commit identifies the original source, not a newly verified release.",
     "Producer attribution for previously unresolved components is based on observed INF provider declarations, catalog signers, or same-path same-hash historical SBOM supplier claims; provenance and license decisions remain pending review. These SBOMs are not release approved.",
@@ -577,7 +586,7 @@
     "The Test Sample SPDX adds seven archive-level runtime packages and 20 STATIC_LINK relationships from eight FMC BINs; the unsigned CycloneDX review candidate mirrors them with explicitly static-link properties. http://nthcrdvss01.nuvoton.com:9443/svn/SBOM/bsp/m031/V3.07.000-101-g44a32500/Document/SBOM/evidence/fmc-iap-runtime-links.json (SHA-256 fd94baba9242e95f3cf89146e66b74fab80c01aa9a0e5399e79cb7b176f3197e) records map hashes, retained members, source and notice links, and limitations; the map archives are external session artifacts and the IAR maps are subsequent relinks, not original build maps. No build-time archive checksum or whole-archive license is asserted.",
     "Nu_DFU.cat signature verification and published same-hash SBOM comparison are documented in http://nthcrdvss01.nuvoton.com:9443/svn/SBOM/bsp/m031/V3.07.000-101-g44a32500/Document/SBOM/evidence/dfu-cat-signature-audit.md (SHA-256 720991986a2b475de14afb9e938b3c98ba99d1ebaa8825d05641bbbadf33b5d0); no Microsoft signer or WHQL-specific signing EKU was observed.",
     "Five HID LIB files are associated with the relevant HID tool components rather than listed individually; their exact paths, hashes and unresolved license evidence remain in the evidence database.",
-    "The original signed CycloneDX snapshots remain historical and unchanged. The separate aligned Product and TestSample internal-test candidates are signed with the unapproved internal-test key; their manifest is unsigned. Release readiness and remaining license/security review remain blocked.",
+    "The original signed CycloneDX snapshots remain historical and unchanged. The aligned Product and TestSample SPDX files are unsigned and have no detached signatures; the CycloneDX files retain their embedded internal-test signatures. The manifest is unsigned. Prior SPDX signature-verification results apply only to the signed previous revision. Release readiness and remaining license/security review remain blocked.",
     "The synchronized CycloneDX candidates preserve all original component identities, paths, hashes and dependencies. Package declarations and conclusions are synchronized; where CycloneDX permits only one expression, its native entry is marked concluded and the SPDX declaration is retained as a review property. Original file license expressions remain as historical candidate properties. At the user's direction Nu_DFU.cat concludes the Nuvoton Software License Agreement in SPDX and the unsigned CycloneDX candidate, following the published NUC126 SPDX for the same SHA-256; licenseInfoInFiles remains NOASSERTION. The NUC126 extracted agreement matches the retained text apart from line endings and a final newline. The exact applicable agreement edition and compliance with distribution conditions remain unverified. Evidence: http://nthcrdvss01.nuvoton.com:9443/svn/SBOM/bsp/m031/V3.07.000-101-g44a32500/Document/SBOM/evidence/dfu-cat-nuc126-spdx.md (SHA-256 0f44481e7bc953f8761a79f0990c8c67994452da0dcddb45dc4d8e507b34d009). The user's ownership and delivery confirmations remain recorded, and the M031 README's Apache-2.0 default is preserved as context. The actual Nu_DFU.inf LGPL notice is also included as native license evidence. SPDX license conclusions, declarations, file notices and comments are represented as custom review properties with a hash-bound link to the full SPDX evidence; relevant license comments also appear in component descriptions.",
     "Twenty-five SPDX package download locations and fifteen PE version-resource copyright notices are supported by http://nthcrdvss01.nuvoton.com:9443/svn/SBOM/bsp/m031/V3.07.000-101-g44a32500/Document/SBOM/evidence/spdx-package-source-locations.json (SHA-256 fb8db44ebcf4ea5f00954950969a5ee6294bfe90bee433f86b587c5c7c82ef74). M031 StdDriver's 48 reviewed files yield path-and-content SHA-256 84701cfd2bc3e8e0e6052abf985d2b5e0faf852e09cf0b8247460b98e2f46ca1; Nu_DFU.inf copyright is transcribed from its header.",
     "The Test Sample SPDX candidate declares the existing CycloneDX license reference for the hash-bound NuvPos58 Driver using a byte-identical M55M1 driver and its accompanying license text; other artifacts do not inherit that declaration solely from the driver. Release and license review remain blocked.",

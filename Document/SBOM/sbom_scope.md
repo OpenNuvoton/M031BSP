@@ -3,15 +3,15 @@
 The Git root retains the current internal-test Product and TestSample
 CycloneDX files (`M031BSP_Product_SBOM_cdx.json` and
 `M031BSP_TestSample_SBOM_cdx.json`), SPDX files
-(`M031BSP_Product_SBOM_spdx.json` and `M031BSP_TestSample_SBOM_spdx.json`), detached SPDX
-signatures, and the manifest. Evidence references were redirected to the SVN
-archive and the candidates re-signed with the existing internal-test key;
-the original generation timestamps remain unchanged and do not date the new
-signatures.
+(`M031BSP_Product_SBOM_spdx.json` and `M031BSP_TestSample_SBOM_spdx.json`),
+and the manifest. Each scope has one SPDX JSON file and no detached `.sig`
+file. Both SPDX JSON files are unchanged byte-for-byte. The CycloneDX JSON
+files and their embedded internal-test signatures are also unchanged.
 
 The M031-specific generation and test tools are not included in this Git
-delivery. The version used for this internal review is retained separately in
-the working session, not yet in SVN. Its historical SBOM inputs and evidence
+delivery. The tools, four prior validation reports and supporting evidence
+are archived in the SVN version directory for the signed previous Git
+revision `fdd6bb896d1e505ee9a6bdb242c077b4da58db3f`. Its historical SBOM inputs and evidence
 come from Git commit `44a3250050e6fe065ddc488835de69e5daf54541`.
 Reproduction also requires the input BSP commit and matching checkout files.
 A shallow or offline checkout missing either commit cannot reproduce the files.
@@ -32,16 +32,20 @@ historical. The current internal-test review set uses BSP input commit
 `be9f9d339547866b3958f680a7b61a76cce7657f`
 (`V3.07.000-100-gbe9f9d33`); that input commit is not the eventual SBOM
 generation or release commit. The review set is indexed by
-`alignedInternalTestCandidates` in `M031BSP_SBOM_Manifest.json`. Reproducing
+`alignedInternalTestDelivery` in `M031BSP_SBOM_Manifest.json`. Reproducing
 the M031-specific aligned SPDX and CycloneDX output requires the separately
 retained tools; the standard MS00 generator alone does not reproduce this
-SPDX. Any replacement requires signatures, manifest updates and separate
-validation. The manifest itself is unsigned; the CycloneDX signatures and
-detached SPDX signatures use the internal-test key only and are not release
-approval. Verify all four signatures separately with the listed public key.
+SPDX. The manifest itself is unsigned. The SPDX JSON files have no detached
+signatures, so detached-signature validation is not applicable and no SPDX
+signature is claimed as valid. Any changed SPDX JSON requires an updated
+manifest hash and separate format and semantic validation, not a detached
+signature. The CycloneDX signatures remain embedded and use the internal-test
+key only; they are not release approval. Verify only those two CycloneDX
+signatures with the listed public key. Any prior SPDX signature-verification
+result applies only to the signed previous revision, not this delivery.
 
-Giga `sbom-checker` v1.0.0 strict validation of the aligned SPDX candidates
-reports 3 errors and 0 warnings for each scope. Adding the source-backed
+The prior Giga `sbom-checker` v1.0.0 strict reports for the signed previous
+revision report 3 errors and 0 warnings for each SPDX scope. Adding the source-backed
 Nuvoton organization creator and verified upstream CMSIS 6.1.0 and jQuery
 3.6.0 archive checksums removed the creator warning and those two package
 errors. The remaining errors are missing package checksums for `MCU Driver`,
@@ -51,16 +55,20 @@ was established for those exact virtual or directory-scoped components.
 Directory inventory hashes are not substituted for package artifact
 checksums. The FreeRTOS upstream archive comparison is recorded as not
 applicable in `http://nthcrdvss01.nuvoton.com:9443/svn/SBOM/bsp/m031/V3.07.000-101-g44a32500/Document/SBOM/evidence/package-artifact-checksums.json`.
-Report names, hashes and results are indexed in the manifest; the four raw
-reports are retained outside Git in the working session and have not yet
-been saved to SVN. Report target paths are normalized to BOM basenames.
-Checksum evidence is also indexed in the manifest. These candidates remain
-checker-failed and are not release-approved.
+Those archived results are historical records for the signed previous
+revision, not new validation results for this delivery. The four reports are
+preserved under SVN r69 and indexed by name and hash in the manifest; MS00's
+`signatureVerified` field refers to the unchanged embedded CycloneDX
+signatures, not SPDX detached signatures. Report target paths are normalized
+to BOM basenames. Checksum evidence is also indexed in the manifest. The Giga
+reports remain checker-failed; this delivery is not release-approved.
 
-Local NTIA Conformance Checker 6.1.0 reported the Product SPDX candidate
+The archived NTIA Conformance Checker 6.1.0 report for the prior signed
+revision reported the Product SPDX file
 nonconformant and TestSample conformant to its 2021 NTIA profile; both were
 nonconformant to its FSCT3-min and BSI profiles. These profile results are
-not SPDX schema errors. The aligned candidates have not been tested or
+not SPDX schema errors. They are historical and are not validation results
+for this delivery. The aligned files have not been tested or
 approved by WS, and the internal-test public key's owner has not been
 independently verified.
 
@@ -196,9 +204,12 @@ The original signed CycloneDX snapshot retains its historical Microsoft
 candidate label unchanged. The two NUVPOS58 X64/X86 installers retain
 `NOASSERTION` conclusions and declared-license comments.
 
-The detached signatures are base64-encoded DER ECDSA
-P-256/SHA-256 over the exact JSON bytes. Verify them separately using the trusted
-public key `Document/SBOM/M031BSP-public.pem`; independently
-confirm its identity before trusting a signature. A changed candidate needs a
-new signature and updated manifest hashes. These are internal-test signatures,
-not release approval; the other blockers above remain applicable.
+Historical detached SPDX signatures used base64-encoded DER ECDSA P-256/SHA-256
+over exact JSON bytes. They are not included in this delivery, and any prior
+signature-verification result applies only to the signed previous revision.
+Detached-signature validation for the current SPDX files is not applicable.
+The unchanged CycloneDX files retain their embedded internal-test signatures;
+those are not release approval. A changed SPDX file requires an updated
+manifest hash and format/semantic validation. Independently confirm the
+internal-test public key identity before trusting the CycloneDX signatures;
+the other release blockers above remain applicable.
