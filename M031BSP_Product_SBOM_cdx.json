@@ -2,10 +2,10 @@
   "$schema": "http://cyclonedx.org/schema/bom-1.6.schema.json",
   "bomFormat": "CycloneDX",
   "specVersion": "1.6",
-  "serialNumber": "urn:uuid:b01099db-9772-44a3-81e2-abf2c5ebc2f3",
-  "version": 3,
+  "serialNumber": "urn:uuid:8119461f-192d-5422-8035-e2fb878feb3c",
+  "version": 1,
   "metadata": {
-    "timestamp": "2026-12-14T06:26:32Z",
+    "timestamp": "2026-12-18T11:22:08Z",
     "tools": {
       "components": [
         {
@@ -20,14 +20,14 @@
       "bom-ref": "6aec29427ee362d1",
       "type": "library",
       "name": "MCU Driver",
-      "version": "V3.07.000-71-g4dc3d5af",
+      "version": "V3.07.000-100-gbe9f9d33",
       "supplier": {
         "name": "Nuvoton Technology Corp.",
         "url": [
           "https://www.nuvoton.com"
         ]
       },
-      "purl": "pkg:generic/nuvoton/mcu-driver@V3.07.000-71-g4dc3d5af",
+      "purl": "pkg:generic/nuvoton/mcu-driver@V3.07.000-100-gbe9f9d33",
       "licenses": [
         {
           "license": {
@@ -85,7 +85,7 @@
           "value": "Tool/"
         },
         {
-          "name": "bsp:formal-source-commit",
+          "name": "bsp:historical-formal-source-commit",
           "value": "4dc3d5af62330f8a4366d2392c3b2f773200b3ab"
         },
         {
@@ -135,6 +135,18 @@
         {
           "name": "bsp:notice-evidence-sha256",
           "value": "2e0ea189389b3d07cdf25707d7e49c3938684a904b40d93fe1dbe2a52bf4d642"
+        },
+        {
+          "name": "bsp:input-source-commit",
+          "value": "be9f9d339547866b3958f680a7b61a76cce7657f"
+        },
+        {
+          "name": "bsp:input-source-version",
+          "value": "V3.07.000-100-gbe9f9d33"
+        },
+        {
+          "name": "bsp:input-source-status",
+          "value": "SBOM input snapshot, not release or distribution approval"
         }
       ]
     },
@@ -166,25 +178,18 @@
       "type": "library",
       "bom-ref": "m031bsp:product-component:library-device",
       "name": "M031 Device",
-      "version": "V3.07.000-71-g4dc3d5af",
+      "version": "V3.07.000-100-gbe9f9d33",
       "supplier": {
         "name": "Nuvoton Technology Corp.",
         "url": [
           "https://www.nuvoton.com"
         ]
       },
-      "purl": "pkg:generic/nuvoton/library-device@V3.07.000-71-g4dc3d5af",
+      "purl": "pkg:generic/nuvoton/library-device@V3.07.000-100-gbe9f9d33",
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "b843d31e3b80e639fd93e8bdeb6e2688baf9757768c7fa6252e7dd214bd4cc4e"
-        }
-      ],
-      "licenses": [
-        {
-          "license": {
-            "id": "Apache-2.0"
-          }
+          "content": "168e9b55fa2cca6637cc2bc3964a0dcfbf46a441de47b502f5cf3a8a5a9cccde"
         }
       ],
       "scope": "required",
@@ -215,11 +220,11 @@
           "value": "true"
         },
         {
-          "name": "bsp:license-evidence",
+          "name": "bsp:historical-license-evidence",
           "value": "LICENSE"
         },
         {
-          "name": "bsp:license-evidence-sha256",
+          "name": "bsp:historical-license-evidence-sha256",
           "value": "49bbe9114e49214df2ccc324cb3ac8d1d1aa1c3a0947f94c286765e86647b32e"
         },
         {
@@ -236,11 +241,33 @@
         },
         {
           "name": "bsp:component-hash-algorithm",
-          "value": "sha256-path-nul-content-nul-v1"
+          "value": "sha256-repo-relative-path-nul-content-nul-v1"
         },
         {
           "name": "bsp:component-hash-file-count",
           "value": "44"
+        },
+        {
+          "name": "bsp:historical-license-choice",
+          "value": "[{\"license\":{\"id\":\"Apache-2.0\"}}]"
+        },
+        {
+          "name": "bsp:license-status",
+          "value": "concluded-in-aligned-spdx"
+        },
+        {
+          "name": "bsp:spdx-license-concluded",
+          "value": "Apache-2.0"
+        },
+        {
+          "name": "bsp:spdx-license-comments",
+          "value": "Package-level conclusion maps the exact CycloneDX directory component M031 Device at Library/Device version V3.07.000-71-g4dc3d5af with license Apache-2.0. License evidence: LICENSE. This conclusion is not propagated to individual File entries; file-level exceptions remain unchanged."
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "Apache-2.0",
+          "acknowledgement": "concluded"
         }
       ]
     },
@@ -248,25 +275,18 @@
       "type": "library",
       "bom-ref": "m031bsp:product-component:library-stddriver",
       "name": "M031 StdDriver",
-      "version": "V3.07.000-71-g4dc3d5af",
+      "version": "V3.07.000-100-gbe9f9d33",
       "supplier": {
         "name": "Nuvoton Technology Corp.",
         "url": [
           "https://www.nuvoton.com"
         ]
       },
-      "purl": "pkg:generic/nuvoton/library-stddriver@V3.07.000-71-g4dc3d5af",
+      "purl": "pkg:generic/nuvoton/library-stddriver@V3.07.000-100-gbe9f9d33",
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "4963c5edeed2ccc4f12d771c8379037ea62b17dcb7e950bce81bbbe9c4b2371e"
-        }
-      ],
-      "licenses": [
-        {
-          "license": {
-            "id": "Apache-2.0"
-          }
+          "content": "466f8c1a59cde726e04310e66d012e517ed031d8740d6a66acd77cc0c2fe68d6"
         }
       ],
       "scope": "required",
@@ -297,11 +317,11 @@
           "value": "true"
         },
         {
-          "name": "bsp:license-evidence",
+          "name": "bsp:historical-license-evidence",
           "value": "LICENSE"
         },
         {
-          "name": "bsp:license-evidence-sha256",
+          "name": "bsp:historical-license-evidence-sha256",
           "value": "49bbe9114e49214df2ccc324cb3ac8d1d1aa1c3a0947f94c286765e86647b32e"
         },
         {
@@ -318,11 +338,33 @@
         },
         {
           "name": "bsp:component-hash-algorithm",
-          "value": "sha256-path-nul-content-nul-v1"
+          "value": "sha256-repo-relative-path-nul-content-nul-v1"
         },
         {
           "name": "bsp:component-hash-file-count",
           "value": "48"
+        },
+        {
+          "name": "bsp:historical-license-choice",
+          "value": "[{\"license\":{\"id\":\"Apache-2.0\"}}]"
+        },
+        {
+          "name": "bsp:license-status",
+          "value": "concluded-in-aligned-spdx"
+        },
+        {
+          "name": "bsp:spdx-license-concluded",
+          "value": "Apache-2.0"
+        },
+        {
+          "name": "bsp:spdx-license-comments",
+          "value": "All 48 StdDriver source and header files carry Apache-2.0 identifiers; the reviewed path-and-content digest is 84701cfd2bc3e8e0e6052abf985d2b5e0faf852e09cf0b8247460b98e2f46ca1."
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "Apache-2.0",
+          "acknowledgement": "concluded"
         }
       ]
     },
@@ -338,13 +380,6 @@
       },
       "purl": "pkg:generic/cmsis@6.1.0",
       "description": "Arm Cortex Microcontroller Software Interface Standard (CMSIS) framework used by M031 BSP.",
-      "licenses": [
-        {
-          "license": {
-            "id": "Apache-2.0"
-          }
-        }
-      ],
       "properties": [
         {
           "name": "src_path",
@@ -379,11 +414,11 @@
           "value": "Library/CMSIS/Core/Include/cmsis_version.h"
         },
         {
-          "name": "bsp:license-evidence",
+          "name": "bsp:historical-license-evidence",
           "value": "LICENSE"
         },
         {
-          "name": "bsp:license-evidence-sha256",
+          "name": "bsp:historical-license-evidence-sha256",
           "value": "49bbe9114e49214df2ccc324cb3ac8d1d1aa1c3a0947f94c286765e86647b32e"
         },
         {
@@ -393,12 +428,42 @@
         {
           "name": "bsp:notice-evidence-sha256",
           "value": "2e0ea189389b3d07cdf25707d7e49c3938684a904b40d93fe1dbe2a52bf4d642"
+        },
+        {
+          "name": "bsp:component-hash-algorithm",
+          "value": "sha256-repo-relative-path-nul-content-nul-v1"
+        },
+        {
+          "name": "bsp:component-hash-file-count",
+          "value": "2188"
+        },
+        {
+          "name": "bsp:historical-license-choice",
+          "value": "[{\"license\":{\"id\":\"Apache-2.0\"}}]"
+        },
+        {
+          "name": "bsp:license-status",
+          "value": "concluded-in-aligned-spdx"
+        },
+        {
+          "name": "bsp:spdx-license-concluded",
+          "value": "Apache-2.0"
+        },
+        {
+          "name": "bsp:spdx-license-comments",
+          "value": "Apache-2.0 conclusion for the CMSIS package is supported by the exact CMSIS 6.1.0 version in Library/CMSIS/Core/Include/cmsis_version.h, the original Product CycloneDX CMSIS component license and LICENSE evidence, and Arm CMSIS_6 v6.1.0 LICENSE (Apache-2.0). STMicroelectronics CMSIS-Core CycloneDX also lists CMSIS 6.4.0 as Apache-2.0 and jQuery 3.6.0 separately as MIT. This package conclusion is not propagated to individual files; special and unverified files retain their own values. Sources: https://github.com/ARM-software/CMSIS_6/blob/b0bbb0423b278ca632cfe1474eb227961d835fd2/LICENSE; https://github.com/STMicroelectronics/cmsis-core/blob/master/sbom_cdx.json."
         }
       ],
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "3b9195c5373a2a4dbfd968b083b3d7f5f446f9ec2e126f75928ac1ff4356b91e"
+          "content": "171012bc2abc3331b3373df4d3fd42f2ebc4ca3bed535ba8c28b711578359af1"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "Apache-2.0",
+          "acknowledgement": "concluded"
         }
       ]
     }
@@ -434,6 +499,6 @@
       "x": "K5qm2IwKBj0LyPh_gOiRy4REyOjZLiQ5Q6GWYljOBuA",
       "y": "bwPbMuGwSo0gstksq0G1UOkzXy1TlznFYAznyf_DUxo"
     },
-    "value": "OI1epaatenBHr2xPBAK6kXRWb5pslt2TMGcWq4WS44qTF1Bzmp5SuEi2xXQ3OKxmGHSpeq8foFkAF1Zd99w9XQ"
+    "value": "ysj0homby2W2hRqCb-1mSfes-KyEHLQkXV1mRhXxNW5nephWpfL3owX8NXSxc8F5sHJgfpNI27vUKlR43G0e4Q"
   }
 }

@@ -1,24 +1,44 @@
 # M031 BSP SBOM scope and release readiness
 
+The Git root retains the current internal-test Product and TestSample
+CycloneDX files (`M031BSP_Product_SBOM_cdx.json` and
+`M031BSP_TestSample_SBOM_cdx.json`), SPDX files
+(`M031BSP_Product_SBOM_spdx.json` and `M031BSP_TestSample_SBOM_spdx.json`), detached SPDX
+signatures, and the manifest. Evidence references were redirected to the SVN
+archive and the candidates re-signed with the existing internal-test key;
+the original generation timestamps remain unchanged and do not date the new
+signatures.
+
+The M031-specific generation and test tools are not included in this Git
+delivery. The version used for this internal review is retained separately in
+the working session, not yet in SVN. Its historical SBOM inputs and evidence
+come from Git commit `44a3250050e6fe065ddc488835de69e5daf54541`.
+Reproduction also requires the input BSP commit and matching checkout files.
+A shallow or offline checkout missing either commit cannot reproduce the files.
+The older scripts in that historical commit are not the version used for
+this delivery. Signed SPDX source basenames refer to files at the historical
+commit, not current files with the same names.
+
+Evidence is archived in the SVN directory
+`http://nthcrdvss01.nuvoton.com:9443/svn/SBOM/bsp/m031/V3.07.000-101-g44a32500/Document/SBOM/evidence/`.
+Repository access is required. The manifest indexes all 15 evidence files by
+SHA-256 and records SVN revision 68; use `svn cat -r 68` to retrieve that
+revision and verify the corresponding hash. A bare URL identifies the archive
+path, not an immutable revision. Current validation reports refer to the
+fixed delivery filenames.
+
 The source identity and signed CycloneDX snapshots described below are
-historical. A separate internal-test review set uses BSP input commit
+historical. The current internal-test review set uses BSP input commit
 `be9f9d339547866b3958f680a7b61a76cce7657f`
 (`V3.07.000-100-gbe9f9d33`); that input commit is not the eventual SBOM
-generation or release commit. The set is produced by
-`generate_aligned_delivery.py --output-dir <new-directory>` and indexed by
-`alignedInternalTestCandidates` in `M031BSP_SBOM_Manifest.json`. Check the
-repository copies with
-`python Document/SBOM/generate_aligned_delivery.py --check --output-dir .`.
-`--update --output-dir .` refreshes unsigned JSON candidates only; after
-using it, regenerate and verify signatures and update the manifest before
-considering the set consistent.
-It does not replace the historical files or assert release approval. The
-manifest itself is unsigned; the CycloneDX signatures and detached SPDX
-signatures use the existing internal-test key only. Generation writes
-unsigned candidates; `--check` compares content and indexed hashes but does
-not perform cryptographic signature verification. Verify both CycloneDX
-signatures and detached SPDX signatures separately with the listed public
-key.
+generation or release commit. The review set is indexed by
+`alignedInternalTestCandidates` in `M031BSP_SBOM_Manifest.json`. Reproducing
+the M031-specific aligned SPDX and CycloneDX output requires the separately
+retained tools; the standard MS00 generator alone does not reproduce this
+SPDX. Any replacement requires signatures, manifest updates and separate
+validation. The manifest itself is unsigned; the CycloneDX signatures and
+detached SPDX signatures use the internal-test key only and are not release
+approval. Verify all four signatures separately with the listed public key.
 
 Giga `sbom-checker` v1.0.0 strict validation of the aligned SPDX candidates
 reports 3 errors and 0 warnings for each scope. Adding the source-backed
@@ -30,9 +50,11 @@ errors. The remaining errors are missing package checksums for `MCU Driver`,
 was established for those exact virtual or directory-scoped components.
 Directory inventory hashes are not substituted for package artifact
 checksums. The FreeRTOS upstream archive comparison is recorded as not
-applicable in `Document/SBOM/evidence/package-artifact-checksums.json`.
-Reports and checksum evidence are indexed in the manifest; report target
-paths are normalized to BOM basenames. These candidates remain
+applicable in `http://nthcrdvss01.nuvoton.com:9443/svn/SBOM/bsp/m031/V3.07.000-101-g44a32500/Document/SBOM/evidence/package-artifact-checksums.json`.
+Report names, hashes and results are indexed in the manifest; the four raw
+reports are retained outside Git in the working session and have not yet
+been saved to SVN. Report target paths are normalized to BOM basenames.
+Checksum evidence is also indexed in the manifest. These candidates remain
 checker-failed and are not release-approved.
 
 Local NTIA Conformance Checker 6.1.0 reported the Product SPDX candidate
@@ -66,29 +88,29 @@ delivery-file checksums require the actual delivery files.
 - Artifact inventory: 45 Git-tracked `.a`, `.apk`, `.bin`, `.cat`, `.dll`, `.exe`, `.inf`, `.lib`, and `.sys` paths; 30 are individual SBOM components, 10 VCOM INF/CAT paths are represented at directory level, and 5 HID LIB paths are associated with their tool components.
 - FreeRTOS aggregate: 171 files using `sha256-path-nul-content-nul-v1`
 
-Durable exact-path and hash-bound license evidence is stored in `Document/SBOM/evidence/binary-license-database.json`. The reproducible FreeRTOS aggregate inventory is stored in `Document/SBOM/evidence/freertos-inventory.json`.
+Durable exact-path and hash-bound license evidence is stored in `http://nthcrdvss01.nuvoton.com:9443/svn/SBOM/bsp/m031/V3.07.000-101-g44a32500/Document/SBOM/evidence/binary-license-database.json`. The reproducible FreeRTOS aggregate inventory is stored in `http://nthcrdvss01.nuvoton.com:9443/svn/SBOM/bsp/m031/V3.07.000-101-g44a32500/Document/SBOM/evidence/freertos-inventory.json`.
 
 The CycloneDX SBOMs are signed with the `M031BSP-internal-test` key for internal testing only; this is not an approved release signing identity. Release and license review remain blocked.
 
-The two `*_SBOM_spdx.json` files are unsigned SPDX 2.3 review candidates derived from the corresponding CycloneDX snapshots, not separate scans or release approvals. Their hashes and source hashes are in the manifest's `spdxAlternatives`; the original CycloneDX files remain authoritative for format-specific metadata. Original component data, including evidence references and aggregate hashes, is retained in SPDX element comments. Aggregate directory hashes are not represented as hashes of individual files or archives. SPDX file entries include SHA-1 for specification conformance and SHA-256 for artifact integrity.
+The historical `*_SBOM_spdx.json` files at the historical source commit are unsigned SPDX 2.3 review candidates derived from the corresponding CycloneDX snapshots, not separate scans or release approvals. Their hashes and source hashes are in the manifest's `spdxAlternatives`; the historical CycloneDX files remain authoritative for format-specific metadata. Original component data, including evidence references and aggregate hashes, is retained in SPDX element comments. Aggregate directory hashes are not represented as hashes of individual files or archives. SPDX file entries include SHA-1 for specification conformance and SHA-256 for artifact integrity.
 
-Run `python Document/SBOM/generate_spdx.py --check` to detect source or SPDX changes. When either CycloneDX source or a referenced artifact changes, regenerate both SPDX candidates and update their manifest hashes before release; the generator refuses to overwrite existing files. `NOASSERTION` preserves unresolved or unsupported license assertions and does not mean that no license applies. The candidates do not establish final package coverage for a particular customer or device.
+When either CycloneDX source or a referenced artifact changes, use the separately retained M031 tools to reassess the SPDX outputs and update their manifest hashes before release. `NOASSERTION` preserves unresolved or unsupported license assertions and does not mean that no license applies. The candidates do not establish final package coverage for a particular customer or device.
 
-The candidate SPDXs use commit-pinned public source locations for 25 packages and PE version-resource copyright notices for 15 packages, supported by `Document/SBOM/evidence/spdx-package-source-locations.json`. The virtual root packages have no single identified download location. The `M031 StdDriver` package concludes Apache-2.0 from the SPDX identifiers and copyright notices in all 48 source headers; the path-and-content inventory digest is `84701cfd2bc3e8e0e6052abf985d2b5e0faf852e09cf0b8247460b98e2f46ca1`. The `Nu_DFU.inf` copyright field reproduces its own header. The unsigned CycloneDX candidates synchronize the source locations, copyrights and StdDriver conclusion; signed snapshots remain unchanged.
+The candidate SPDXs use commit-pinned public source locations for 25 packages and PE version-resource copyright notices for 15 packages, supported by `http://nthcrdvss01.nuvoton.com:9443/svn/SBOM/bsp/m031/V3.07.000-101-g44a32500/Document/SBOM/evidence/spdx-package-source-locations.json`. The virtual root packages have no single identified download location. The `M031 StdDriver` package concludes Apache-2.0 from the SPDX identifiers and copyright notices in all 48 source headers; the path-and-content inventory digest is `84701cfd2bc3e8e0e6052abf985d2b5e0faf852e09cf0b8247460b98e2f46ca1`. The `Nu_DFU.inf` copyright field reproduces its own header. The unsigned CycloneDX candidates synchronize the source locations, copyrights and StdDriver conclusion; signed snapshots remain unchanged.
 
 FreeRTOS Kernel 10.4.3 is mapped to the NVD CPE dictionary using upstream source comparison documented in `Document/SBOM/components/TestSampleView/sca_freertos.md`.
 
 Release remains blocked pending authoritative decisions for unresolved prebuilt-artifact licenses and Microsoft SDK provenance, final-candidate vulnerability scanning and coverage assessment, and an approved PSIRT/VEX assessment. Local scan, audit, and validation work products are not retained in the BSP repository. No `not_affected` assertion, PSIRT approval, release commit, or distribution commit is asserted.
 
-Eight FMC IAP binaries were rebuilt as candidate artifacts; their build evidence is recorded in `Document/SBOM/evidence/fmc-iap-rebuild-evidence.json`. Retaining the external build archive is recommended for traceability. License verification and individual test coverage remain pending. The user confirmed the eight workspace hashes match the flashed files.
+Eight FMC IAP binaries were rebuilt as candidate artifacts; their build evidence is recorded in `http://nthcrdvss01.nuvoton.com:9443/svn/SBOM/bsp/m031/V3.07.000-101-g44a32500/Document/SBOM/evidence/fmc-iap-rebuild-evidence.json`. Retaining the external build archive is recommended for traceability. License verification and individual test coverage remain pending. The user confirmed the eight workspace hashes match the flashed files.
 
-Three FMC IAP candidates use size-optimized builds; see `Document/SBOM/evidence/fmc-iap-size-optimization-evidence.json`. The original rebuild archive is historical for those three files. Retaining the optimized external archive is recommended for traceability. Linker settings do not enforce a 2 KiB limit; check load ranges after every build. The user reports passing hardware tests on all models in this context and confirmed the displayed workspace hashes match the flashed files. These statements were not independently verified; test procedures and individual coverage of the other five rebuilt binaries remain unconfirmed. License review remains pending.
+Three FMC IAP candidates use size-optimized builds; see `http://nthcrdvss01.nuvoton.com:9443/svn/SBOM/bsp/m031/V3.07.000-101-g44a32500/Document/SBOM/evidence/fmc-iap-size-optimization-evidence.json`. The original rebuild archive is historical for those three files. Retaining the optimized external archive is recommended for traceability. Linker settings do not enforce a 2 KiB limit; check load ranges after every build. The user reports passing hardware tests on all models in this context and confirmed the displayed workspace hashes match the flashed files. These statements were not independently verified; test procedures and individual coverage of the other five rebuilt binaries remain unconfirmed. License review remains pending.
 
-FMC IAP source and runtime license investigation is in `Document/SBOM/evidence/fmc-iap-license-investigation.md`. The unsigned follow-up `Document/SBOM/evidence/fmc-iap-license-follow-up.md` records later findings and distinguishes SPDX requirements from recommended evidence retention and distribution checks. Retaining the external IAR map audit, original build and size-optimized archives is recommended for traceability, unless a specific policy or customer requirement says otherwise. The investigations are not approvals; all eight BIN license decisions remain unresolved.
+FMC IAP source and runtime license investigation is in `http://nthcrdvss01.nuvoton.com:9443/svn/SBOM/bsp/m031/V3.07.000-101-g44a32500/Document/SBOM/evidence/fmc-iap-license-investigation.md`. The unsigned follow-up `http://nthcrdvss01.nuvoton.com:9443/svn/SBOM/bsp/m031/V3.07.000-101-g44a32500/Document/SBOM/evidence/fmc-iap-license-follow-up.md` records later findings and distinguishes SPDX requirements from recommended evidence retention and distribution checks. Retaining the external IAR map audit, original build and size-optimized archives is recommended for traceability, unless a specific policy or customer requirement says otherwise. The investigations are not approvals; all eight BIN license decisions remain unresolved.
 
 The eight unresolved FMC BIN components carry the CycloneDX expression `LicenseRef-Nuvoton-Proprietary` and the proposed license name `Nuvoton Proprietary`. Their `bsp:license-status` remains `unresolved`, the `LIC-01` release blocker and evidence links remain, and the SPDX conclusion is `NOASSERTION`. The name is not a license approval or confirmation that linked third-party runtime obligations are satisfied.
 
-The Test Sample SPDX adds seven archive-level runtime packages and 20 file-to-package `STATIC_LINK` relationships for the eight FMC IAP BINs. The separate unsigned CycloneDX candidate mirrors those runtime identities and dependencies; its per-edge `bsp:spdx-sync:static-link` properties distinguish static linkage from an external runtime load. The map paths, hashes, retained members, source and notice links, and limitations are in `Document/SBOM/evidence/fmc-iap-runtime-links.json` and the linked follow-up. Map archives remain external session artifacts; the IAR maps are from subsequent relinks whose BINs were reported byte-identical, not original build maps. No build-time runtime archive checksum or whole-archive license is asserted. These additions do not change the eight BIN license conclusions or the original signed snapshots.
+The Test Sample SPDX adds seven archive-level runtime packages and 20 file-to-package `STATIC_LINK` relationships for the eight FMC IAP BINs. The separate unsigned CycloneDX candidate mirrors those runtime identities and dependencies; its per-edge `bsp:spdx-sync:static-link` properties distinguish static linkage from an external runtime load. The map paths, hashes, retained members, source and notice links, and limitations are in `http://nthcrdvss01.nuvoton.com:9443/svn/SBOM/bsp/m031/V3.07.000-101-g44a32500/Document/SBOM/evidence/fmc-iap-runtime-links.json` and the linked follow-up. Map archives remain external session artifacts; the IAR maps are from subsequent relinks whose BINs were reported byte-identical, not original build maps. No build-time runtime archive checksum or whole-archive license is asserted. These additions do not change the eight BIN license conclusions or the original signed snapshots.
 
 The SPDX file `licenseComments` explicitly carries the user-requested CycloneDX label for these eight exact paths and hashes, records the user's confirmations of Nuvoton ownership and BSP delivery rights, and explains the `NOASSERTION` conclusion. The two IAR files also record the user's statement that the company purchased an IAR license and BIN distribution rights exist; the two Keil files record the user's confirmation of a purchased Keil license and the observed Microlib, application code and Cortex-M0 target. Applicable editions and terms have not been independently established. These confirmations are meaningful delivery-right evidence but do not identify a complete license expression for each linked binary. The M031 BSP README identifies Apache-2.0 for BSP files with third-party terms separate; the unsigned CycloneDX candidate records Apache-2.0 as supporting evidence for the Nuvoton sample portions, not a conclusion for each whole linked BIN. The SVN Nuvoton agreement is not established as applicable to these binaries. Neither supplies verified text for the proposed proprietary label. The label is therefore not presented as an SPDX license expression, and viewers that only display license expressions may still show `(none)`.
 
@@ -96,15 +118,15 @@ Ten VCOM INF/CAT paths are no longer individual SBOM components and are represen
 
 The signed-source DFU INF/CAT components carry the user-requested CycloneDX expression `LicenseRef-Microsoft-Software-License-Terms` as a candidate; no evidence currently establishes that it applies. The INF names `Nu_DFU.cat` as its catalog; local Authenticode verification reported a valid Nuvoton Technology Corporation signature. The user describes a Zadig-generated standard DFU INF driver, whose catalog was sent to CS00 for signing, and confirmed Nuvoton owns the CAT and may deliver it with the BSP or DFU driver. The CAT is not the INF; neither the signature nor Zadig's license alone establishes its license.
 
-At the user's direction, the CAT's SPDX `licenseConcluded` uses `LicenseRef-Nuvoton-Software-License-Agreement`, matching the [NUC126BSP SPDX](https://github.com/OpenNuvoton/NUC126BSP/blob/2c62c03ab24a9da27c6b6cc78796232ccdfb42e8/nuc126bsp_TestSample_SBOM_spdx.json) for the same CAT SHA-256. The NUC126 SPDX includes the agreement text; it matches the previously retained text except for line endings and a final newline. The unsigned CycloneDX candidate records the same agreement as `concluded`. The source's earlier Microsoft candidate remains historical review information. `licenseInfoInFiles` remains `NOASSERTION`: the agreement text was not found inside the CAT. The precise applicable agreement edition and compliance with its distribution conditions have not been independently established. The root README's Apache-2.0 default and the three other same-hash BSP declarations remain context, not additional concluded licenses. See `Document/SBOM/evidence/dfu-cat-nuc126-spdx.md`. The original signed snapshot remains unchanged; the INF's conclusion and the ten aggregated driver files remain unresolved.
+At the user's direction, the CAT's SPDX `licenseConcluded` uses `LicenseRef-Nuvoton-Software-License-Agreement`, matching the [NUC126BSP SPDX](https://github.com/OpenNuvoton/NUC126BSP/blob/2c62c03ab24a9da27c6b6cc78796232ccdfb42e8/nuc126bsp_TestSample_SBOM_spdx.json) for the same CAT SHA-256. The NUC126 SPDX includes the agreement text; it matches the previously retained text except for line endings and a final newline. The unsigned CycloneDX candidate records the same agreement as `concluded`. The source's earlier Microsoft candidate remains historical review information. `licenseInfoInFiles` remains `NOASSERTION`: the agreement text was not found inside the CAT. The precise applicable agreement edition and compliance with its distribution conditions have not been independently established. The root README's Apache-2.0 default and the three other same-hash BSP declarations remain context, not additional concluded licenses. See `http://nthcrdvss01.nuvoton.com:9443/svn/SBOM/bsp/m031/V3.07.000-101-g44a32500/Document/SBOM/evidence/dfu-cat-nuc126-spdx.md`. The original signed snapshot remains unchanged; the INF's conclusion and the ten aggregated driver files remain unresolved.
 
 The CAT's primary and nested signatures, Windows trust checks and same-hash
 published BSP comparison are documented in
-`Document/SBOM/evidence/dfu-cat-signature-audit.md`. No Microsoft signer,
+`http://nthcrdvss01.nuvoton.com:9443/svn/SBOM/bsp/m031/V3.07.000-101-g44a32500/Document/SBOM/evidence/dfu-cat-signature-audit.md`. No Microsoft signer,
 WHQL-specific signing EKU or repository HLK report was observed; this does not
 rule out a separate submission or report.
 
-The SPDX `licenseComments` preserve the DFU candidate label as historical review information. For the two NUVPOS58 X64/X86 installers, SPDX declares the existing CycloneDX `LicenseRef-Nuvoton-Software-License-Agreement`: the public NUC123 forum ZIP contains the exact installer hashes, and OpenNuvoton M251BSP supplies the same two bytes beside its agreement. That agreement matches the retained M55M1 license text apart from line endings. The user reports that the author authorized both installers, and confirms that the included Microsoft DPInst and unidrv may be redistributed with them without an additional notice. The exact Microsoft file versions' terms have not been independently established. This is a declared license, not a conclusion: both `licenseConcluded` fields remain `NOASSERTION`. The Nuvoton agreement includes conditions on distribution and notices. See `Document/SBOM/evidence/nuvpos58-installer-investigation.md`; the original signed CycloneDX and its evidence database remain unchanged.
+The SPDX `licenseComments` preserve the DFU candidate label as historical review information. For the two NUVPOS58 X64/X86 installers, SPDX declares the existing CycloneDX `LicenseRef-Nuvoton-Software-License-Agreement`: the public NUC123 forum ZIP contains the exact installer hashes, and OpenNuvoton M251BSP supplies the same two bytes beside its agreement. That agreement matches the retained M55M1 license text apart from line endings. The user reports that the author authorized both installers, and confirms that the included Microsoft DPInst and unidrv may be redistributed with them without an additional notice. The exact Microsoft file versions' terms have not been independently established. This is a declared license, not a conclusion: both `licenseConcluded` fields remain `NOASSERTION`. The Nuvoton agreement includes conditions on distribution and notices. See `http://nthcrdvss01.nuvoton.com:9443/svn/SBOM/bsp/m031/V3.07.000-101-g44a32500/Document/SBOM/evidence/nuvpos58-installer-investigation.md`; the original signed CycloneDX and its evidence database remain unchanged.
 
 Separate Product and Test Sample CycloneDX review candidates synchronize all
 corresponding SPDX license fields and comments as `bsp:spdx-sync:*` properties,
@@ -126,8 +148,8 @@ viewers that ignore custom properties may not display the synchronized
 information. Relevant review comments are also included in the native
 component description, but a viewer may still show an absent license as
 `(none)` or hide the description; actual viewer behavior has not been tested.
-Check them with
-`python Document/SBOM/generate_cyclonedx_candidates.py --check`.
+The M031-specific historical comparison tool is retained outside this Git
+delivery.
 
 The three Microsoft co-installer packages declare and conclude the CycloneDX `LicenseRef-Microsoft-Software-License-Terms` in SPDX. Microsoft [identifies the redistributable package](https://learn.microsoft.com/en-us/windows-hardware/drivers/wdf/installation-components-for-kmdf-drivers), and its [signed WDF 8.0.0.0 MSI](https://go.microsoft.com/fwlink/p/?LinkID=253170) has SHA-256 `29314207814ce9d5d73695f7e9239539cf37c79e750b9d5ea5a5ef5487a583d6`. Its `License.rtf` (SHA-256 `68421cbf5aff522e2660d812220458b475dfee6d2e66363cf66c7144e956529e`) supplies the terms, and x86 `redist.txt` (SHA-256 `215d0f7bcc12a13512a55fd0450b225c7481bf40392d9221d2a61d1d8723fa07`) lists both DLLs. The SPDX extracted text contains selected short excerpts, not the full terms; consult the MSI for the complete agreement and its distribution conditions. The MSI x86 WDF DLL SHA-256 is `c7649879a10c9332fc0f9744c7e3224647aee9e7e62c7e21cf9e987462e3dd06` and the x86 WinUSB DLL SHA-256 is `ebe3b7708dd974ee87efed3113028d266af87ca8dbae77c47c6f7612824d3d6c`, matching the three BSP paths. Both BSP WDF DLLs, including the one in `amd64`, are identical x86 PE files; the MSI x64 WDF file is different. This license conclusion does not establish that all distribution requirements are met or resolve the architecture discrepancy.
 
@@ -137,7 +159,7 @@ The `Nu_DFU.inf` file itself contains the notice `; Copyright (c) 2011-2012 libu
 
 The five HID LIB paths are no longer individual SBOM components; their unresolved, exact-path and hash-bound records are associated with the relevant HID tool component in the evidence database. Their `componentRef` identifies the former individual component; `sbomAggregateRef` identifies the associated tool. The association does not establish that the tool executable contains each library or that the executable's Apache-2.0 claim applies to the libraries. Microsoft SDK provenance and redistribution terms remain unconfirmed, and `LIC-02` remains blocking.
 
-The SPDX declaration and conclusion for `SampleCode/StdDriver/USBD_Micro_Printer/Windows driver/NuvPos58_Driver.exe` use `LicenseRef-Nuvoton-Software-License-Agreement`: M55M1 provides a byte-identical executable (SHA-256 `911e4c166fe9b06c8e2e31ab46b56ef662c43cba208d2088ca1d41c6d584e183`) beside its `LICENSE.md`. The exact license text is preserved at `Document/SBOM/evidence/licenses/nuvpos58-m55m1-LICENSE.md` (SHA-256 `aa736bbf56948b7e7b4cd667a1d277b828545cde427a27bc772c2598b8547f10`). This conclusion does not resolve separate third-party obligations. The M031 directory itself does not contain the license file asserted by the earlier evidence. Other artifacts do not inherit this conclusion.
+The SPDX declaration and conclusion for `SampleCode/StdDriver/USBD_Micro_Printer/Windows driver/NuvPos58_Driver.exe` use `LicenseRef-Nuvoton-Software-License-Agreement`: M55M1 provides a byte-identical executable (SHA-256 `911e4c166fe9b06c8e2e31ab46b56ef662c43cba208d2088ca1d41c6d584e183`) beside its `LICENSE.md`. The exact license text is preserved at `http://nthcrdvss01.nuvoton.com:9443/svn/SBOM/bsp/m031/V3.07.000-101-g44a32500/Document/SBOM/evidence/licenses/nuvpos58-m55m1-LICENSE.md` (SHA-256 `aa736bbf56948b7e7b4cd667a1d277b828545cde427a27bc772c2598b8547f10`). This conclusion does not resolve separate third-party obligations. The M031 directory itself does not contain the license file asserted by the earlier evidence. Other artifacts do not inherit this conclusion.
 
 The M55M1 source paths were `SampleCode/StdDriver/USBD_MicroPrinter/Windows driver/NuvPos58_Driver.exe` and its sibling `LICENSE.md`; both were tracked and unmodified at observed M55M1 HEAD `9655e29deaeba90d412f452685f8445e56961b3f`. The license text differs from the agreement in the M031 SVN package.
 
@@ -151,12 +173,12 @@ their Apache-2.0 conclusions, which are not inferred from the BINs or extended
 to linked runtimes. Two printer PDFs, ten VCOM files and a sample ISO remain
 in SampleCode scope but are not individually listed; their licenses remain
 unresolved. VCOM paths, hashes and unresolved status remain in
-`Document/SBOM/evidence/binary-license-database.json`.
+`http://nthcrdvss01.nuvoton.com:9443/svn/SBOM/bsp/m031/V3.07.000-101-g44a32500/Document/SBOM/evidence/binary-license-database.json`.
 
 The Test Sample directory candidate omits seven runtime packages and their
 static-link relationships to align with the original CycloneDX scope. This
 does not imply those links are absent or resolve their licensing; the original
-SPDX and `Document/SBOM/evidence/fmc-iap-runtime-links.json` retain the
+SPDX and `http://nthcrdvss01.nuvoton.com:9443/svn/SBOM/bsp/m031/V3.07.000-101-g44a32500/Document/SBOM/evidence/fmc-iap-runtime-links.json` retain the
 evidence. The hash-verified FreeRTOS V7.4.0 sample `FreeRTOSConfig.h` and
 `ParTest.c` have manually assessed `GPL-2.0-only WITH freertos-exception-2.0`
 conclusions. The corresponding upstream release text differs from the SPDX
@@ -174,12 +196,9 @@ The original signed CycloneDX snapshot retains its historical Microsoft
 candidate label unchanged. The two NUVPOS58 X64/X86 installers retain
 `NOASSERTION` conclusions and declared-license comments.
 
-Run `python Document/SBOM/generate_spdx_directory_candidates.py --check` in a
-clean checkout to verify exact reproducibility and manifest hashes of both
-candidates, signatures and the public key. This checks hashes, not the
-cryptographic signatures. The detached signatures are base64-encoded DER ECDSA
+The detached signatures are base64-encoded DER ECDSA
 P-256/SHA-256 over the exact JSON bytes. Verify them separately using the trusted
-public key `Document/SBOM/m031bsp-internal-test-public.pem`; independently
+public key `Document/SBOM/M031BSP-public.pem`; independently
 confirm its identity before trusting a signature. A changed candidate needs a
 new signature and updated manifest hashes. These are internal-test signatures,
 not release approval; the other blockers above remain applicable.
