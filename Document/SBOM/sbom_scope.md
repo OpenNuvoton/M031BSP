@@ -5,27 +5,33 @@ CycloneDX files (`M031BSP_Product_SBOM_cdx.json` and
 `M031BSP_TestSample_SBOM_cdx.json`), SPDX files
 (`M031BSP_Product_SBOM_spdx.json` and `M031BSP_TestSample_SBOM_spdx.json`),
 and the manifest. Each scope has one SPDX JSON file and no detached `.sig`
-file. Both SPDX JSON files are unchanged byte-for-byte. The CycloneDX JSON
-files and their embedded internal-test signatures are also unchanged.
+file. The Product SPDX and CycloneDX remain unchanged; TestSample SPDX and
+the corresponding CycloneDX installer mirrors have been updated. TestSample
+CycloneDX was advanced to version 2, timestamped and re-signed with the same
+internal-test key.
 
-The M031-specific generation and test tools are not included in this Git
-delivery. The tools, four prior validation reports and supporting evidence
+The historical M031-specific generation and test tools, four prior validation
+reports and supporting evidence
 are archived in the SVN version directory for the signed previous Git
 revision `fdd6bb896d1e505ee9a6bdb242c077b4da58db3f`. Its historical SBOM inputs and evidence
 come from Git commit `44a3250050e6fe065ddc488835de69e5daf54541`.
 Reproduction also requires the input BSP commit and matching checkout files.
 A shallow or offline checkout missing either commit cannot reproduce the files.
-The older scripts in that historical commit are not the version used for
-this delivery. Signed SPDX source basenames refer to files at the historical
-commit, not current files with the same names.
+the older scripts in that historical commit are not the version used for
+this delivery. The updated installer generator and tests are separately
+retained validation artifacts, not included in this Git delivery or the
+historical SVN archive. Reproduction requires those tools, their pinned
+Git base and the matching checkout artifact bytes.
+Signed SPDX source basenames refer to files at the historical commit, not
+current files with the same names.
 
 Evidence is archived in the SVN directory
 `http://nthcrdvss01.nuvoton.com:9443/svn/SBOM/bsp/m031/V3.07.000-101-g44a32500/Document/SBOM/evidence/`.
 Repository access is required. The manifest indexes all 15 evidence files by
 SHA-256 and records SVN revision 68; use `svn cat -r 68` to retrieve that
 revision and verify the corresponding hash. A bare URL identifies the archive
-path, not an immutable revision. Current validation reports refer to the
-fixed delivery filenames.
+path, not an immutable revision. Archived reports refer to their historical
+revision, not the current TestSample SPDX update.
 
 The source identity and signed CycloneDX snapshots described below are
 historical. The current internal-test review set uses BSP input commit
@@ -40,8 +46,13 @@ signatures, so detached-signature validation is not applicable and no SPDX
 signature is claimed as valid. Any changed SPDX JSON requires an updated
 manifest hash and separate format and semantic validation, not a detached
 signature. The CycloneDX signatures remain embedded and use the internal-test
-key only; they are not release approval. Verify only those two CycloneDX
-signatures with the listed public key. Any prior SPDX signature-verification
+key only; they are not release approval. The public key is not included in
+Git. Retrieve it from SVN revision 68 at
+`http://nthcrdvss01.nuvoton.com:9443/svn/SBOM/bsp/m031/V3.07.000-101-g44a32500/Document/SBOM/m031bsp-internal-test-public.pem`
+and verify its SHA-256
+`5bbe466c739c4bcdfc94de5191ca0554c691966e2735afbb65f7ca49977d4147`
+before verifying the CycloneDX signatures. Repository access and independent
+verification of key ownership are required. Any prior SPDX signature-verification
 result applies only to the signed previous revision, not this delivery.
 
 The prior Giga `sbom-checker` v1.0.0 strict reports for the signed previous
@@ -58,7 +69,7 @@ applicable in `http://nthcrdvss01.nuvoton.com:9443/svn/SBOM/bsp/m031/V3.07.000-1
 Those archived results are historical records for the signed previous
 revision, not new validation results for this delivery. The four reports are
 preserved under SVN r69 and indexed by name and hash in the manifest; MS00's
-`signatureVerified` field refers to the unchanged embedded CycloneDX
+`signatureVerified` field refers to the historical embedded CycloneDX
 signatures, not SPDX detached signatures. Report target paths are normalized
 to BOM basenames. Checksum evidence is also indexed in the manifest. The Giga
 reports remain checker-failed; this delivery is not release-approved.
@@ -80,8 +91,9 @@ M2354BSP TestSample CycloneDX record for the same SHA-256. The M2354 SBOM's
 referenced evidence file was not found in its cited commit, so the version
 basis and applicable terms are not independently verified. The M2354 INF
 Git blob is UTF-8 and has a different hash from the M031 UTF-16 file, though
-their decoded text is identical. The two NUVPOS58 installer agreements
-remain declared, not concluded.
+their decoded text is identical. The two NUVPOS58 installers now have
+conclusions for the installers themselves. The re-signed TestSample CycloneDX
+mirrors these two conclusions and their limitations.
 
 Aligned directory hashes use SHA-256 over each sorted repository-relative
 UTF-8 path, NUL, the checked-out file bytes, and NUL. These are directory
@@ -116,7 +128,7 @@ Three FMC IAP candidates use size-optimized builds; see `http://nthcrdvss01.nuvo
 
 FMC IAP source and runtime license investigation is in `http://nthcrdvss01.nuvoton.com:9443/svn/SBOM/bsp/m031/V3.07.000-101-g44a32500/Document/SBOM/evidence/fmc-iap-license-investigation.md`. The unsigned follow-up `http://nthcrdvss01.nuvoton.com:9443/svn/SBOM/bsp/m031/V3.07.000-101-g44a32500/Document/SBOM/evidence/fmc-iap-license-follow-up.md` records later findings and distinguishes SPDX requirements from recommended evidence retention and distribution checks. Retaining the external IAR map audit, original build and size-optimized archives is recommended for traceability, unless a specific policy or customer requirement says otherwise. The investigations are not approvals; all eight BIN license decisions remain unresolved.
 
-The eight unresolved FMC BIN components carry the CycloneDX expression `LicenseRef-Nuvoton-Proprietary` and the proposed license name `Nuvoton Proprietary`. Their `bsp:license-status` remains `unresolved`, the `LIC-01` release blocker and evidence links remain, and the SPDX conclusion is `NOASSERTION`. The name is not a license approval or confirmation that linked third-party runtime obligations are satisfied.
+Historically, the eight unresolved FMC BIN components carried the CycloneDX expression `LicenseRef-Nuvoton-Proprietary` and the proposed license name `Nuvoton Proprietary`; the earlier SPDX conclusions were `NOASSERTION`. Their `bsp:license-status` remains `unresolved`, and the `LIC-01` release blocker and evidence links remain. The current SPDX Apache-2.0 conclusions follow the user-reported WS direction described above, not an independently verified notice in each BIN. The name is not a license approval or confirmation that linked third-party runtime obligations are satisfied.
 
 The Test Sample SPDX adds seven archive-level runtime packages and 20 file-to-package `STATIC_LINK` relationships for the eight FMC IAP BINs. The separate unsigned CycloneDX candidate mirrors those runtime identities and dependencies; its per-edge `bsp:spdx-sync:static-link` properties distinguish static linkage from an external runtime load. The map paths, hashes, retained members, source and notice links, and limitations are in `http://nthcrdvss01.nuvoton.com:9443/svn/SBOM/bsp/m031/V3.07.000-101-g44a32500/Document/SBOM/evidence/fmc-iap-runtime-links.json` and the linked follow-up. Map archives remain external session artifacts; the IAR maps are from subsequent relinks whose BINs were reported byte-identical, not original build maps. No build-time runtime archive checksum or whole-archive license is asserted. These additions do not change the eight BIN license conclusions or the original signed snapshots.
 
@@ -134,7 +146,7 @@ published BSP comparison are documented in
 WHQL-specific signing EKU or repository HLK report was observed; this does not
 rule out a separate submission or report.
 
-The SPDX `licenseComments` preserve the DFU candidate label as historical review information. For the two NUVPOS58 X64/X86 installers, SPDX declares the existing CycloneDX `LicenseRef-Nuvoton-Software-License-Agreement`: the public NUC123 forum ZIP contains the exact installer hashes, and OpenNuvoton M251BSP supplies the same two bytes beside its agreement. That agreement matches the retained M55M1 license text apart from line endings. The user reports that the author authorized both installers, and confirms that the included Microsoft DPInst and unidrv may be redistributed with them without an additional notice. The exact Microsoft file versions' terms have not been independently established. This is a declared license, not a conclusion: both `licenseConcluded` fields remain `NOASSERTION`. The Nuvoton agreement includes conditions on distribution and notices. See `http://nthcrdvss01.nuvoton.com:9443/svn/SBOM/bsp/m031/V3.07.000-101-g44a32500/Document/SBOM/evidence/nuvpos58-installer-investigation.md`; the original signed CycloneDX and its evidence database remain unchanged.
+The SPDX `licenseComments` preserve the DFU candidate label as historical review information. For the two NUVPOS58 X64/X86 installers, SPDX declares and concludes `LicenseRef-Nuvoton-Software-License-Agreement` for each installer itself: the public NUC123 forum ZIP contains the exact installer hashes, and OpenNuvoton M251BSP supplies the same two bytes beside its agreement. That agreement matches the retained M55M1 license text apart from line endings. The user reports that the author authorized both installers, and confirms that the included Microsoft DPInst and unidrv may be redistributed with them without an additional notice. The exact Microsoft file versions' terms have not been independently established; the installer conclusions do not establish embedded third-party licenses or complete distribution obligations. The signed TestSample CycloneDX now mirrors these conclusions and limitations. The Nuvoton agreement includes conditions on distribution and notices. See `http://nthcrdvss01.nuvoton.com:9443/svn/SBOM/bsp/m031/V3.07.000-101-g44a32500/Document/SBOM/evidence/nuvpos58-installer-investigation.md`; that evidence describes the earlier assessment and historical signed CycloneDX.
 
 Separate Product and Test Sample CycloneDX review candidates synchronize all
 corresponding SPDX license fields and comments as `bsp:spdx-sync:*` properties,
@@ -201,15 +213,17 @@ TestSample pair adopts the M2354 same-hash `LGPL-2.1-or-later` conclusion
 for this INF only; the manifest and SPDX comment record that the cited
 evidence file was not found and the basis remains independently unverified.
 The original signed CycloneDX snapshot retains its historical Microsoft
-candidate label unchanged. The two NUVPOS58 X64/X86 installers retain
-`NOASSERTION` conclusions and declared-license comments.
+candidate label unchanged. The historical signed CycloneDX retained
+`NOASSERTION` SPDX mirrors for the two NUVPOS58 installers; the current
+re-signed TestSample CycloneDX mirrors the SPDX conclusions.
 
 Historical detached SPDX signatures used base64-encoded DER ECDSA P-256/SHA-256
 over exact JSON bytes. They are not included in this delivery, and any prior
 signature-verification result applies only to the signed previous revision.
 Detached-signature validation for the current SPDX files is not applicable.
-The unchanged CycloneDX files retain their embedded internal-test signatures;
-those are not release approval. A changed SPDX file requires an updated
+Product CycloneDX retains its signature and TestSample has a new embedded
+signature using the same internal-test key; neither is release approval.
+A changed SPDX file requires an updated
 manifest hash and format/semantic validation. Independently confirm the
 internal-test public key identity before trusting the CycloneDX signatures;
 the other release blockers above remain applicable.

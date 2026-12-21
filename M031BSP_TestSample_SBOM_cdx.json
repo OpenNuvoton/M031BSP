@@ -3,9 +3,9 @@
   "bomFormat": "CycloneDX",
   "specVersion": "1.6",
   "serialNumber": "urn:uuid:119ccdf1-98de-5a7c-97c4-8cfb3fc9797e",
-  "version": 1,
+  "version": 2,
   "metadata": {
-    "timestamp": "2026-12-18T11:22:08Z",
+    "timestamp": "2026-12-21T05:46:37Z",
     "tools": {
       "components": [
         {
@@ -3891,15 +3891,15 @@
         },
         {
           "name": "bsp:license-status",
-          "value": "declared-not-concluded"
+          "value": "concluded-in-aligned-spdx"
         },
         {
           "name": "bsp:spdx-license-concluded",
-          "value": "NOASSERTION"
+          "value": "LicenseRef-Nuvoton-Software-License-Agreement"
         },
         {
           "name": "bsp:spdx-license-comments",
-          "value": "The source CycloneDX records LicenseRef-Nuvoton-Software-License-Agreement. OpenNuvoton M251BSP provides a byte-identical installer beside a Nuvoton agreement matching the extracted text apart from line endings. The forum sample also contains this exact installer. The user reports that the author authorized this installer, without specifying the terms. The user confirmed that the included Microsoft DPInst.exe and unidrv.dll may be redistributed with the installer without an additional notice; this has not been independently verified for those exact files. This is a declared license, not a complete license conclusion."
+          "value": "Manual conclusion for this installer itself, based on the byte-identical M251BSP installer and its adjacent Nuvoton agreement, the same-hash forum sample, the source CycloneDX license, and the user's report of author authorization. The user confirmed that the included Microsoft DPInst.exe and unidrv.dll may be redistributed with the installer without an additional notice; the exact Microsoft files' terms have not been independently verified. This conclusion does not establish the licenses or complete distribution obligations of embedded third-party components."
         }
       ],
       "hashes": [
@@ -4019,15 +4019,15 @@
         },
         {
           "name": "bsp:license-status",
-          "value": "declared-not-concluded"
+          "value": "concluded-in-aligned-spdx"
         },
         {
           "name": "bsp:spdx-license-concluded",
-          "value": "NOASSERTION"
+          "value": "LicenseRef-Nuvoton-Software-License-Agreement"
         },
         {
           "name": "bsp:spdx-license-comments",
-          "value": "The source CycloneDX records LicenseRef-Nuvoton-Software-License-Agreement. OpenNuvoton M251BSP provides a byte-identical installer beside a Nuvoton agreement matching the extracted text apart from line endings. The forum sample also contains this exact installer. The user reports that the author authorized this installer, without specifying the terms. The user confirmed that the included Microsoft DPInst.exe and unidrv.dll may be redistributed with the installer without an additional notice; this has not been independently verified for those exact files. This is a declared license, not a complete license conclusion."
+          "value": "Manual conclusion for this installer itself, based on the byte-identical M251BSP installer and its adjacent Nuvoton agreement, the same-hash forum sample, the source CycloneDX license, and the user's report of author authorization. The user confirmed that the included Microsoft DPInst.exe and unidrv.dll may be redistributed with the installer without an additional notice; the exact Microsoft files' terms have not been independently verified. This conclusion does not establish the licenses or complete distribution obligations of embedded third-party components."
         }
       ],
       "hashes": [
@@ -4483,6 +4483,6 @@
       "x": "K5qm2IwKBj0LyPh_gOiRy4REyOjZLiQ5Q6GWYljOBuA",
       "y": "bwPbMuGwSo0gstksq0G1UOkzXy1TlznFYAznyf_DUxo"
     },
-    "value": "W1e2ibhkqmBuvXWbVLOGeukVRtzAMh9RXBw3nVC6zPzQO2yP6YjEEqkBdcxiXJ-Kixm3UXyUWx7I2lnm6dlM3g"
+    "value": "LiLVTucwtrRCtcSiNupQvQ7tKH8lQ1NnD6ob8xPM7f6pXkPCWzGL-qhNz0FfC0g_4r1iREWTmoAfI6MYkr8dJA"
   }
 }
